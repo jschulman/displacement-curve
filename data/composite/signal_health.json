@@ -1,10 +1,7 @@
 {
-  "as_of": "2026-11",
+  "as_of": "2026-12",
   "gate": "pass",
-  "gate_scope": [
-    "github",
-    "trends"
-  ],
+  "gate_scope": "all_scored",
   "scored_failures": [],
   "gating_failures": [],
   "signals": {
@@ -20,7 +17,7 @@
       "n_records": 58,
       "n_nonzero": 58,
       "newest": "2026-10",
-      "lag_months": 1,
+      "lag_months": 2,
       "reason": "healthy"
     },
     "rev_per_employee": {
@@ -35,7 +32,7 @@
       "n_records": 93,
       "n_nonzero": 93,
       "newest": "2026-06",
-      "lag_months": 5,
+      "lag_months": 6,
       "reason": "healthy"
     },
     "job_ratio": {
@@ -50,7 +47,7 @@
       "n_records": 57,
       "n_nonzero": 57,
       "newest": "2026-09",
-      "lag_months": 2,
+      "lag_months": 3,
       "reason": "healthy"
     },
     "trends": {
@@ -65,7 +62,7 @@
       "n_records": 50,
       "n_nonzero": 39,
       "newest": "2026-11",
-      "lag_months": 0,
+      "lag_months": 1,
       "reason": "healthy"
     },
     "github": {
@@ -80,7 +77,7 @@
       "n_records": 49,
       "n_nonzero": 49,
       "newest": "2026-11",
-      "lag_months": 0,
+      "lag_months": 1,
       "reason": "healthy"
     },
     "regulatory": {
@@ -94,7 +91,7 @@
       },
       "n_records": 51,
       "n_nonzero": 12,
-      "newest": "2026-11",
+      "newest": "2026-12",
       "lag_months": 0,
       "reason": "healthy"
     },
@@ -110,7 +107,7 @@
       "n_records": 9,
       "n_nonzero": 6,
       "newest": "2024-01",
-      "lag_months": 34,
+      "lag_months": 35,
       "reason": "healthy"
     },
     "vc_funding": {
@@ -124,7 +121,7 @@
       },
       "n_records": 51,
       "n_nonzero": 0,
-      "newest": "2026-11",
+      "newest": "2026-12",
       "lag_months": 0,
       "reason": "every value is zero \u2014 collector is producing nothing usable"
     }

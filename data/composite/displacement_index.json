@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "Displacement Curve Composite",
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-12-01",
     "mock": false,
     "version": "1.0"
   },
@@ -55,7 +55,7 @@
     },
     {
       "date": "2022-12",
-      "score": 5.1,
+      "score": 8.1,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -75,9 +75,9 @@
           "weighted": 0.04
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 25.0,
+          "normalized": 25.0,
+          "weighted": 2.94
         },
         "github": {
           "raw_value": 6,
@@ -90,11 +90,11 @@
           "weighted": 0.0
         }
       },
-      "trend": "flat"
+      "trend": "up"
     },
     {
       "date": "2023-01",
-      "score": 9.7,
+      "score": 15.6,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -114,9 +114,9 @@
           "weighted": 1.62
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 50.0,
+          "normalized": 50.0,
+          "weighted": 5.88
         },
         "github": {
           "raw_value": 7,
@@ -133,7 +133,7 @@
     },
     {
       "date": "2023-02",
-      "score": 12.2,
+      "score": 18.1,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -153,12 +153,12 @@
           "weighted": 4.55
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 50.0,
+          "normalized": 50.0,
+          "weighted": 5.88
         },
         "github": {
-          "raw_value": 4,
+          "raw_value": 5,
           "normalized": 0.1,
           "weighted": 0.01
         },
@@ -172,7 +172,7 @@
     },
     {
       "date": "2023-03",
-      "score": 12.5,
+      "score": 15.5,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -192,14 +192,14 @@
           "weighted": 4.87
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 25.0,
+          "normalized": 25.0,
+          "weighted": 2.94
         },
         "github": {
-          "raw_value": 7,
-          "normalized": 0.1,
-          "weighted": 0.01
+          "raw_value": 8,
+          "normalized": 0.2,
+          "weighted": 0.02
         },
         "regulatory": {
           "raw_value": 0,
@@ -207,11 +207,11 @@
           "weighted": 0.0
         }
       },
-      "trend": "flat"
+      "trend": "down"
     },
     {
       "date": "2023-04",
-      "score": 16.2,
+      "score": 16.1,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -231,9 +231,9 @@
           "weighted": 5.15
         },
         "trends": {
-          "raw_value": 0.6,
-          "normalized": 0.6,
-          "weighted": 0.07
+          "raw_value": 0.0,
+          "normalized": 0.0,
+          "weighted": 0.0
         },
         "github": {
           "raw_value": 11,
@@ -250,7 +250,7 @@
     },
     {
       "date": "2023-05",
-      "score": 18.7,
+      "score": 18.6,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -270,9 +270,9 @@
           "weighted": 7.77
         },
         "trends": {
-          "raw_value": 0.6,
-          "normalized": 0.6,
-          "weighted": 0.07
+          "raw_value": 0.0,
+          "normalized": 0.0,
+          "weighted": 0.0
         },
         "github": {
           "raw_value": 17,
@@ -289,7 +289,7 @@
     },
     {
       "date": "2023-06",
-      "score": 21.0,
+      "score": 20.9,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -309,9 +309,9 @@
           "weighted": 9.85
         },
         "trends": {
-          "raw_value": 0.6,
-          "normalized": 0.6,
-          "weighted": 0.07
+          "raw_value": 0.0,
+          "normalized": 0.0,
+          "weighted": 0.0
         },
         "github": {
           "raw_value": 7,
@@ -353,7 +353,7 @@
           "weighted": 0.0
         },
         "github": {
-          "raw_value": 11,
+          "raw_value": 12,
           "normalized": 0.2,
           "weighted": 0.02
         },
@@ -406,7 +406,7 @@
     },
     {
       "date": "2023-09",
-      "score": 20.6,
+      "score": 25.0,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -426,9 +426,9 @@
           "weighted": 10.31
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 37.5,
+          "normalized": 37.5,
+          "weighted": 4.41
         },
         "github": {
           "raw_value": 5,
@@ -445,7 +445,7 @@
     },
     {
       "date": "2023-10",
-      "score": 18.2,
+      "score": 22.6,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -465,9 +465,9 @@
           "weighted": 10.66
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 37.5,
+          "normalized": 37.5,
+          "weighted": 4.41
         },
         "github": {
           "raw_value": 14,
@@ -484,9 +484,9 @@
     },
     {
       "date": "2023-11",
-      "score": 21.2,
-      "phase": "Pre-disruption",
-      "phase_range": "0-25",
+      "score": 25.6,
+      "phase": "Productivity",
+      "phase_range": "26-50",
       "components": {
         "employment": {
           "raw_value": 22661.0,
@@ -504,9 +504,9 @@
           "weighted": 13.13
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 37.5,
+          "normalized": 37.5,
+          "weighted": 4.41
         },
         "github": {
           "raw_value": 9,
@@ -601,7 +601,7 @@
     },
     {
       "date": "2024-02",
-      "score": 22.4,
+      "score": 22.3,
       "phase": "Pre-disruption",
       "phase_range": "0-25",
       "components": {
@@ -621,9 +621,9 @@
           "weighted": 11.54
         },
         "trends": {
-          "raw_value": 0.1,
-          "normalized": 0.1,
-          "weighted": 0.01
+          "raw_value": 0.0,
+          "normalized": 0.0,
+          "weighted": 0.0
         },
         "github": {
           "raw_value": 16,
@@ -640,9 +640,9 @@
     },
     {
       "date": "2024-03",
-      "score": 24.6,
-      "phase": "Pre-disruption",
-      "phase_range": "0-25",
+      "score": 36.3,
+      "phase": "Productivity",
+      "phase_range": "26-50",
       "components": {
         "employment": {
           "raw_value": 22631.0,
@@ -660,9 +660,9 @@
           "weighted": 13.45
         },
         "trends": {
-          "raw_value": 0.1,
-          "normalized": 0.1,
-          "weighted": 0.01
+          "raw_value": 137.5,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
           "raw_value": 15,
@@ -679,7 +679,7 @@
     },
     {
       "date": "2024-04",
-      "score": 28.4,
+      "score": 40.1,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -699,9 +699,9 @@
           "weighted": 14.76
         },
         "trends": {
-          "raw_value": 0.1,
-          "normalized": 0.1,
-          "weighted": 0.01
+          "raw_value": 137.9,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
           "raw_value": 20,
@@ -718,7 +718,7 @@
     },
     {
       "date": "2024-05",
-      "score": 26.7,
+      "score": 38.4,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -738,12 +738,12 @@
           "weighted": 13.2
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 137.9,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 23,
+          "raw_value": 24,
           "normalized": 0.5,
           "weighted": 0.06
         },
@@ -777,9 +777,9 @@
           "weighted": 17.01
         },
         "trends": {
-          "raw_value": 0.0,
-          "normalized": 0.0,
-          "weighted": 0.0
+          "raw_value": 0.4,
+          "normalized": 0.4,
+          "weighted": 0.05
         },
         "github": {
           "raw_value": 23,
@@ -792,7 +792,7 @@
           "weighted": 0.0
         }
       },
-      "trend": "up"
+      "trend": "down"
     },
     {
       "date": "2024-07",
@@ -835,7 +835,7 @@
     },
     {
       "date": "2024-08",
-      "score": 30.4,
+      "score": 30.5,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -855,9 +855,9 @@
           "weighted": 13.48
         },
         "trends": {
-          "raw_value": 0.1,
-          "normalized": 0.1,
-          "weighted": 0.01
+          "raw_value": 0.7,
+          "normalized": 0.7,
+          "weighted": 0.08
         },
         "github": {
           "raw_value": 36,
@@ -874,7 +874,7 @@
     },
     {
       "date": "2024-09",
-      "score": 31.9,
+      "score": 32.0,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -894,9 +894,9 @@
           "weighted": 14.79
         },
         "trends": {
-          "raw_value": 0.1,
-          "normalized": 0.1,
-          "weighted": 0.01
+          "raw_value": 0.7,
+          "normalized": 0.7,
+          "weighted": 0.08
         },
         "github": {
           "raw_value": 27,
@@ -913,7 +913,7 @@
     },
     {
       "date": "2024-10",
-      "score": 27.3,
+      "score": 27.4,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -933,9 +933,9 @@
           "weighted": 14.4
         },
         "trends": {
-          "raw_value": 0.2,
-          "normalized": 0.2,
-          "weighted": 0.02
+          "raw_value": 0.7,
+          "normalized": 0.7,
+          "weighted": 0.08
         },
         "github": {
           "raw_value": 35,
@@ -952,9 +952,9 @@
     },
     {
       "date": "2024-11",
-      "score": 22.9,
-      "phase": "Pre-disruption",
-      "phase_range": "0-25",
+      "score": 30.3,
+      "phase": "Productivity",
+      "phase_range": "26-50",
       "components": {
         "employment": {
           "raw_value": 22499.0,
@@ -972,9 +972,9 @@
           "weighted": 10.17
         },
         "trends": {
-          "raw_value": 0.2,
-          "normalized": 0.2,
-          "weighted": 0.02
+          "raw_value": 62.5,
+          "normalized": 62.5,
+          "weighted": 7.35
         },
         "github": {
           "raw_value": 34,
@@ -987,11 +987,11 @@
           "weighted": 0.0
         }
       },
-      "trend": "down"
+      "trend": "up"
     },
     {
       "date": "2024-12",
-      "score": 26.2,
+      "score": 37.9,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1011,9 +1011,9 @@
           "weighted": 13.7
         },
         "trends": {
-          "raw_value": 0.2,
-          "normalized": 0.2,
-          "weighted": 0.02
+          "raw_value": 100.1,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
           "raw_value": 62,
@@ -1030,7 +1030,7 @@
     },
     {
       "date": "2025-01",
-      "score": 27.2,
+      "score": 38.9,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1050,9 +1050,9 @@
           "weighted": 14.4
         },
         "trends": {
-          "raw_value": 0.3,
-          "normalized": 0.3,
-          "weighted": 0.04
+          "raw_value": 137.6,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
           "raw_value": 83,
@@ -1069,7 +1069,7 @@
     },
     {
       "date": "2025-02",
-      "score": 28.0,
+      "score": 39.7,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1089,9 +1089,9 @@
           "weighted": 14.93
         },
         "trends": {
-          "raw_value": 0.8,
-          "normalized": 0.8,
-          "weighted": 0.09
+          "raw_value": 287.9,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
           "raw_value": 150,
@@ -1108,7 +1108,7 @@
     },
     {
       "date": "2025-03",
-      "score": 28.4,
+      "score": 40.1,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1128,12 +1128,12 @@
           "weighted": 15.11
         },
         "trends": {
-          "raw_value": 1.2,
-          "normalized": 1.2,
-          "weighted": 0.14
+          "raw_value": 375.3,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 158,
+          "raw_value": 160,
           "normalized": 3.2,
           "weighted": 0.38
         },
@@ -1147,9 +1147,9 @@
     },
     {
       "date": "2025-04",
-      "score": 24.3,
-      "phase": "Pre-disruption",
-      "phase_range": "0-25",
+      "score": 35.9,
+      "phase": "Productivity",
+      "phase_range": "26-50",
       "components": {
         "employment": {
           "raw_value": 22470.0,
@@ -1167,12 +1167,12 @@
           "weighted": 12.99
         },
         "trends": {
-          "raw_value": 1.4,
-          "normalized": 1.4,
-          "weighted": 0.16
+          "raw_value": 513.5,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 168,
+          "raw_value": 169,
           "normalized": 3.4,
           "weighted": 0.4
         },
@@ -1186,7 +1186,7 @@
     },
     {
       "date": "2025-05",
-      "score": 26.5,
+      "score": 38.1,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1206,12 +1206,12 @@
           "weighted": 14.9
         },
         "trends": {
-          "raw_value": 1.2,
-          "normalized": 1.2,
-          "weighted": 0.14
+          "raw_value": 350.9,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 185,
+          "raw_value": 186,
           "normalized": 3.7,
           "weighted": 0.44
         },
@@ -1225,7 +1225,7 @@
     },
     {
       "date": "2025-06",
-      "score": 25.6,
+      "score": 36.8,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1245,12 +1245,12 @@
           "weighted": 13.1
         },
         "trends": {
-          "raw_value": 4.8,
-          "normalized": 4.8,
-          "weighted": 0.56
+          "raw_value": 1065.5,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 249,
+          "raw_value": 250,
           "normalized": 5.0,
           "weighted": 0.59
         },
@@ -1264,7 +1264,7 @@
     },
     {
       "date": "2025-07",
-      "score": 27.2,
+      "score": 37.8,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1284,12 +1284,12 @@
           "weighted": 14.61
         },
         "trends": {
-          "raw_value": 10.1,
-          "normalized": 10.1,
-          "weighted": 1.19
+          "raw_value": 2211.2,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 266,
+          "raw_value": 267,
           "normalized": 5.3,
           "weighted": 0.62
         },
@@ -1303,7 +1303,7 @@
     },
     {
       "date": "2025-08",
-      "score": 30.6,
+      "score": 40.4,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1323,14 +1323,14 @@
           "weighted": 17.05
         },
         "trends": {
-          "raw_value": 16.1,
-          "normalized": 16.1,
-          "weighted": 1.89
+          "raw_value": 3589.2,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 230,
-          "normalized": 4.6,
-          "weighted": 0.54
+          "raw_value": 236,
+          "normalized": 4.7,
+          "weighted": 0.55
         },
         "regulatory": {
           "raw_value": 0,
@@ -1342,7 +1342,7 @@
     },
     {
       "date": "2025-09",
-      "score": 28.6,
+      "score": 37.8,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1362,14 +1362,14 @@
           "weighted": 14.19
         },
         "trends": {
-          "raw_value": 22.1,
-          "normalized": 22.1,
-          "weighted": 2.6
+          "raw_value": 4610.5,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 256,
-          "normalized": 5.1,
-          "weighted": 0.6
+          "raw_value": 258,
+          "normalized": 5.2,
+          "weighted": 0.61
         },
         "regulatory": {
           "raw_value": 0,
@@ -1381,7 +1381,7 @@
     },
     {
       "date": "2025-10",
-      "score": 27.4,
+      "score": 36.5,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1401,12 +1401,12 @@
           "weighted": 14.16
         },
         "trends": {
-          "raw_value": 22.9,
-          "normalized": 22.9,
-          "weighted": 2.69
+          "raw_value": 4554.7,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 318,
+          "raw_value": 322,
           "normalized": 6.4,
           "weighted": 0.75
         },
@@ -1420,7 +1420,7 @@
     },
     {
       "date": "2025-11",
-      "score": 26.3,
+      "score": 35.4,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1440,14 +1440,14 @@
           "weighted": 13.48
         },
         "trends": {
-          "raw_value": 22.4,
-          "normalized": 22.4,
-          "weighted": 2.63
+          "raw_value": 4516.6,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 415,
-          "normalized": 8.3,
-          "weighted": 0.98
+          "raw_value": 420,
+          "normalized": 8.4,
+          "weighted": 0.99
         },
         "regulatory": {
           "raw_value": 0,
@@ -1459,7 +1459,7 @@
     },
     {
       "date": "2025-12",
-      "score": 28.4,
+      "score": 38.2,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1479,14 +1479,14 @@
           "weighted": 15.85
         },
         "trends": {
-          "raw_value": 16.7,
-          "normalized": 16.7,
-          "weighted": 1.96
+          "raw_value": 3988.2,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 491,
-          "normalized": 9.8,
-          "weighted": 1.15
+          "raw_value": 504,
+          "normalized": 10.1,
+          "weighted": 1.19
         },
         "regulatory": {
           "raw_value": 0,
@@ -1498,7 +1498,7 @@
     },
     {
       "date": "2026-01",
-      "score": 32.9,
+      "score": 42.7,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1518,14 +1518,14 @@
           "weighted": 15.36
         },
         "trends": {
-          "raw_value": 17.1,
-          "normalized": 17.1,
-          "weighted": 2.01
+          "raw_value": 4874.7,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 946,
-          "normalized": 18.9,
-          "weighted": 2.22
+          "raw_value": 962,
+          "normalized": 19.2,
+          "weighted": 2.26
         },
         "regulatory": {
           "raw_value": 3,
@@ -1537,7 +1537,7 @@
     },
     {
       "date": "2026-02",
-      "score": 34.2,
+      "score": 43.6,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1557,14 +1557,14 @@
           "weighted": 13.59
         },
         "trends": {
-          "raw_value": 20.2,
-          "normalized": 20.2,
-          "weighted": 2.38
+          "raw_value": 6256.9,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 2100,
-          "normalized": 42.0,
-          "weighted": 4.94
+          "raw_value": 2110,
+          "normalized": 42.2,
+          "weighted": 4.96
         },
         "regulatory": {
           "raw_value": 3,
@@ -1576,9 +1576,9 @@
     },
     {
       "date": "2026-03",
-      "score": 43.3,
-      "phase": "Productivity",
-      "phase_range": "26-50",
+      "score": 51.7,
+      "phase": "Erosion",
+      "phase_range": "51-75",
       "components": {
         "employment": {
           "raw_value": 22440.0,
@@ -1596,12 +1596,12 @@
           "weighted": 17.65
         },
         "trends": {
-          "raw_value": 28.3,
-          "normalized": 28.3,
-          "weighted": 3.33
+          "raw_value": 8291.1,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 3992,
+          "raw_value": 3989,
           "normalized": 79.8,
           "weighted": 9.38
         },
@@ -1615,7 +1615,7 @@
     },
     {
       "date": "2026-04",
-      "score": 38.7,
+      "score": 46.7,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1635,14 +1635,14 @@
           "weighted": 10.73
         },
         "trends": {
-          "raw_value": 32.4,
-          "normalized": 32.4,
-          "weighted": 3.81
+          "raw_value": 8980.6,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 3980,
-          "normalized": 79.6,
-          "weighted": 9.36
+          "raw_value": 3984,
+          "normalized": 79.7,
+          "weighted": 9.37
         },
         "regulatory": {
           "raw_value": 4,
@@ -1654,7 +1654,7 @@
     },
     {
       "date": "2026-05",
-      "score": 41.5,
+      "score": 49.2,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -1674,14 +1674,14 @@
           "weighted": 12.35
         },
         "trends": {
-          "raw_value": 34.4,
-          "normalized": 34.4,
-          "weighted": 4.05
+          "raw_value": 9150.5,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 4388,
-          "normalized": 87.8,
-          "weighted": 10.33
+          "raw_value": 4401,
+          "normalized": 88.0,
+          "weighted": 10.35
         },
         "regulatory": {
           "raw_value": 4,
@@ -1693,9 +1693,9 @@
     },
     {
       "date": "2026-06",
-      "score": 44.3,
-      "phase": "Productivity",
-      "phase_range": "26-50",
+      "score": 52.3,
+      "phase": "Erosion",
+      "phase_range": "51-75",
       "components": {
         "employment": {
           "raw_value": 22502.0,
@@ -1713,14 +1713,14 @@
           "weighted": 15.25
         },
         "trends": {
-          "raw_value": 32.7,
-          "normalized": 32.7,
-          "weighted": 3.85
+          "raw_value": 8407.1,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 4620,
-          "normalized": 92.4,
-          "weighted": 10.87
+          "raw_value": 4630,
+          "normalized": 92.6,
+          "weighted": 10.89
         },
         "regulatory": {
           "raw_value": 4,
@@ -1732,9 +1732,9 @@
     },
     {
       "date": "2026-07",
-      "score": 44.0,
-      "phase": "Productivity",
-      "phase_range": "26-50",
+      "score": 52.5,
+      "phase": "Erosion",
+      "phase_range": "51-75",
       "components": {
         "employment": {
           "raw_value": 22496.0,
@@ -1752,28 +1752,28 @@
           "weighted": 13.56
         },
         "trends": {
-          "raw_value": 25.8,
-          "normalized": 25.8,
-          "weighted": 3.03
+          "raw_value": 6504.8,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 4886,
-          "normalized": 97.7,
-          "weighted": 11.49
+          "raw_value": 4912,
+          "normalized": 98.2,
+          "weighted": 11.55
         },
         "regulatory": {
-          "raw_value": 9,
-          "normalized": 45.0,
-          "weighted": 2.65
+          "raw_value": 8,
+          "normalized": 40.0,
+          "weighted": 2.36
         }
       },
       "trend": "flat"
     },
     {
       "date": "2026-08",
-      "score": 44.4,
-      "phase": "Productivity",
-      "phase_range": "26-50",
+      "score": 54.0,
+      "phase": "Erosion",
+      "phase_range": "51-75",
       "components": {
         "employment": {
           "raw_value": 22526.0,
@@ -1791,28 +1791,28 @@
           "weighted": 15.21
         },
         "trends": {
-          "raw_value": 15.6,
-          "normalized": 15.6,
-          "weighted": 1.83
+          "raw_value": 3788.0,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 5927,
+          "raw_value": 5938,
           "normalized": 100.0,
           "weighted": 11.76
         },
         "regulatory": {
-          "raw_value": 9,
-          "normalized": 45.0,
-          "weighted": 2.65
+          "raw_value": 8,
+          "normalized": 40.0,
+          "weighted": 2.36
         }
       },
-      "trend": "flat"
+      "trend": "up"
     },
     {
       "date": "2026-09",
-      "score": 41.5,
-      "phase": "Productivity",
-      "phase_range": "26-50",
+      "score": 52.2,
+      "phase": "Erosion",
+      "phase_range": "51-75",
       "components": {
         "employment": {
           "raw_value": 22534.0,
@@ -1830,28 +1830,28 @@
           "weighted": 13.45
         },
         "trends": {
-          "raw_value": 6.9,
-          "normalized": 6.9,
-          "weighted": 0.81
+          "raw_value": 1634.7,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 6919,
+          "raw_value": 6965,
           "normalized": 100.0,
           "weighted": 11.76
         },
         "regulatory": {
-          "raw_value": 9,
-          "normalized": 45.0,
-          "weighted": 2.65
+          "raw_value": 8,
+          "normalized": 40.0,
+          "weighted": 2.36
         }
       },
       "trend": "down"
     },
     {
       "date": "2026-10",
-      "score": 41.4,
-      "phase": "Productivity",
-      "phase_range": "26-50",
+      "score": 52.9,
+      "phase": "Erosion",
+      "phase_range": "51-75",
       "components": {
         "employment": {
           "raw_value": 22604.0,
@@ -1869,22 +1869,22 @@
           "weighted": 13.45
         },
         "trends": {
-          "raw_value": 4.7,
-          "normalized": 4.7,
-          "weighted": 0.55
+          "raw_value": 1227.5,
+          "normalized": 100.0,
+          "weighted": 11.76
         },
         "github": {
-          "raw_value": 7018,
+          "raw_value": 7108,
           "normalized": 100.0,
           "weighted": 11.76
         },
         "regulatory": {
-          "raw_value": 12,
-          "normalized": 60.0,
-          "weighted": 3.53
+          "raw_value": 13,
+          "normalized": 65.0,
+          "weighted": 3.83
         }
       },
-      "trend": "flat"
+      "trend": "up"
     }
   ],
   "events": [
