@@ -1,7 +1,10 @@
 {
   "as_of": "2026-12",
   "gate": "pass",
-  "gate_scope": "all_scored",
+  "gate_scope": [
+    "github",
+    "trends"
+  ],
   "scored_failures": [],
   "gating_failures": [],
   "signals": {
@@ -60,7 +63,7 @@
         "fresh": true
       },
       "n_records": 50,
-      "n_nonzero": 39,
+      "n_nonzero": 35,
       "newest": "2026-11",
       "lag_months": 1,
       "reason": "healthy"
@@ -74,10 +77,10 @@
         "has_nonzero": true,
         "fresh": true
       },
-      "n_records": 49,
-      "n_nonzero": 49,
-      "newest": "2026-11",
-      "lag_months": 1,
+      "n_records": 50,
+      "n_nonzero": 50,
+      "newest": "2026-12",
+      "lag_months": 0,
       "reason": "healthy"
     },
     "regulatory": {
