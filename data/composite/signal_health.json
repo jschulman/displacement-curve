@@ -62,10 +62,10 @@
         "has_nonzero": true,
         "fresh": true
       },
-      "n_records": 50,
-      "n_nonzero": 40,
-      "newest": "2026-11",
-      "lag_months": 1,
+      "n_records": 51,
+      "n_nonzero": 28,
+      "newest": "2026-12",
+      "lag_months": 0,
       "reason": "healthy"
     },
     "github": {
