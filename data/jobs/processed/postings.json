@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "BLS JOLTS",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-08",
     "mock": false
   },
   "monthly": [
@@ -735,16 +735,29 @@
     },
     {
       "date": "2026-09",
-      "total_postings_idx": 61.9,
+      "total_postings_idx": 63.0,
       "ai_postings_pct": null,
       "traditional_pct": null,
-      "openings_index": 0.619,
-      "hires_index": 0.807,
-      "hires_to_openings": 0.708,
-      "job_openings": 1310.0,
-      "hires": 927.0,
-      "separations": 955.0,
-      "quits": 463.0
+      "openings_index": 0.63,
+      "hires_index": 0.864,
+      "hires_to_openings": 0.745,
+      "job_openings": 1333.0,
+      "hires": 993.0,
+      "separations": 1018.0,
+      "quits": 489.0
+    },
+    {
+      "date": "2026-10",
+      "total_postings_idx": 68.1,
+      "ai_postings_pct": null,
+      "traditional_pct": null,
+      "openings_index": 0.681,
+      "hires_index": 0.875,
+      "hires_to_openings": 0.697,
+      "job_openings": 1441.0,
+      "hires": 1005.0,
+      "separations": 943.0,
+      "quits": 499.0
     }
   ],
   "firms": {}

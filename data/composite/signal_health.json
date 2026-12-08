@@ -1,10 +1,7 @@
 {
   "as_of": "2026-12",
   "gate": "pass",
-  "gate_scope": [
-    "github",
-    "trends"
-  ],
+  "gate_scope": "all_scored",
   "scored_failures": [],
   "gating_failures": [],
   "signals": {
@@ -47,10 +44,10 @@
         "has_nonzero": true,
         "fresh": true
       },
-      "n_records": 57,
-      "n_nonzero": 57,
-      "newest": "2026-09",
-      "lag_months": 3,
+      "n_records": 58,
+      "n_nonzero": 58,
+      "newest": "2026-10",
+      "lag_months": 2,
       "reason": "healthy"
     },
     "trends": {

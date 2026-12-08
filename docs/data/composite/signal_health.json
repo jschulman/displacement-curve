@@ -44,10 +44,10 @@
         "has_nonzero": true,
         "fresh": true
       },
-      "n_records": 57,
-      "n_nonzero": 57,
-      "newest": "2026-09",
-      "lag_months": 3,
+      "n_records": 58,
+      "n_nonzero": 58,
+      "newest": "2026-10",
+      "lag_months": 2,
       "reason": "healthy"
     },
     "trends": {
@@ -59,10 +59,10 @@
         "has_nonzero": true,
         "fresh": true
       },
-      "n_records": 50,
-      "n_nonzero": 39,
-      "newest": "2026-11",
-      "lag_months": 1,
+      "n_records": 51,
+      "n_nonzero": 36,
+      "newest": "2026-12",
+      "lag_months": 0,
       "reason": "healthy"
     },
     "github": {
@@ -74,10 +74,10 @@
         "has_nonzero": true,
         "fresh": true
       },
-      "n_records": 49,
-      "n_nonzero": 49,
-      "newest": "2026-11",
-      "lag_months": 1,
+      "n_records": 50,
+      "n_nonzero": 50,
+      "newest": "2026-12",
+      "lag_months": 0,
       "reason": "healthy"
     },
     "regulatory": {
