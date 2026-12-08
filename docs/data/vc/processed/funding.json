@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "SEC EDGAR Form D",
-    "last_updated": "2026-11-08",
+    "last_updated": "2026-12-08",
     "mock": false
   },
   "categories": {
@@ -642,8 +642,8 @@
         {
           "quarter": "2026-Q4",
           "funding_mm": 0.0,
-          "deal_count": 3,
-          "unknown_amount_deals": 3
+          "deal_count": 6,
+          "unknown_amount_deals": 6
         }
       ]
     }
@@ -764,8 +764,8 @@
     {
       "quarter": "2026-Q4",
       "total_funding_mm": 0.0,
-      "total_deals": 4,
-      "unknown_amount_deals": 4,
+      "total_deals": 7,
+      "unknown_amount_deals": 7,
       "cumulative_mm": 0.0
     }
   ]
