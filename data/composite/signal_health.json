@@ -2,7 +2,8 @@
   "as_of": "2026-12",
   "gate": "pass",
   "gate_scope": [
-    "employment"
+    "github",
+    "trends"
   ],
   "scored_failures": [],
   "gating_failures": [],
@@ -62,7 +63,7 @@
         "fresh": true
       },
       "n_records": 51,
-      "n_nonzero": 42,
+      "n_nonzero": 36,
       "newest": "2026-12",
       "lag_months": 0,
       "reason": "healthy"
