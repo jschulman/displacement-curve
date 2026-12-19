@@ -17,8 +17,8 @@
   },
   "citation": "Schulman, Jay. 'The Displacement Curve (The Canaries).' Plan for Thursday, observed 2026-12-15, https://jayschulman.com/canaries/displacement.",
   "provenance": {
-    "source_commit": "d2e1e06",
-    "last_checked": "2026-12-19T15:28:15Z",
+    "source_commit": "d28aea6",
+    "last_checked": "2026-12-19T15:33:47Z",
     "last_observed": "2026-12-15",
     "source_dates": {
       "employment": "2026-11",
@@ -586,7 +586,7 @@
       "schema_version": "1.0",
       "canary": "displacement",
       "as_of": "2026-12",
-      "last_checked": "2026-12-19T15:28:15Z",
+      "last_checked": "2026-12-19T15:33:47Z",
       "last_observed": "2026-12",
       "ok": true,
       "gate": "pass",
@@ -626,7 +626,7 @@
           "n_nonzero": 59,
           "newest": "2026-11",
           "last_observed": "2026-11",
-          "last_checked": "2026-12-19T15:28:15Z",
+          "last_checked": "2026-12-19T15:33:47Z",
           "lag_months": 1,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -646,7 +646,7 @@
           "n_nonzero": 93,
           "newest": "2026-06",
           "last_observed": "2026-06",
-          "last_checked": "2026-12-19T15:28:15Z",
+          "last_checked": "2026-12-19T15:33:47Z",
           "lag_months": 6,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -666,7 +666,7 @@
           "n_nonzero": 58,
           "newest": "2026-10",
           "last_observed": "2026-10",
-          "last_checked": "2026-12-19T15:28:15Z",
+          "last_checked": "2026-12-19T15:33:47Z",
           "lag_months": 2,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -686,7 +686,7 @@
           "n_nonzero": 40,
           "newest": "2026-12",
           "last_observed": "2026-12",
-          "last_checked": "2026-12-19T15:28:15Z",
+          "last_checked": "2026-12-19T15:33:47Z",
           "lag_months": 0,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -706,7 +706,7 @@
           "n_nonzero": 50,
           "newest": "2026-12",
           "last_observed": "2026-12",
-          "last_checked": "2026-12-19T15:28:15Z",
+          "last_checked": "2026-12-19T15:33:47Z",
           "lag_months": 0,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -726,7 +726,7 @@
           "n_nonzero": 12,
           "newest": "2026-12",
           "last_observed": "2026-12",
-          "last_checked": "2026-12-19T15:28:15Z",
+          "last_checked": "2026-12-19T15:33:47Z",
           "lag_months": 0,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -746,7 +746,7 @@
           "n_nonzero": 6,
           "newest": "2024-01",
           "last_observed": "2024-01",
-          "last_checked": "2026-12-19T15:28:15Z",
+          "last_checked": "2026-12-19T15:33:47Z",
           "lag_months": 35,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -766,7 +766,7 @@
           "n_nonzero": 0,
           "newest": "2026-12",
           "last_observed": "2026-12",
-          "last_checked": "2026-12-19T15:28:15Z",
+          "last_checked": "2026-12-19T15:33:47Z",
           "lag_months": 0,
           "consecutive_failures": 0,
           "reason": "every value is zero \u2014 collector is producing nothing usable"

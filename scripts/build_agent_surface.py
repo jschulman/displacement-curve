@@ -32,13 +32,18 @@ PHASE_STAGE = {
 }
 
 
-def _load(root, rel_path):
+def _load(root, rel_path, required=False):
     p = os.path.join(root, rel_path)
     try:
         with open(p, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except (OSError, json.JSONDecodeError):
-        return {}
+            data = json.load(f)
+        if not isinstance(data, dict):
+            raise ValueError(f"Expected JSON object in {rel_path}")
+        return data
+    except (OSError, json.JSONDecodeError, ValueError) as exc:
+        if required:
+            raise ValueError(f"Required input missing or invalid ({rel_path}): {exc}") from exc
+        return None
 
 
 def _git_sha(root):
@@ -60,31 +65,37 @@ def build(base_dir=None, as_of=None):
         now = now.replace(tzinfo=timezone.utc)
     now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")
 
-    comp = _load(root, "data/composite/displacement_index.json")
-    inflection = _load(root, "data/composite/inflection_distance.json")
+    comp = _load(root, "data/composite/displacement_index.json", required=True)
+    inflection = _load(root, "data/composite/inflection_distance.json") or {}
     health = _load(root, "data/composite/signal_health.json")
 
-    monthly = comp.get("monthly") or []
-    latest = monthly[-1] if monthly else {}
+    monthly = comp.get("monthly")
+    if not isinstance(monthly, list) or not monthly:
+        raise ValueError("data/composite/displacement_index.json is missing non-empty 'monthly' series")
+    latest = monthly[-1]
     score = latest.get("score")
     phase = latest.get("phase") or "Unknown"
     latest_month = latest.get("date") or "unknown"
 
     est = inflection.get("estimate") or {}
-    last_observed = comp.get("metadata", {}).get("last_updated") or latest_month
-    last_checked = health.get("last_checked") or now_iso
+    health_dict = health if isinstance(health, dict) else {}
+    last_observed = (comp.get("metadata") or {}).get("last_updated") or latest_month
+    last_checked = health_dict.get("last_checked") or now_iso
 
     source_dates = {
         key: sig.get("last_observed") or sig.get("newest")
-        for key, sig in (health.get("signals") or {}).items()
+        for key, sig in (health_dict.get("signals") or {}).items()
+        if isinstance(sig, dict)
     }
 
-    failing_signals = health.get("scored_failures") or []
+    failing_signals = health_dict.get("scored_failures") if isinstance(health_dict.get("scored_failures"), list) else []
     degraded = [
-        k for k, s in (health.get("signals") or {}).items()
-        if s.get("status") == "degraded"
+        k for k, s in (health_dict.get("signals") or {}).items()
+        if isinstance(s, dict) and s.get("status") == "degraded"
     ]
-    if failing_signals:
+    if not isinstance(health_dict.get("ok"), bool):
+        health_status = "unknown"
+    elif failing_signals or not health_dict["ok"]:
         health_status = "degraded"
     elif degraded:
         health_status = "partial"

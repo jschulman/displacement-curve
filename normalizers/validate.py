@@ -264,7 +264,12 @@ def validate(
         y, m = current_ym.split("-")
         today = date(int(y), int(m), 1)
 
-    prior = prior_health if prior_health is not None else _load_prior_health()
+    if prior_health is not None:
+        prior = prior_health
+    elif collector_failed is not None or collector_ok is not None:
+        prior = _load_prior_health()
+    else:
+        prior = {}
     prior_signals = (prior or {}).get("signals") or {}
     failed_set = {s.strip() for s in (collector_failed or []) if s and s.strip()}
     ok_set = {s.strip() for s in (collector_ok or []) if s and s.strip()}

@@ -72,7 +72,7 @@ class TestValidateHardening(unittest.TestCase):
     def test_live_health_separates_last_checked_and_last_observed_plus_quarterly_health(self):
         import validate as V  # noqa: E402
 
-        health = V.validate()
+        health = V.validate(prior_health={})
         self.assertEqual(health["schema_version"], "1.0")
         self.assertEqual(health["canary"], "displacement")
         self.assertTrue(health["ok"])
@@ -88,6 +88,22 @@ class TestValidateHardening(unittest.TestCase):
             self.assertIn("last_observed", sig)
             self.assertIn("consecutive_failures", sig)
             self.assertIn("status", sig)
+
+    def test_persisted_consecutive_failures_do_not_deadlock_recovery_unittest(self):
+        import validate as V  # noqa: E402
+
+        # Even if prior signal_health.json recorded 3 consecutive failures, a plain
+        # data-integrity validate() call (without collector flags) evaluates data files
+        # so daily.yml's pre-collection unittest step never blocks recovery.
+        with mock.patch.object(
+            V, "_load_prior_health", return_value={"signals": {"trends": {"consecutive_failures": 3}}}
+        ):
+            data_only = V.validate()
+            self.assertEqual(data_only["gate"], "pass")
+            # Passing collector_ok=['trends'] resets persisted failure count to 0.
+            recovered = V.validate(gate_signals=["trends", "github"], collector_ok=["trends"])
+            self.assertEqual(recovered["signals"]["trends"]["consecutive_failures"], 0)
+            self.assertEqual(recovered["gate"], "pass")
 
     def test_consecutive_collector_failures_degrade_then_fail_at_three(self):
         import validate as V  # noqa: E402
@@ -141,6 +157,18 @@ class TestAgentSurface(unittest.TestCase):
             with open(os.path.join(tmp, "docs", "llms.txt"), encoding="utf-8") as f:
                 llms_txt = f.read()
             self.assertIn("https://jayschulman.com/canaries/displacement", llms_txt)
+
+            # Missing signal_health.json must emit 'unknown', never 'healthy'
+            os.remove(os.path.join(tmp, "data", "composite", "signal_health.json"))
+            bas.build(base_dir=tmp, as_of=datetime(2026, 12, 19, 12, 0, tzinfo=timezone.utc))
+            with open(os.path.join(tmp, "docs", "v1", "displacement.json"), encoding="utf-8") as f:
+                payload_no_health = json.load(f)
+            self.assertEqual(payload_no_health["provenance"]["health"]["status"], "unknown")
+
+            # Missing required composite index must fail loud
+            os.remove(os.path.join(tmp, "data", "composite", "displacement_index.json"))
+            with self.assertRaises(ValueError):
+                bas.build(base_dir=tmp, as_of=datetime(2026, 12, 19, 12, 0, tzinfo=timezone.utc))
 
 
 if __name__ == "__main__":
