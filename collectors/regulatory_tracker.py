@@ -50,8 +50,11 @@ PROCESSED_DIR = os.path.join(DATA_DIR, "regulatory", "processed")
 
 MAX_RETRIES = 3
 RETRY_DELAY = 5  # seconds
-USER_AGENT = "DisplacementCurve/1.0 (pai@1to3.co)"
-GENERIC_USER_AGENT = "DisplacementCurve/1.0"
+
+try:
+    from collectors.sec_ua import GENERIC_USER_AGENT, sec_user_agent
+except ImportError:
+    from sec_ua import GENERIC_USER_AGENT, sec_user_agent
 
 # RSS / Atom feed URLs for each regulator
 REGULATOR_FEEDS = {
@@ -134,11 +137,8 @@ REGULATOR_FEEDS = {
 # ---------------------------------------------------------------------------
 
 def user_agent_for(url):
-    """Send the contact only to SEC hosts, whose policy asks for it."""
-    host = urlparse(url).hostname or ""
-    if host == "sec.gov" or host.endswith(".sec.gov"):
-        return USER_AGENT
-    return GENERIC_USER_AGENT
+    """Send the contact UA only to SEC hosts (from SEC_CONTACT_UA/PAI_CONTACT_UA)."""
+    return sec_user_agent(url)
 
 
 def fetch_feed(url):

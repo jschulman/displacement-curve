@@ -20,25 +20,62 @@ jobs:
         run: pip install -r requirements.txt
       - name: Run integrity tests
         run: python -m unittest discover -s tests
-      - name: Collect Google Trends data
-        continue-on-error: true
-        run: python collectors/google_trends.py
-      - name: Collect GitHub Activity data
-        run: python collectors/github_activity.py
+      - name: Collect daily signals (capture-and-report without silent swallow)
+        id: collectors
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Validate the signals this run collected
-        run: python normalizers/validate.py --signals trends,github
-      - name: Copy processed data to docs
         run: |
-          mkdir -p docs/data/bls/processed docs/data/trends/processed docs/data/github/processed
+          set +e
+          FAILED=()
+          OK=()
+
+          if python collectors/google_trends.py; then
+            OK+=("trends")
+          else
+            echo "::warning::collectors/google_trends.py failed; recording consecutive failure in signal_health.json"
+            FAILED+=("trends")
+          fi
+
+          if python collectors/github_activity.py; then
+            OK+=("github")
+          else
+            echo "::error::collectors/github_activity.py failed"
+            FAILED+=("github")
+          fi
+
+          echo "failed=$(IFS=,; echo "${FAILED[*]}")" >> "$GITHUB_OUTPUT"
+          echo "ok=$(IFS=,; echo "${OK[*]}")" >> "$GITHUB_OUTPUT"
+      - name: Record signal health and consecutive failures
+        run: |
+          python normalizers/validate.py --report-only --signals trends,github \
+            --collector-failed "${{ steps.collectors.outputs.failed }}" \
+            --collector-ok "${{ steps.collectors.outputs.ok }}"
+      - name: Copy processed data to docs and build agent surfaces
+        run: |
+          mkdir -p docs/data/bls/processed docs/data/trends/processed docs/data/github/processed docs/data/composite
           cp data/bls/processed/*.json docs/data/bls/processed/ 2>/dev/null || true
           cp data/trends/processed/*.json docs/data/trends/processed/ 2>/dev/null || true
           cp data/github/processed/*.json docs/data/github/processed/
-      - name: Commit and push
+          cp data/composite/signal_health.json docs/data/composite/
+          python scripts/build_agent_surface.py
+      - name: Commit and push healthy updates and signal_health.json
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/data/
+          git add data/ docs/data/ docs/v1/ docs/llms.txt
           git diff --staged --quiet || git commit -m "chore: daily data collection $(date -u +%Y-%m-%d)"
           git push
+      - name: Enforce daily health gate (fails on github error or trends consecutive_failures >= 3)
+        run: |
+          if [[ ",${{ steps.collectors.outputs.failed }}," == *",github,"* ]]; then
+            echo "::error::github_activity.py failed"
+            exit 1
+          fi
+          python -c '
+          import json, sys
+          with open("data/composite/signal_health.json", encoding="utf-8") as f:
+              h = json.load(f)
+          if h.get("gate") != "pass":
+              print("GATE FAIL:", h.get("gating_failures"), file=sys.stderr)
+              sys.exit(1)
+          '

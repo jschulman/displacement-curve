@@ -1,128 +1,190 @@
 {
+  "schema_version": "1.0",
+  "canary": "displacement",
   "as_of": "2026-12",
+  "last_checked": "2026-12-19T15:28:15Z",
+  "last_observed": "2026-12",
+  "ok": true,
   "gate": "pass",
   "gate_scope": "all_scored",
   "scored_failures": [],
   "gating_failures": [],
+  "quarterly_health": {
+    "rev_per_employee": {
+      "ok": true,
+      "last_observed": "2026-06",
+      "lag_months": 6,
+      "max_lag_mo": 6,
+      "at_lag_ceiling": true
+    },
+    "sec_workforce": {
+      "present": true,
+      "n_firms": 11,
+      "last_observed": "2026-10-15",
+      "age_days": 65,
+      "fresh": true,
+      "mock": false
+    }
+  },
   "signals": {
     "employment": {
       "scored": true,
       "ok": true,
+      "status": "healthy",
       "checks": {
         "present": true,
         "min_records": true,
         "has_nonzero": true,
-        "fresh": true
+        "fresh": true,
+        "collector_ok": true
       },
       "n_records": 59,
       "n_nonzero": 59,
       "newest": "2026-11",
+      "last_observed": "2026-11",
+      "last_checked": "2026-12-19T15:28:15Z",
       "lag_months": 1,
+      "consecutive_failures": 0,
       "reason": "healthy"
     },
     "rev_per_employee": {
       "scored": true,
       "ok": true,
+      "status": "healthy",
       "checks": {
         "present": true,
         "min_records": true,
         "has_nonzero": true,
-        "fresh": true
+        "fresh": true,
+        "collector_ok": true
       },
       "n_records": 93,
       "n_nonzero": 93,
       "newest": "2026-06",
+      "last_observed": "2026-06",
+      "last_checked": "2026-12-19T15:28:15Z",
       "lag_months": 6,
+      "consecutive_failures": 0,
       "reason": "healthy"
     },
     "job_ratio": {
       "scored": true,
       "ok": true,
+      "status": "healthy",
       "checks": {
         "present": true,
         "min_records": true,
         "has_nonzero": true,
-        "fresh": true
+        "fresh": true,
+        "collector_ok": true
       },
       "n_records": 58,
       "n_nonzero": 58,
       "newest": "2026-10",
+      "last_observed": "2026-10",
+      "last_checked": "2026-12-19T15:28:15Z",
       "lag_months": 2,
+      "consecutive_failures": 0,
       "reason": "healthy"
     },
     "trends": {
       "scored": true,
       "ok": true,
+      "status": "healthy",
       "checks": {
         "present": true,
         "min_records": true,
         "has_nonzero": true,
-        "fresh": true
+        "fresh": true,
+        "collector_ok": true
       },
       "n_records": 51,
-      "n_nonzero": 41,
+      "n_nonzero": 40,
       "newest": "2026-12",
+      "last_observed": "2026-12",
+      "last_checked": "2026-12-19T15:28:15Z",
       "lag_months": 0,
+      "consecutive_failures": 0,
       "reason": "healthy"
     },
     "github": {
       "scored": true,
       "ok": true,
+      "status": "healthy",
       "checks": {
         "present": true,
         "min_records": true,
         "has_nonzero": true,
-        "fresh": true
+        "fresh": true,
+        "collector_ok": true
       },
       "n_records": 50,
       "n_nonzero": 50,
       "newest": "2026-12",
+      "last_observed": "2026-12",
+      "last_checked": "2026-12-19T15:28:15Z",
       "lag_months": 0,
+      "consecutive_failures": 0,
       "reason": "healthy"
     },
     "regulatory": {
       "scored": true,
       "ok": true,
+      "status": "healthy",
       "checks": {
         "present": true,
         "min_records": true,
         "has_nonzero": true,
-        "fresh": true
+        "fresh": true,
+        "collector_ok": true
       },
       "n_records": 51,
       "n_nonzero": 12,
       "newest": "2026-12",
+      "last_observed": "2026-12",
+      "last_checked": "2026-12-19T15:28:15Z",
       "lag_months": 0,
+      "consecutive_failures": 0,
       "reason": "healthy"
     },
     "apprenticeship": {
       "scored": false,
       "ok": true,
+      "status": "healthy",
       "checks": {
         "present": true,
         "min_records": true,
         "has_nonzero": true,
-        "fresh": true
+        "fresh": true,
+        "collector_ok": true
       },
       "n_records": 9,
       "n_nonzero": 6,
       "newest": "2024-01",
+      "last_observed": "2024-01",
+      "last_checked": "2026-12-19T15:28:15Z",
       "lag_months": 35,
+      "consecutive_failures": 0,
       "reason": "healthy"
     },
     "vc_funding": {
       "scored": false,
       "ok": false,
+      "status": "failing",
       "checks": {
         "present": true,
         "min_records": true,
         "has_nonzero": false,
-        "fresh": true
+        "fresh": true,
+        "collector_ok": true
       },
       "n_records": 51,
       "n_nonzero": 0,
       "newest": "2026-12",
+      "last_observed": "2026-12",
+      "last_checked": "2026-12-19T15:28:15Z",
       "lag_months": 0,
+      "consecutive_failures": 0,
       "reason": "every value is zero \u2014 collector is producing nothing usable"
     }
   }

@@ -66,7 +66,10 @@ FIRM_NAMES = {
 
 EDGAR_COMPANY_FACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"
 
-USER_AGENT = "DisplacementCurve/1.0 (pai@1to3.co)"
+try:
+    from collectors.sec_ua import sec_user_agent
+except ImportError:
+    from sec_ua import sec_user_agent
 
 HEADCOUNT_TAG = "EntityNumberOfEmployees"
 HEADCOUNT_TAG_IFRS = "NumberOfEmployees"
@@ -87,7 +90,7 @@ def fetch_workforce_from_edgar(tickers):
     Returns dict keyed by ticker containing the full companyfacts JSON.
     """
     headers = {
-        "User-Agent": USER_AGENT,
+        "User-Agent": sec_user_agent(EDGAR_COMPANY_FACTS_URL),
         "Accept": "application/json",
     }
     raw_data = {}

@@ -43,12 +43,14 @@ import argparse
 import json
 import os
 import sys
-from datetime import date
+from datetime import date, datetime, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import composite_index as ci  # noqa: E402  reuse the exact extractors the composite scores
 
 HEALTH_PATH = os.path.join(ci.DATA_DIR, "composite", "signal_health.json")
+SEC_WORKFORCE_PATH = os.path.join(ci.DATA_DIR, "sec", "processed", "workforce.json")
+MAX_CONSECUTIVE_COLLECTOR_FAILURES = 3
 
 # Per-signal health contract.
 #   scored        — does this signal feed the composite score? Only scored-signal
@@ -96,8 +98,18 @@ def _newest_non_future(series, current_idx):
     return max(dated, key=lambda t: t[1])
 
 
-def check_signal(key, series, rule, current_idx):
+def check_signal(
+    key,
+    series,
+    rule,
+    current_idx,
+    now_iso=None,
+    file_last_updated=None,
+    consecutive_failures=0,
+    collector_failed=False,
+):
     """Return a health record for one signal. `ok` is the AND of all applicable checks."""
+    checked_at = now_iso or datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     checks = {}
 
     # present — the extractor produced at least one value. An empty extract from a
@@ -107,11 +119,15 @@ def check_signal(key, series, rule, current_idx):
         return {
             "scored": rule["scored"],
             "ok": False if rule["scored"] else True,  # informational-absent doesn't block
+            "status": "failing" if rule["scored"] else "missing",
             "checks": checks,
             "n_records": 0,
             "n_nonzero": 0,
             "newest": None,
+            "last_observed": file_last_updated,
+            "last_checked": checked_at,
             "lag_months": None,
+            "consecutive_failures": consecutive_failures,
             "reason": "extractor returned no values (missing file, unparseable, or shape drift)",
         }
 
@@ -123,6 +139,7 @@ def check_signal(key, series, rule, current_idx):
     checks["min_records"] = n >= rule["min_records"]
     checks["has_nonzero"] = n_nonzero > 0
     checks["fresh"] = lag is not None and lag <= rule["max_lag_mo"]
+    checks["collector_ok"] = consecutive_failures < MAX_CONSECUTIVE_COLLECTOR_FAILURES
 
     ok = all(checks.values())
     reasons = []
@@ -134,28 +151,95 @@ def check_signal(key, series, rule, current_idx):
         reasons.append(
             f"newest non-future data is {newest_ym} ({lag} months stale, max {rule['max_lag_mo']})"
         )
+    if not checks["collector_ok"]:
+        reasons.append(
+            f"collector failed {consecutive_failures} consecutive runs (threshold {MAX_CONSECUTIVE_COLLECTOR_FAILURES})"
+        )
+    elif collector_failed:
+        reasons.append(
+            f"collector run failed ({consecutive_failures}/{MAX_CONSECUTIVE_COLLECTOR_FAILURES} consecutive failures)"
+        )
+
+    if not ok:
+        status = "failing"
+    elif collector_failed or consecutive_failures > 0:
+        status = "degraded"
+    else:
+        status = "healthy"
 
     return {
         "scored": rule["scored"],
         "ok": ok,
+        "status": status,
         "checks": checks,
         "n_records": n,
         "n_nonzero": n_nonzero,
         "newest": newest_ym,
+        "last_observed": newest_ym or file_last_updated,
+        "last_checked": checked_at,
         "lag_months": lag,
+        "consecutive_failures": consecutive_failures,
         "reason": "; ".join(reasons) if reasons else "healthy",
     }
 
 
-def validate(current_ym=None, gate_signals=None):
+def _load_prior_health():
+    try:
+        with open(HEALTH_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def _check_quarterly_health(rev_record, ref_date):
+    """Inspect quarterly rev_per_employee lag and SEC workforce freshness."""
+    sec_data = ci.load_json(SEC_WORKFORCE_PATH)
+    sec_meta = (sec_data or {}).get("metadata") or {}
+    sec_firms = (sec_data or {}).get("firms") or {}
+    sec_last_updated = sec_meta.get("last_updated")
+    sec_age_days = None
+    if isinstance(sec_last_updated, str) and len(sec_last_updated) >= 10:
+        try:
+            sec_age_days = max(0, (ref_date - date.fromisoformat(sec_last_updated[:10])).days)
+        except ValueError:
+            sec_age_days = None
+
+    max_lag = HEALTH_RULES["rev_per_employee"]["max_lag_mo"]
+    lag = rev_record.get("lag_months")
+    at_ceiling = lag is not None and lag >= max_lag
+    return {
+        "rev_per_employee": {
+            "ok": rev_record["ok"],
+            "last_observed": rev_record.get("last_observed"),
+            "lag_months": lag,
+            "max_lag_mo": max_lag,
+            "at_lag_ceiling": at_ceiling,
+        },
+        "sec_workforce": {
+            "present": bool(sec_data) and len(sec_firms) > 0,
+            "n_firms": len(sec_firms) if isinstance(sec_firms, dict) else 0,
+            "last_observed": sec_last_updated,
+            "age_days": sec_age_days,
+            "fresh": sec_age_days is not None and sec_age_days <= 115,
+            "mock": bool(sec_meta.get("mock", False)),
+        },
+    }
+
+
+def validate(
+    current_ym=None,
+    gate_signals=None,
+    collector_failed=None,
+    collector_ok=None,
+    prior_health=None,
+    as_of_dt=None,
+):
     """Run every signal through its health contract. Returns the full health dict.
 
     `gate_signals` optionally restricts which scored signals set the FAIL verdict —
     every signal is still checked and reported, but only the named ones can fail the
-    gate. This lets each collection workflow hard-fail on the signal IT just produced
-    (turning that job red at the point of breakage) without being blocked by an
-    unrelated signal that happens to be mid-cycle. The publish path passes no
-    restriction, so it enforces the full scored set.
+    gate. `collector_failed` / `collector_ok` maintain `consecutive_failures` across
+    runs (degrading on 1–2 consecutive failures and failing the gate at >=3).
     """
     # scored field must match ci.WEIGHTS exactly — guard against silent drift.
     for key, rule in HEALTH_RULES.items():
@@ -166,19 +250,54 @@ def validate(current_ym=None, gate_signals=None):
                 f"{'is' if in_weights else 'is NOT'} in WEIGHTS — reconcile before running"
             )
 
+    now_dt = as_of_dt or datetime.now(timezone.utc)
+    if now_dt.tzinfo is None:
+        now_dt = now_dt.replace(tzinfo=timezone.utc)
+    now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+
     if current_ym is None:
         today = date.today()
         current_idx = today.year * 12 + today.month
         current_ym = f"{today.year}-{today.month:02d}"
     else:
         current_idx = _month_index(current_ym)
+        y, m = current_ym.split("-")
+        today = date(int(y), int(m), 1)
+
+    prior = prior_health if prior_health is not None else _load_prior_health()
+    prior_signals = (prior or {}).get("signals") or {}
+    failed_set = {s.strip() for s in (collector_failed or []) if s and s.strip()}
+    ok_set = {s.strip() for s in (collector_ok or []) if s and s.strip()}
 
     signal_data = {k: ci.load_json(p) for k, p in ci.SIGNAL_FILES.items()}
 
     results = {}
+    observed_dates = []
     for key, rule in HEALTH_RULES.items():
-        series = ci.EXTRACTORS[key](signal_data.get(key))
-        results[key] = check_signal(key, series, rule, current_idx)
+        raw = signal_data.get(key)
+        file_lu = (raw or {}).get("metadata", {}).get("last_updated") if isinstance(raw, dict) else None
+        prev_cf = int((prior_signals.get(key) or {}).get("consecutive_failures") or 0)
+        if key in failed_set:
+            cf = prev_cf + 1
+        elif key in ok_set:
+            cf = 0
+        else:
+            cf = prev_cf
+
+        series = ci.EXTRACTORS[key](raw)
+        rec = check_signal(
+            key,
+            series,
+            rule,
+            current_idx,
+            now_iso=now_iso,
+            file_last_updated=file_lu,
+            consecutive_failures=cf,
+            collector_failed=(key in failed_set),
+        )
+        results[key] = rec
+        if rec.get("last_observed"):
+            observed_dates.append(rec["last_observed"])
 
     scored_fail = [k for k, r in results.items() if r["scored"] and not r["ok"]]
     if gate_signals is not None:
@@ -189,12 +308,19 @@ def validate(current_ym=None, gate_signals=None):
     else:
         gating_fail = scored_fail
 
+    gate = "pass" if not gating_fail else "FAIL"
     return {
+        "schema_version": "1.0",
+        "canary": "displacement",
         "as_of": current_ym,
-        "gate": "pass" if not gating_fail else "FAIL",
+        "last_checked": now_iso,
+        "last_observed": max(observed_dates) if observed_dates else None,
+        "ok": gate == "pass",
+        "gate": gate,
         "gate_scope": sorted(gate_signals) if gate_signals is not None else "all_scored",
         "scored_failures": scored_fail,       # every failing scored signal, for the report
         "gating_failures": gating_fail,       # the subset that actually fails the gate
+        "quarterly_health": _check_quarterly_health(results["rev_per_employee"], today),
         "signals": results,
     }
 
@@ -237,12 +363,23 @@ def main():
                         help="Print and write the report but always exit 0")
     parser.add_argument("--signals", metavar="a,b,c",
                         help="Only these scored signals set the exit code (all are still reported)")
+    parser.add_argument("--collector-failed", metavar="a,b",
+                        help="Comma-separated signals whose collector run failed (increments consecutive_failures)")
+    parser.add_argument("--collector-ok", metavar="a,b",
+                        help="Comma-separated signals whose collector run succeeded (resets consecutive_failures)")
     parser.add_argument("--as-of", metavar="YYYY-MM",
                         help="Treat this month as 'now' (for testing freshness)")
     args = parser.parse_args()
 
-    gate_signals = [s.strip() for s in args.signals.split(",")] if args.signals else None
-    health = validate(current_ym=args.as_of, gate_signals=gate_signals)
+    gate_signals = [s.strip() for s in args.signals.split(",") if s.strip()] if args.signals else None
+    failed = [s.strip() for s in args.collector_failed.split(",") if s.strip()] if args.collector_failed else None
+    ok_list = [s.strip() for s in args.collector_ok.split(",") if s.strip()] if args.collector_ok else None
+    health = validate(
+        current_ym=args.as_of,
+        gate_signals=gate_signals,
+        collector_failed=failed,
+        collector_ok=ok_list,
+    )
     print_report(health)
     save_health(health)
 

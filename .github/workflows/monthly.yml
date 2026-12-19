@@ -26,17 +26,21 @@ jobs:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
       - name: Collect VC funding data (informational — retired from the composite)
         run: python collectors/vc_funding.py
+        env:
+          SEC_CONTACT_UA: ${{ secrets.SEC_CONTACT_UA }}
       - name: Validate the signal this run collected
-        run: python normalizers/validate.py --signals employment
-      - name: Copy processed data to docs
+        run: python normalizers/validate.py --signals employment --collector-ok employment
+      - name: Copy processed data to docs and build agent surfaces
         run: |
-          mkdir -p docs/data/bls/processed docs/data/vc/processed
+          mkdir -p docs/data/bls/processed docs/data/vc/processed docs/data/composite
           cp data/bls/processed/*.json docs/data/bls/processed/
           cp data/vc/processed/*.json docs/data/vc/processed/
+          cp data/composite/signal_health.json docs/data/composite/
+          python scripts/build_agent_surface.py
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/data/
+          git add data/ docs/data/ docs/v1/ docs/llms.txt
           git diff --staged --quiet || git commit -m "chore: monthly BLS + VC data collection $(date -u +%Y-%m-%d)"
           git push

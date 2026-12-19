@@ -64,7 +64,10 @@ FIRM_NAMES = {
 
 EDGAR_COMPANY_FACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json"
 
-USER_AGENT = "DisplacementCurve/1.0 (pai@1to3.co)"
+try:
+    from collectors.sec_ua import sec_user_agent
+except ImportError:
+    from sec_ua import sec_user_agent
 
 # XBRL revenue tags in preference order (us-gaap namespace)
 REVENUE_TAGS_USGAAP = [
@@ -102,7 +105,7 @@ def fetch_earnings_from_edgar(tickers):
     JSON response from EDGAR.
     """
     headers = {
-        "User-Agent": USER_AGENT,
+        "User-Agent": sec_user_agent(EDGAR_COMPANY_FACTS_URL),
         "Accept": "application/json",
     }
     raw_data = {}

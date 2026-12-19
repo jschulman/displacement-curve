@@ -29,17 +29,19 @@ jobs:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
       - name: Collect regulatory guidance data
         run: python collectors/regulatory_tracker.py
+        env:
+          SEC_CONTACT_UA: ${{ secrets.SEC_CONTACT_UA }}
       - name: Collect apprenticeship youth-share (Census ACS)
         run: python collectors/youth_share.py --years 2015-$(date -u +%Y)
         env:
           CENSUS_API_KEY: ${{ secrets.CENSUS_API_KEY }}
       - name: Validate signal health (fails the run if a scored signal is dead)
-        run: python normalizers/validate.py
+        run: python normalizers/validate.py --collector-ok job_ratio,regulatory,apprenticeship
       - name: Recompute composite displacement index
         run: python normalizers/composite_index.py
       - name: Compute Apprenticeship Inflection Distance
         run: python normalizers/inflection_distance.py
-      - name: Copy processed data to docs
+      - name: Copy processed data to docs and build agent surfaces
         run: |
           mkdir -p docs/data/jobs/processed
           cp data/jobs/processed/*.json docs/data/jobs/processed/
@@ -49,6 +51,7 @@ jobs:
           cp data/composite/*.json docs/data/composite/ 2>/dev/null || true
           mkdir -p docs/data/apprenticeship/processed
           cp data/apprenticeship/processed/*.json docs/data/apprenticeship/processed/
+          python scripts/build_agent_surface.py
       - name: Set up Node (for static chart render)
         uses: actions/setup-node@v4
         with:
@@ -61,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/data/ docs/displacement-index.png
+          git add data/ docs/data/ docs/displacement-index.png docs/v1/ docs/llms.txt
           git diff --staged --quiet || git commit -m "chore: weekly data collection $(date -u +%Y-%m-%d)"
           git pull --rebase --autostash origin main
           git push origin main

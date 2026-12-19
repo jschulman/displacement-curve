@@ -22,21 +22,27 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Collect earnings data
         run: python collectors/earnings_transcripts.py
+        env:
+          SEC_CONTACT_UA: ${{ secrets.SEC_CONTACT_UA }}
       - name: Collect SEC workforce data
         run: python collectors/sec_workforce.py
+        env:
+          SEC_CONTACT_UA: ${{ secrets.SEC_CONTACT_UA }}
       - name: Run normalizer
         run: python normalizers/earnings_normalizer.py
       - name: Validate the signal this run collected
-        run: python normalizers/validate.py --signals rev_per_employee
-      - name: Copy to docs
+        run: python normalizers/validate.py --signals rev_per_employee --collector-ok rev_per_employee
+      - name: Copy to docs and build agent surfaces
         run: |
-          mkdir -p docs/data/earnings/processed docs/data/sec/processed
+          mkdir -p docs/data/earnings/processed docs/data/sec/processed docs/data/composite
           cp data/earnings/processed/*.json docs/data/earnings/processed/
           cp data/sec/processed/*.json docs/data/sec/processed/
+          cp data/composite/signal_health.json docs/data/composite/
+          python scripts/build_agent_surface.py
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/data/
+          git add data/ docs/data/ docs/v1/ docs/llms.txt
           git diff --staged --quiet || git commit -m "chore: quarterly earnings + workforce data $(date -u +%Y-%m-%d)"
           git push

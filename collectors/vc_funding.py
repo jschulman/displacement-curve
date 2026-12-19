@@ -61,7 +61,10 @@ AI_KEYWORDS = [
 MAX_RETRIES = 3
 RETRY_DELAY = 5  # seconds
 
-USER_AGENT = "DisplacementCurve/1.0 (pai@1to3.co)"
+try:
+    from collectors.sec_ua import sec_user_agent
+except ImportError:
+    from sec_ua import sec_user_agent
 
 
 # ---------------------------------------------------------------------------
@@ -77,7 +80,7 @@ def fetch_edgar_form_d(start_year, end_year):
     category. For now, the live endpoint is structured but would need
     EDGAR API access and parsing logic for real deployment.
     """
-    headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+    headers = {"User-Agent": sec_user_agent("https://efts.sec.gov/LATEST/search-index"), "Accept": "application/json"}
 
     all_filings = []
 
