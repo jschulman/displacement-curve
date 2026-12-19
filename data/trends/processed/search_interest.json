@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "Google Trends",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "mock": false,
     "baseline": "2023-01 = 100"
   },
@@ -131,91 +131,91 @@
         },
         {
           "date": "2025-03",
-          "value": 0.4
+          "value": 0.3
         },
         {
           "date": "2025-04",
-          "value": 0.5
+          "value": 0.4
         },
         {
           "date": "2025-05",
-          "value": 0.7
+          "value": 0.6
         },
         {
           "date": "2025-06",
-          "value": 7.1
+          "value": 7.8
         },
         {
           "date": "2025-07",
-          "value": 17.1
+          "value": 17.7
         },
         {
           "date": "2025-08",
-          "value": 28.4
+          "value": 29.2
         },
         {
           "date": "2025-09",
-          "value": 40.1
+          "value": 40.2
         },
         {
           "date": "2025-10",
-          "value": 42.6
+          "value": 42.5
         },
         {
           "date": "2025-11",
-          "value": 41.1
+          "value": 39.9
         },
         {
           "date": "2025-12",
-          "value": 28.0
+          "value": 26.9
         },
         {
           "date": "2026-01",
-          "value": 24.3
+          "value": 22.5
         },
         {
           "date": "2026-02",
-          "value": 26.4
+          "value": 25.2
         },
         {
           "date": "2026-03",
-          "value": 37.2
+          "value": 36.4
         },
         {
           "date": "2026-04",
-          "value": 44.3
+          "value": 44.2
         },
         {
           "date": "2026-05",
-          "value": 49.3
+          "value": 48.9
         },
         {
           "date": "2026-06",
-          "value": 51.3
+          "value": 50.6
         },
         {
           "date": "2026-07",
-          "value": 42.6
+          "value": 41.4
         },
         {
           "date": "2026-08",
-          "value": 26.7
+          "value": 26.0
         },
         {
           "date": "2026-09",
-          "value": 12.3
+          "value": 10.2
         },
         {
           "date": "2026-10",
-          "value": 8.2
+          "value": 6.8
         },
         {
           "date": "2026-11",
-          "value": 11.0
+          "value": 9.6
         },
         {
           "date": "2026-12",
-          "value": 11.8
+          "value": 11.3
         }
       ]
     },
@@ -428,7 +428,7 @@
         },
         {
           "date": "2026-12",
-          "value": 16.7
+          "value": 30.3
         }
       ]
     },
@@ -557,79 +557,79 @@
         },
         {
           "date": "2025-03",
-          "value": 0.7
+          "value": 0.0
         },
         {
           "date": "2025-04",
-          "value": 0.7
+          "value": 0.0
         },
         {
           "date": "2025-05",
-          "value": 0.7
+          "value": 0.0
         },
         {
           "date": "2025-06",
-          "value": 4.1
+          "value": 3.4
         },
         {
           "date": "2025-07",
-          "value": 11.3
+          "value": 7.7
         },
         {
           "date": "2025-08",
-          "value": 20.1
+          "value": 14.4
         },
         {
           "date": "2025-09",
-          "value": 29.2
+          "value": 23.0
         },
         {
           "date": "2025-10",
-          "value": 28.4
+          "value": 21.7
         },
         {
           "date": "2025-11",
-          "value": 25.0
+          "value": 19.6
         },
         {
           "date": "2025-12",
-          "value": 15.5
+          "value": 10.9
         },
         {
           "date": "2026-01",
-          "value": 15.8
+          "value": 14.2
         },
         {
           "date": "2026-02",
-          "value": 16.8
+          "value": 18.1
         },
         {
           "date": "2026-03",
-          "value": 27.7
+          "value": 30.5
         },
         {
           "date": "2026-04",
-          "value": 30.9
+          "value": 36.5
         },
         {
           "date": "2026-05",
-          "value": 36.6
+          "value": 41.5
         },
         {
           "date": "2026-06",
-          "value": 33.8
+          "value": 35.6
         },
         {
           "date": "2026-07",
-          "value": 27.4
+          "value": 25.4
         },
         {
           "date": "2026-08",
-          "value": 15.3
+          "value": 12.0
         },
         {
           "date": "2026-09",
-          "value": 3.5
+          "value": 2.2
         },
         {
           "date": "2026-10",
@@ -637,11 +637,11 @@
         },
         {
           "date": "2026-11",
-          "value": 0.1
+          "value": 0.0
         },
         {
           "date": "2026-12",
-          "value": 2.1
+          "value": 1.9
         }
       ]
     },
@@ -678,23 +678,23 @@
         },
         {
           "date": "2023-04",
-          "value": 0.0
+          "value": 0.2
         },
         {
           "date": "2023-05",
-          "value": 0.0
+          "value": 0.2
         },
         {
           "date": "2023-06",
-          "value": 0.0
+          "value": 0.5
         },
         {
           "date": "2023-07",
-          "value": 0.0
+          "value": 0.3
         },
         {
           "date": "2023-08",
-          "value": 0.0
+          "value": 0.3
         },
         {
           "date": "2023-09",
@@ -714,15 +714,15 @@
         },
         {
           "date": "2024-01",
-          "value": 0.0
+          "value": 0.2
         },
         {
           "date": "2024-02",
-          "value": 0.3
+          "value": 0.2
         },
         {
           "date": "2024-03",
-          "value": 0.3
+          "value": 0.5
         },
         {
           "date": "2024-04",
@@ -730,11 +730,11 @@
         },
         {
           "date": "2024-05",
-          "value": 0.4
+          "value": 0.3
         },
         {
           "date": "2024-06",
-          "value": 0.4
+          "value": 0.0
         },
         {
           "date": "2024-07",
@@ -742,119 +742,119 @@
         },
         {
           "date": "2024-08",
-          "value": 0.3
+          "value": 0.4
         },
         {
           "date": "2024-09",
-          "value": 0.3
+          "value": 0.7
         },
         {
           "date": "2024-10",
-          "value": 0.3
+          "value": 0.8
         },
         {
           "date": "2024-11",
-          "value": 1.0
+          "value": 1.1
         },
         {
           "date": "2024-12",
-          "value": 1.0
+          "value": 0.8
         },
         {
           "date": "2025-01",
-          "value": 1.9
+          "value": 0.7
         },
         {
           "date": "2025-02",
-          "value": 2.8
+          "value": 1.9
         },
         {
           "date": "2025-03",
-          "value": 3.7
+          "value": 2.9
         },
         {
           "date": "2025-04",
-          "value": 3.8
+          "value": 3.5
         },
         {
           "date": "2025-05",
-          "value": 2.2
+          "value": 2.4
         },
         {
           "date": "2025-06",
-          "value": 7.7
+          "value": 7.5
         },
         {
           "date": "2025-07",
-          "value": 15.7
+          "value": 14.8
         },
         {
           "date": "2025-08",
-          "value": 24.4
+          "value": 23.2
         },
         {
           "date": "2025-09",
-          "value": 30.2
+          "value": 29.5
         },
         {
           "date": "2025-10",
-          "value": 29.4
+          "value": 29.3
         },
         {
           "date": "2025-11",
-          "value": 29.2
+          "value": 28.9
         },
         {
           "date": "2025-12",
-          "value": 26.8
+          "value": 26.1
         },
         {
           "date": "2026-01",
-          "value": 32.8
+          "value": 31.8
         },
         {
           "date": "2026-02",
-          "value": 43.4
+          "value": 42.8
         },
         {
           "date": "2026-03",
-          "value": 56.0
+          "value": 55.4
         },
         {
           "date": "2026-04",
-          "value": 60.6
+          "value": 60.2
         },
         {
           "date": "2026-05",
-          "value": 59.9
+          "value": 59.7
         },
         {
           "date": "2026-06",
-          "value": 54.9
+          "value": 55.2
         },
         {
           "date": "2026-07",
-          "value": 42.4
+          "value": 42.3
         },
         {
           "date": "2026-08",
-          "value": 25.6
+          "value": 26.1
         },
         {
           "date": "2026-09",
-          "value": 12.8
+          "value": 11.7
         },
         {
           "date": "2026-10",
-          "value": 11.0
+          "value": 10.6
         },
         {
           "date": "2026-11",
-          "value": 11.9
+          "value": 10.5
         },
         {
           "date": "2026-12",
-          "value": 11.1
+          "value": 10.6
         }
       ]
     }
