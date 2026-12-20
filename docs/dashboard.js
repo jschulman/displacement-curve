@@ -19,11 +19,12 @@
     composite: "data/composite/displacement_index.json",
     inflection: "data/composite/inflection_distance.json",
     youth: "data/apprenticeship/processed/collapse.json",
+    pricing: "data/pricing/processed/pricing_shift.json",
   };
 
   // ---- State ----
   let state = {
-    data: { employment: null, trends: null, github: null, earnings: null, workforce: null, vc: null, jobs: null, regulatory: null, composite: null, inflection: null, youth: null },
+    data: { employment: null, trends: null, github: null, earnings: null, workforce: null, vc: null, jobs: null, regulatory: null, composite: null, inflection: null, youth: null, pricing: null },
     expandedSignal: null,
     sparkCharts: {},
     expandedChart: null,
@@ -409,6 +410,24 @@
     "Erosion": "Revenue per employee diverging from headcount. Job mix shifting.",
     "Displacement": "Employment declining. Funding pouring into replacements.",
   };
+
+  // ---- Pricing Shift (companies disclosing outcome-based pricing, SEC filings) ----
+  function getPricingSummary(pricingData) {
+    var rows = pricingData && pricingData.quarterly;
+    if (!rows || rows.length === 0) return null;
+    var latest = rows[rows.length - 1];
+    var yearAgo = rows.length >= 5 ? rows[rows.length - 5] : null;
+    var delta = yearAgo ? latest.adopted - yearAgo.adopted : 0;
+    return {
+      value: latest.adopted,
+      formatted: latest.adopted + (latest.adopted === 1 ? " company" : " companies"),
+      mom: delta,
+      momFormatted: yearAgo ? (delta >= 0 ? "+" : "") + delta + " vs " + yearAgo.quarter : "No prior year",
+      date: pricingData.metadata.last_updated,
+      sparkLabels: rows.map(function (d) { return d.quarter; }),
+      sparkData: rows.map(function (d) { return d.adopted; }),
+    };
+  }
 
   // ---- Regulatory Summary ----
   function getRegulatorySummary(regData) {
@@ -840,6 +859,7 @@
     if (signal === "jobs") sparkColor = "#d2a8ff";
     if (signal === "youth") sparkColor = "#f0883e";
     if (signal === "regulatory") sparkColor = "#f0883e";
+    if (signal === "pricing") sparkColor = "#3fb950";
 
     createSparkline(
       "spark-" + signal,
@@ -1447,6 +1467,98 @@
     });
   }
 
+  function renderExpandedPricing(pricingData) {
+    var ctx = document.getElementById("expanded-chart");
+    if (state.expandedChart) state.expandedChart.destroy();
+    var rows = pricingData.quarterly || [];
+    function bar(label, segment, color) {
+      return {
+        label: label, type: "bar", stack: "adopted", backgroundColor: color, order: 2,
+        data: rows.map(function (d) { return d.adopted_by_segment[segment]; }),
+      };
+    }
+    state.expandedChart = new Chart(ctx, {
+      type: "bar",
+      data: {
+        labels: rows.map(function (d) { return d.quarter + (d.partial ? " (to date)" : ""); }),
+        datasets: [
+          bar("Adopted: services", "services", "#3fb950"),
+          bar("Adopted: software", "software", "#58a6ff"),
+          bar("Adopted: other", "other", "#8b949e"),
+          {
+            label: "Names it as a risk or market shift", type: "line", order: 1,
+            data: rows.map(function (d) { return d.risk; }),
+            borderColor: "#f0883e", backgroundColor: "#f0883e", borderWidth: 2, pointRadius: 3,
+          },
+        ],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: true, position: "top", labels: { padding: 16 } },
+          tooltip: { mode: "index", intersect: false },
+        },
+        scales: {
+          x: { stacked: true, grid: { color: "rgba(48, 54, 61, 0.5)" } },
+          y: {
+            beginAtZero: true, ticks: { precision: 0 },
+            title: { display: true, text: "Companies, trailing 12 months" },
+            grid: { color: "rgba(48, 54, 61, 0.5)" },
+          },
+        },
+        interaction: { mode: "index", intersect: false },
+      },
+    });
+    renderPricingEvidence(pricingData);
+  }
+
+  // One source passage per adopter in the latest window. Filing text is untrusted,
+  // so it is only ever written with textContent.
+  // Long or mid-word passages (bulleted filings) are cut to whole words around
+  // the pricing phrase. The full passage stays in the data file.
+  function quoteForDisplay(text) {
+    var limit = 320;
+    if (text.length <= limit && !/^[a-z]/.test(text)) return text;
+    var hit = Math.max(0, text.search(/outcome-based|results-as-a-service/i));
+    var start = Math.max(0, hit - 160);
+    var end = Math.min(text.length, start + limit);
+    var cut = text.slice(start, end);
+    if (start > 0 || /^[a-z]/.test(text)) cut = "\u2026" + cut.replace(/^\S*\s+/, "");
+    if (end < text.length) cut = cut.replace(/\s+\S*$/, "") + "\u2026";
+    return cut;
+  }
+
+  function renderPricingEvidence(pricingData) {
+    var box = document.getElementById("expanded-evidence");
+    if (!box) return;
+    box.textContent = "";
+    var rows = pricingData.quarterly || [];
+    var end = rows.length ? rows[rows.length - 1].window_end : "";
+    var start = (Number(end.slice(0, 4)) - 1) + end.slice(4);
+    var seen = {};
+    var list = document.createElement("ul");
+    (pricingData.filings || []).forEach(function (f) {
+      if (f.label !== "adopted" || seen[f.cik] || f.filed <= start || f.filed > end) return;
+      seen[f.cik] = true;
+      var passage = f.passages.filter(function (p) { return p.label === "adopted"; })[0];
+      var item = document.createElement("li");
+      var link = document.createElement("a");
+      link.href = f.url;
+      link.target = "_blank";
+      link.rel = "noopener";
+      link.textContent = f.filer + ", " + f.form + " filed " + f.filed;
+      item.appendChild(link);
+      item.appendChild(document.createTextNode(": \u201c" + quoteForDisplay(passage.text) + "\u201d"));
+      list.appendChild(item);
+    });
+    var heading = document.createElement("h3");
+    heading.textContent = "What the adopters say";
+    box.appendChild(heading);
+    box.appendChild(list);
+    box.hidden = false;
+  }
+
   // ---- Expand / Collapse ----
 
   function expandSignal(signal) {
@@ -1470,6 +1582,8 @@
 
     state.expandedSignal = signal;
     section.hidden = false;
+    var evidence = document.getElementById("expanded-evidence");
+    if (evidence) evidence.hidden = true; // only the pricing view fills this
 
     var titles = {
       employment: "Professional Services Employment (BLS)",
@@ -1481,6 +1595,7 @@
       jobs: "Professional-Services Hiring (BLS JOLTS)",
       youth: "Apprenticeship Pipeline — Youth Share (Census ACS)",
       regulatory: "Regulatory Guidance (Fed / OCC / SEC / EU / NIST)",
+      pricing: "Pricing Shift \u2014 Companies Disclosing Outcome-Based Pricing (SEC filings)",
     };
     titleEl.textContent = titles[signal] || signal;
 
@@ -1497,6 +1612,7 @@
     else if (signal === "jobs") renderExpandedJobs(data);
     else if (signal === "youth") renderExpandedYouth(data);
     else if (signal === "regulatory") renderExpandedRegulatory(data);
+    else if (signal === "pricing") renderExpandedPricing(data);
 
     // Scroll to expanded section
     section.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1538,6 +1654,7 @@
       fetchJSON(DATA_PATHS.composite).catch(function () { console.warn("Composite data unavailable; signal will show no data."); return null; }),
       fetchJSON(DATA_PATHS.inflection).catch(function () { console.warn("Inflection data unavailable; panel will hide."); return null; }),
       fetchJSON(DATA_PATHS.youth).catch(function () { console.warn("Youth-share data unavailable; card will show no data."); return null; }),
+      fetchJSON(DATA_PATHS.pricing).catch(function () { console.warn("Pricing-shift data unavailable; card will show no data."); return null; }),
     ];
 
     Promise.all(promises).then(function (results) {
@@ -1552,6 +1669,7 @@
       state.data.composite = results[8];
       state.data.inflection = results[9];
       state.data.youth = results[10];
+      state.data.pricing = results[11];
       render();
     });
   }
@@ -1596,6 +1714,7 @@
     renderCard("workforce", workforceSummary);
 
     renderCard("youth", getYouthSummary(state.data.youth));
+    renderCard("pricing", getPricingSummary(state.data.pricing));
 
     // "VC Funding: AI Services" card REMOVED (2026-07 audit). EDGAR full-text search does
     // not return offering amounts, so all 46 matched deals carry an unknown value and every

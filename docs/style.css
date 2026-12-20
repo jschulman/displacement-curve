@@ -574,3 +574,12 @@ a:hover {
 @media (max-width: 600px) {
   .wip-banner { flex-direction: column; gap: 0.5rem; }
 }
+
+/* Source passages under the Pricing Shift chart */
+.expanded-evidence {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+.expanded-evidence h3 { font-size: 0.95rem; margin-bottom: 0.5rem; }
+.expanded-evidence li { margin: 0 0 0.75rem 1.25rem; overflow-wrap: anywhere; }

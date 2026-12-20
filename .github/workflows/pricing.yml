@@ -1,0 +1,46 @@
+name: Pricing Shift Collection
+
+# Separate from quarterly.yml on purpose: this signal is not scored, so an SEC search
+# outage here must never block the earnings data that the composite depends on.
+on:
+  schedule:
+    - cron: '0 12 16 1,4,7,10 *'  # 16th of Jan/Apr/Jul/Oct, the day after quarterly.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-pricing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run pricing-shift tests
+        run: python -m unittest tests.test_pricing_shift
+      - name: Collect pricing-shift data (not scored)
+        run: python collectors/pricing_shift.py
+        env:
+          SEC_CONTACT_UA: ${{ secrets.SEC_CONTACT_UA }}
+      - name: Flag passages that need a label
+        run: |
+          n=$(python -c "import json; print(json.load(open('data/pricing/processed/pricing_shift.json'))['metadata']['unreviewed_passages'])")
+          if [ "$n" -gt 0 ]; then
+            echo "::warning title=Pricing Shift::$n passages need a label in data/pricing/labels.json"
+          fi
+      - name: Copy to docs
+        run: |
+          mkdir -p docs/data/pricing/processed
+          cp data/pricing/processed/*.json docs/data/pricing/processed/
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/pricing docs/data/pricing
+          git diff --staged --quiet || git commit -m "chore: quarterly pricing-shift data $(date -u +%Y-%m-%d)"
+          git pull --rebase
+          git push

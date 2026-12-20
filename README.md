@@ -8,7 +8,7 @@ Tracking AI's displacement of human labor in professional services — with data
 
 An open-source dashboard that aggregates publicly available market signals to answer one question: **Where are we on the displacement curve?**
 
-The **Composite Displacement Index** synthesizes eight independent signals into a single 0-100 score:
+The **Composite Displacement Index** combines six signals into a single 0-100 score:
 
 | Score | Phase | What It Means |
 |-------|-------|---------------|
@@ -19,16 +19,17 @@ The **Composite Displacement Index** synthesizes eight independent signals into 
 
 ## Signals
 
-| Signal | Source | Frequency | What It Measures |
-|--------|--------|-----------|-----------------|
-| Professional Services Employment | BLS (CES) | Monthly | Sector headcount trends |
-| AI Search Interest | Google Trends | Daily | Public attention to AI tools |
-| Open Source AI Activity | GitHub API | Daily | Developer momentum in AI |
-| AI Revenue Reporting | SEC EDGAR (XBRL) | Quarterly | How firms report AI revenue |
-| Revenue Per Employee | SEC EDGAR (10-K) | Quarterly | Productivity divergence signal |
-| VC Funding: AI Services | SEC Form D | Quarterly | Capital flowing to AI replacements |
-| AI vs Traditional Hiring | BLS JOLTS | Monthly | Job opening mix shift |
-| Regulatory Guidance | Fed / OCC / SEC / NIST / EU | Quarterly | Government response velocity |
+| Signal | Source | Frequency | What It Measures | Scored |
+|--------|--------|-----------|-----------------|--------|
+| Professional Services Employment | BLS (CES) | Monthly | Sector headcount trends | Yes |
+| Revenue Per Employee | SEC EDGAR (XBRL) | Quarterly | Productivity divergence (one firm today) | Yes |
+| Professional-Services Hiring | BLS JOLTS | Monthly | Job openings | Yes |
+| AI Search Interest | Google Trends | Weekly | Public attention to AI tools | Yes |
+| Open Source AI Activity | GitHub API | Weekly | Developer momentum in AI | Yes |
+| Regulatory Guidance | Fed / OCC / SEC / NIST / EU | Weekly | Government response velocity | Yes |
+| Pricing Shift | SEC EDGAR full-text search | Quarterly | Companies disclosing outcome-based pricing | No |
+| Apprenticeship Pipeline | Census ACS | Annual | Youth share of the workforce | No |
+| VC Funding: AI Services | SEC Form D | Monthly | Retired: no usable dollar amounts | No |
 
 Every signal uses **free, public data sources** — no proprietary APIs, no paywalls.
 

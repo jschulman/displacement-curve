@@ -14,7 +14,7 @@
   <meta name="twitter:title" content="The Displacement Curve — AI Displacement Index">
   <meta name="twitter:description" content="Composite score tracking AI's displacement of human labor in professional services.">
   <meta name="twitter:image" content="https://jschulman.github.io/displacement-curve/displacement-index.png">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
@@ -186,6 +186,30 @@
           <span class="card-expand-hint">Click to expand</span>
         </div>
       </div>
+
+      <div class="card" data-signal="pricing" id="card-pricing">
+        <div class="card-header">
+          <span class="card-icon" aria-hidden="true">&#x1F3F7;</span>
+          <h2 class="card-title">Pricing Shift <span class="card-stale">Not scored</span></h2>
+          <span class="card-source">SEC filings</span>
+        </div>
+        <div class="card-body">
+          <div class="card-value" id="val-pricing">--</div>
+          <div class="card-change" id="change-pricing">--</div>
+          <div class="card-sparkline">
+            <canvas id="spark-pricing" height="60"></canvas>
+          </div>
+          <span class="card-note">
+            Companies telling the SEC they price on outcomes, over the trailing 12 months.
+            Small counts with first-pass labels, so it&rsquo;s
+            <strong>excluded from the composite score</strong>.
+          </span>
+        </div>
+        <div class="card-footer">
+          <span class="card-updated" id="updated-pricing">--</span>
+          <span class="card-expand-hint">Click to expand</span>
+        </div>
+      </div>
     </section>
 
     <section class="expanded-chart-section" id="expanded-section" hidden>
@@ -197,6 +221,7 @@
         <div class="expanded-chart-wrapper">
           <canvas id="expanded-chart"></canvas>
         </div>
+        <div class="expanded-evidence" id="expanded-evidence" hidden></div>
       </div>
     </section>
   </main>
@@ -209,14 +234,13 @@
         <a href="https://trends.google.com/" target="_blank" rel="noopener">Google Trends</a>,
         <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>,
         <a href="https://www.sec.gov/edgar" target="_blank" rel="noopener">SEC EDGAR</a>,
-        Indeed Hiring Lab,
         <a href="https://www.federalreserve.gov/" target="_blank" rel="noopener">Federal Reserve</a>,
         <a href="https://www.occ.treas.gov/" target="_blank" rel="noopener">OCC</a>,
         <a href="https://www.nist.gov/" target="_blank" rel="noopener">NIST</a>,
         <a href="https://www.census.gov/programs-surveys/acs/microdata.html" target="_blank" rel="noopener">Census ACS</a>
       </p>
       <p class="footer-links">
-        <a href="METHODOLOGY.md" target="_blank" rel="noopener">Methodology</a>
+        <a href="https://github.com/jschulman/displacement-curve/blob/main/METHODOLOGY.md" target="_blank" rel="noopener">Methodology</a>
         <span class="footer-sep">|</span>
         <a href="https://github.com/jschulman/displacement-curve" target="_blank" rel="noopener">Source code on GitHub</a>
       </p>
@@ -224,6 +248,6 @@
     </div>
   </footer>
 
-  <script src="dashboard.js?v=4"></script>
+  <script src="dashboard.js?v=5"></script>
 </body>
 </html>

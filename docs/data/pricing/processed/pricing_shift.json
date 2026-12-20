@@ -1,0 +1,1729 @@
+{
+  "metadata": {
+    "source": "SEC EDGAR full-text search",
+    "last_updated": "2026-12-20",
+    "mock": false,
+    "scored": false,
+    "unit": "distinct filers, trailing 12 months",
+    "phrases": [
+      "outcome-based pricing",
+      "outcome-based fees",
+      "outcome-based contracts",
+      "outcome-based commercial models",
+      "outcome-based billing",
+      "results-as-a-service"
+    ],
+    "forms": [
+      "10-K",
+      "10-Q",
+      "20-F"
+    ],
+    "health_sector_documents_excluded": 17,
+    "unreviewed_passages": 0
+  },
+  "quarterly": [
+    {
+      "quarter": "2022-Q4",
+      "window_end": "2022-12-31",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 2,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2023-Q1",
+      "window_end": "2023-03-31",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 2,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2023-Q2",
+      "window_end": "2023-06-30",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 2,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2023-Q3",
+      "window_end": "2023-09-30",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 2,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2023-Q4",
+      "window_end": "2023-12-31",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 2,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2024-Q1",
+      "window_end": "2024-03-31",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 2,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2024-Q2",
+      "window_end": "2024-06-30",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 2,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2024-Q3",
+      "window_end": "2024-09-30",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 2,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2024-Q4",
+      "window_end": "2024-12-31",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2025-Q1",
+      "window_end": "2025-03-31",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2025-Q2",
+      "window_end": "2025-06-30",
+      "partial": false,
+      "adopted": 3,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 3,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2025-Q3",
+      "window_end": "2025-09-30",
+      "partial": false,
+      "adopted": 4,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 4,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2025-Q4",
+      "window_end": "2025-12-31",
+      "partial": false,
+      "adopted": 4,
+      "exploring": 0,
+      "risk": 1,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 4,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2026-Q1",
+      "window_end": "2026-03-31",
+      "partial": false,
+      "adopted": 4,
+      "exploring": 0,
+      "risk": 2,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 4,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2026-Q2",
+      "window_end": "2026-06-30",
+      "partial": false,
+      "adopted": 4,
+      "exploring": 0,
+      "risk": 5,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 4,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2026-Q3",
+      "window_end": "2026-09-30",
+      "partial": false,
+      "adopted": 4,
+      "exploring": 0,
+      "risk": 6,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 4,
+        "software": 0,
+        "other": 0
+      }
+    },
+    {
+      "quarter": "2026-Q4",
+      "window_end": "2026-12-20",
+      "partial": true,
+      "adopted": 6,
+      "exploring": 1,
+      "risk": 6,
+      "noise": 1,
+      "unreviewed": 0,
+      "adopted_by_segment": {
+        "services": 4,
+        "software": 2,
+        "other": 0
+      }
+    }
+  ],
+  "filings": [
+    {
+      "cik": "1108524",
+      "filer": "Salesforce, Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1108524-21b171a79f9f",
+          "text": "We have limited experience with determining optimal pricing for our consumption-based and outcome-based contracts and may have lower levels of customer consumption of our products or fewer outcomes than we expect which could slow adoption, reduce usage of our offerings, or otherwise result in suboptimal pricing.",
+          "label": "adopted"
+        },
+        {
+          "id": "1108524-33e3247b49b5",
+          "text": "Additionally, our transition toward more complex pricing structures, including AI-driven consumption models and outcome-based pricing, may make it more difficult to optimize our pricing, predict attrition rates, and accurately forecast revenue.",
+          "label": "exploring"
+        }
+      ]
+    },
+    {
+      "cik": "1973062",
+      "filer": "VIDA Global Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1973062/000149315226052362/form10-q.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1973062-9ecc1e46f92e",
+          "text": "Complex arrangements-such as outcome-based pricing, multi-party contracts, and bundled features-may also increase the risk of revenue recognition errors and related internal-control issues.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1579878",
+      "filer": "Figma, Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026070272/fig-20260930.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1579878-47e74b9e0c2c",
+          "text": "It is also possible that products and services developed by others, including, but not limited to, new technologies integrating AI, or products and services developed by competitors that employ a credit-based, usage-based, or outcome-based pricing model, will render our platform and offerings uncompetitive or obsolete.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-65265c96d7fe",
+          "text": "If we are unable to accurately measure, attribute, and bill for usage under credit-based, usage-based, or outcome-based billing models, or to provide sufficient transparency and controls over such usage, our business, operating results, financial condition, and future prospects could be adversely affected.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-719484dfcd41",
+          "text": "ntelligence (“AI”) agents and tools that operate on or through our platform may circumvent our pricing and packaging models, increase our costs, and adversely affect our business, operating results, financial condition, and future prospects. • If we are unable to accurately measure, attribute, and bill for usage under credit-based, usage-based, or outcome-based billing models, or to provide sufficient transparency and controls over such usage, our business, operating results, financial condition, and future prospects could be adversely affected. • If we are unable to attract new customers or retain and increase adoption of our products and services by existing customers, we may not achieve the growth we expect,",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-ab3b7c37f2be",
+          "text": "In addition, increased reliance on credit-based, usage-based, or outcome-based billing models has increased the complexity of applying revenue recognition guidance to our contracts, including, but not limited to, with respect to identifying performance obligations and contract modifications, estimating variable consideration (including credits, refunds, disputes, concessions, or other adjustments), and estimating and accounting for",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-b2fa08bd6afc",
+          "text": "to-code” or “prompt-to-product” experiences; • organizations may reduce the number of designers, developers, or collaborators required to deliver products, which may lead to them reducing the number of seats purchased or renewed even if output increases; • customers may shift preferences from per-seat subscriptions to credit-based, usage-based, or outcome-based billing models, which may increase pricing pressure, reduce predictability of revenue, and adversely affect our margins; and • switching costs may decline as AI tools improve interoperability, automated conversion of files, or automated recreation of design systems across platforms.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-fb1875765506",
+          "text": "Credit-based, usage-based, or outcome-based billing models increase the complexity of accurately measuring and charging for product usage, and may increase the risk of billing disputes, reduced collectibility, refunds, chargebacks, and regulatory scrutiny.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1404655",
+      "filer": "HUBSPOT INC",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1404655/000119312526447363/hubs-20260930.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1404655-f91efd418a26",
+          "text": "Our credits-based and outcome-based pricing strategies are novel and evolving.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798926000031/exls-20260930.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-1e4f1ab18805",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-4a1db75a7fbc",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models. Outcome-based pricing arrangements are an example of a non-linear pricing model where our revenues from platforms and solutions and the services we provide are compensated based on our clients' usage or savings rather than the efforts we deploy to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1013237",
+      "filer": "FACTSET RESEARCH SYSTEMS INC",
+      "segment": "software",
+      "sic": "7370",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026066391/fds-20260831.htm",
+      "label": "exploring",
+      "passages": [
+        {
+          "id": "1013237-87a49ae67ce6",
+          "text": "Our historical pricing has been based substantially on subscription and user-based models, and our efforts to introduce consumption-, usage- or outcome-based pricing that better aligns the price of our AI-enabled offerings with their underlying cost and value may not succeed or may not be accepted by clients.",
+          "label": "exploring"
+        }
+      ]
+    },
+    {
+      "cik": "1973062",
+      "filer": "VIDA Global Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-08-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1973062/000149315226038335/form10-q.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1973062-9ecc1e46f92e",
+          "text": "Complex arrangements-such as outcome-based pricing, multi-party contracts, and bundled features-may also increase the risk of revenue recognition errors and related internal-control issues.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1794515",
+      "filer": "ZoomInfo Technologies Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794515/000179451526000056/zi-20260630.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1794515-e10da7ca7851",
+          "text": "In addition, increased reliance on credit-based, usage-based, or outcome-based billing models could increase the complexity of applying revenue recognition guidance to our contracts.",
+          "label": "risk"
+        },
+        {
+          "id": "1794515-eb7cac19f5c8",
+          "text": "Additionally, credit-based, usage-based, or outcome-based billing models increase the complexity of accurately measuring and charging for product usage, and may increase the risk of billing disputes, reduced collectability, refunds, chargebacks, and regulatory scrutiny.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1579878",
+      "filer": "Figma, Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026053348/fig-20260630.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1579878-47e74b9e0c2c",
+          "text": "It is also possible that products and services developed by others, including, but not limited to, new technologies integrating AI, or products and services developed by competitors that employ a credit-based, usage-based, or outcome-based pricing model, will render our platform and offerings uncompetitive or obsolete.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-65265c96d7fe",
+          "text": "If we are unable to accurately measure, attribute, and bill for usage under credit-based, usage-based, or outcome-based billing models, or to provide sufficient transparency and controls over such usage, our business, operating results, financial condition, and future prospects could be adversely affected.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-6adbdd7e37ad",
+          "text": "In addition, increased reliance on credit-based, usage-based, or outcome-based billing models could increase the complexity of applying revenue recognition guidance to our contracts, including, but not limited to, with respect to identifying performance obligations and contract modifications, estimating variable consideration (including credits, refunds, disputes, concessions, or other adjustments), and estimating and accounting for",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-719484dfcd41",
+          "text": "ntelligence (“AI”) agents and tools that operate on or through our platform may circumvent our pricing and packaging models, increase our costs, and adversely affect our business, operating results, financial condition, and future prospects. • If we are unable to accurately measure, attribute, and bill for usage under credit-based, usage-based, or outcome-based billing models, or to provide sufficient transparency and controls over such usage, our business, operating results, financial condition, and future prospects could be adversely affected. • If we are unable to attract new customers or retain and increase adoption of our products and services by existing customers, we may not achieve the growth we expect,",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-b2fa08bd6afc",
+          "text": "to-code” or “prompt-to-product” experiences; • organizations may reduce the number of designers, developers, or collaborators required to deliver products, which may lead to them reducing the number of seats purchased or renewed even if output increases; • customers may shift preferences from per-seat subscriptions to credit-based, usage-based, or outcome-based billing models, which may increase pricing pressure, reduce predictability of revenue, and adversely affect our margins; and • switching costs may decline as AI tools improve interoperability, automated conversion of files, or automated recreation of design systems across platforms.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-fb1875765506",
+          "text": "Credit-based, usage-based, or outcome-based billing models increase the complexity of accurately measuring and charging for product usage, and may increase the risk of billing disputes, reduced collectibility, refunds, chargebacks, and regulatory scrutiny.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798926000023/exls-20260630.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-1e4f1ab18805",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-4a1db75a7fbc",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models. Outcome-based pricing arrangements are an example of a non-linear pricing model where our revenues from platforms and solutions and the services we provide are compensated based on our clients' usage or savings rather than the efforts we deploy to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1973062",
+      "filer": "VIDA Global Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1973062/000149315226030343/form10-q.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1973062-9ecc1e46f92e",
+          "text": "Complex arrangements-such as outcome-based pricing, multi-party contracts, and bundled features-may also increase the risk of revenue recognition errors and related internal-control issues.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1094324",
+      "filer": "SIFY TECHNOLOGIES LTD",
+      "segment": "services",
+      "sic": "7370",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2026-06-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094324/000155485526001437/sify-20260331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1094324-8be9fee93266",
+          "text": "We have introduced and propose to introduce several solutions involving complex delivery models combined with innovative outcome-based pricing models.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1067491",
+      "filer": "Infosys Ltd",
+      "segment": "services",
+      "sic": "7371",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2026-06-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067491/000119312526270520/infy-20260331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1067491-2477ed850056",
+          "text": "Increased adoption of AI and automation technologies has and may continue to reduce demand for certain traditional technology services, alter client purchasing behavior, compress pricing and margins, reduce demand for labor-based delivery models and increase expectations for productivity improvements and outcome-based pricing.",
+          "label": "risk"
+        },
+        {
+          "id": "1067491-76d8d9885fdc",
+          "text": "Additionally, client demand for outcome-based pricing where our pricing is linked to achieving specific business objectives or outcomes, may challenge our traditional pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1067491-bf88f46d2acd",
+          "text": "In addition, pressure on the IT budgets of our clients and the AI disruptions have led us to deviate from our standard pricing policies and to offer varied pricing models to our clients including output or outcome-based pricing model in certain situations in order to remain competitive.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1853044",
+      "filer": "Aeries Technology, Inc.",
+      "segment": "services",
+      "sic": "8742",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2026-06-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1853044/000182912626006123/aeriestech_10k.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1853044-977054560079",
+          "text": "nce, HR, Technology, and additional areas ● Process optimization and operational excellence initiatives ● Implementation of shared services or Global Business Services (including HR, Recruitment) ● Talent supplementation and workforce transition services Implementation occurs through adaptable commercial frameworks, including: ● Time & Materials ● Outcome-Based Pricing With defined performance metrics and accountability integrated into each engagement. 6 GCC Strategic Advisory & Consulting We provide lifecycle strategy, design, and optional implementation support for organizations evaluating or advancing their GCC initiatives: ● Business justification development and viability assessment ● Entity establishment,",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1123799",
+      "filer": "WIPRO LTD",
+      "segment": "services",
+      "sic": "7371",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2026-06-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1123799/000119312526253514/wit-20260331.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1123799-1656fd38e649",
+          "text": "Industry strategies are likely to consolidate around core strengths while differentiating through platform-led offerings, services-to-solutions models, outcome-based pricing, micro-verticalization, and selective M&A.",
+          "label": "risk"
+        },
+        {
+          "id": "1123799-18c62ff7e939",
+          "text": "Industry strategies are likely to consolidate around core strengths while differentiating through platform-led offerings, services-to-solutions models, AI-led delivery models with agentic abilities, outcome-based pricing, micro-verticalization, and selective M&A.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1473490",
+      "filer": "Global AI, Inc.",
+      "segment": "software",
+      "sic": "5960",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2026-05-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1473490/000149315226025669/form10-k.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1473490-1fb9db37a666",
+          "text": "This shift has implications for software pricing models (from per-seat subscription toward consumption or outcome-based pricing), for the labor and services markets that AI may automate, and for the regulatory frameworks that govern AI deployment.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1579878",
+      "filer": "Figma, Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-05-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026035209/fig-20260331.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1579878-27776d8ecb57",
+          "text": "code” or “prompt-to-product” experiences; 62 • organizations may reduce the number of designers, developers, or collaborators required to deliver products, which may lead to them reducing the number of seats purchased or renewed even if output increases; • customers may shift preferences from per-seat subscriptions to credit-based, usage-based, or outcome-based billing models, which may increase pricing pressure, reduce predictability of revenue, and adversely affect our margins; and • switching costs may decline as AI tools improve interoperability, automated conversion of files, or automated recreation of design systems across platforms.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-47e74b9e0c2c",
+          "text": "It is also possible that products and services developed by others, including, but not limited to, new technologies integrating AI, or products and services developed by competitors that employ a credit-based, usage-based, or outcome-based pricing model, will render our platform and offerings uncompetitive or obsolete.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-6adbdd7e37ad",
+          "text": "In addition, increased reliance on credit-based, usage-based, or outcome-based billing models could increase the complexity of applying revenue recognition guidance to our contracts, including, but not limited to, with respect to identifying performance obligations and contract modifications, estimating variable consideration (including credits, refunds, disputes, concessions, or other adjustments), and estimating and accounting for",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-fb1875765506",
+          "text": "Credit-based, usage-based, or outcome-based billing models increase the complexity of accurately measuring and charging for product usage, and may increase the risk of billing disputes, reduced collectibility, refunds, chargebacks, and regulatory scrutiny.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2026-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798926000016/exls-20260331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-1e4f1ab18805",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-4a1db75a7fbc",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models. Outcome-based pricing arrangements are an example of a non-linear pricing model where our revenues from platforms and solutions and the services we provide are compensated based on our clients' usage or savings rather than the efforts we deploy to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1842731",
+      "filer": "SIMILARWEB LTD.",
+      "segment": "software",
+      "sic": "7370",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2026-03-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1842731/000184273126000018/smwb-20251231.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1842731-0bd21ade1639",
+          "text": "Customers may also seek to renegotiate renewal terms, reduce usage, delay expansions, or adopt alternative commercial models (including consumption-based or outcome-based pricing), any of which could reduce our revenue and dollar-based net retention rate.",
+          "label": "risk"
+        },
+        {
+          "id": "1842731-8e094ff538bc",
+          "text": "Our ability to forecast revenue may be further complicated by changes in customer usage patterns, renewal timing, contract duration, pricing structures, or shifts toward consumption-based, usage-based or outcome-based commercial models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "104889",
+      "filer": "Graham Holdings Co",
+      "segment": "other",
+      "sic": "8200",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2026-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/104889/000162828026011405/ghc-20251231.htm",
+      "label": "noise",
+      "passages": [
+        {
+          "id": "104889-e05a5e80fd12",
+          "text": "KHE includes the results as a service provider to higher education institutions.",
+          "label": "noise"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2026-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798926000008/exls-20251231.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-1e4f1ab18805",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-4a1db75a7fbc",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models. Outcome-based pricing arrangements are an example of a non-linear pricing model where our revenues from platforms and solutions and the services we provide are compensated based on our clients' usage or savings rather than the efforts we deploy to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1579878",
+      "filer": "Figma, Inc.",
+      "segment": "software",
+      "sic": "7372",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2026-02-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026009228/fig-20251231.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1579878-47e74b9e0c2c",
+          "text": "It is also possible that products and services developed by others, including, but not limited to, new technologies integrating AI, or products and services developed by competitors that employ a credit-based, usage-based, or outcome-based pricing model, will render our platform and offerings uncompetitive or obsolete.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-a40d2425754b",
+          "text": "Credit-based, usage-based, or outcome-based billing models increase the complexity of accurately measuring and charging for product usage, and may increase the risk of billing disputes, refunds, chargebacks, and regulatory scrutiny.",
+          "label": "risk"
+        },
+        {
+          "id": "1579878-b2fa08bd6afc",
+          "text": "to-code” or “prompt-to-product” experiences; • organizations may reduce the number of designers, developers, or collaborators required to deliver products, which may lead to them reducing the number of seats purchased or renewed even if output increases; • customers may shift preferences from per-seat subscriptions to credit-based, usage-based, or outcome-based billing models, which may increase pricing pressure, reduce predictability of revenue, and adversely affect our margins; and • switching costs may decline as AI tools improve interoperability, automated conversion of files, or automated recreation of design systems across platforms.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2025-10-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798925000023/exls-20250930.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-1e4f1ab18805",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-5778d4ae19d9",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models. Outcome-based pricing arrangements is an example of a non-linear pricing model where our revenues from platforms and solutions and the services we provide are compensated based on our clients' usage or savings rather than the efforts we deploy to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2025-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798925000014/exls-20250630.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-1e4f1ab18805",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-5778d4ae19d9",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models. Outcome-based pricing arrangements is an example of a non-linear pricing model where our revenues from platforms and solutions and the services we provide are compensated based on our clients' usage or savings rather than the efforts we deploy to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1853044",
+      "filer": "Aeries Technology, Inc.",
+      "segment": "services",
+      "sic": "8742",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2025-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1853044/000182912625004837/aeriestech_10k.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1853044-096ef3742813",
+          "text": "isting GCCs ● Cross-functional enhancements across Finance, HR, Tech, and more ● Process improvement and operational excellence programs ● Setup of shared services or Global Business Services (e.g., HR, Recruitment) ● Talent augmentation and rebadging services Engagement is enabled through flexible commercial models including: ● Time & Materials ● Outcome-Based Pricing With clear metrics and accountability embedded in each engagement ● GCC Advisory & Consulting We offer full-lifecycle strategy, design, and optional execution support for organizations exploring or evolving their GCC journeys: ● Business case creation and feasibility analysis ● Entity setup, legal structuring, and compliance navigation ● Operating",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1094324",
+      "filer": "SIFY TECHNOLOGIES LTD",
+      "segment": "services",
+      "sic": "7370",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2025-06-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094324/000157587225000398/sify-20250331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1094324-8be9fee93266",
+          "text": "We have introduced and propose to introduce several solutions involving complex delivery models combined with innovative outcome-based pricing models.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1356570",
+      "filer": "WNS",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2025-05-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1356570/000119312525118506/d897405d10k.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1356570-1dcf72b86f55",
+          "text": "We intend to continue focusing on increasing our service offerings that are based on non-linear pricing models (such as fixed-price and outcome-based pricing models) that allow us to price our services based on the value we deliver to our clients rather than the headcount deployed to deliver the services to them.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-d41581afbe34",
+          "text": "Depending on the particular contract, these include input-based pricing (such as full-time equivalent-based pricing arrangements), fixed-price arrangements, output-based pricing (such as transaction-based pricing), outcome-based pricing, and contracts with features of all these pricing models.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2025-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798925000008/exls-20250331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1297989-e8579b5825df",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models, such as consumption-based for AI.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-f16d2b5f545c",
+          "text": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative or emerging pricing models, such as consumption-based for AI. Outcome-based pricing arrangements is an example of a non-linear pricing model where our revenues from platforms and solutions and the services we provide are compensated based on our clients' usage or savings rather than the efforts we deploy to provide these services.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "104889",
+      "filer": "Graham Holdings Co",
+      "segment": "other",
+      "sic": "8200",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2025-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/104889/000010488925000022/ghc-20241231.htm",
+      "label": "noise",
+      "passages": [
+        {
+          "id": "104889-e05a5e80fd12",
+          "text": "KHE includes the results as a service provider to higher education institutions.",
+          "label": "noise"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2025-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798925000002/exls-20241231.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1297989-c071801ca07a",
+          "text": "In many of our digital operations and solutions contracts we commit to long-term and other pricing structures (such as full-time equivalent-based pricing, fixed-price arrangements, transaction-based and outcome-based pricing) with our clients and therefore may bear the risk of cost overruns, completion delays, resource requirements, wage inflation and adverse movements in exchange rates in connection with these contracts.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1825155",
+      "filer": "TELUS International",
+      "segment": "services",
+      "sic": "7374",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2025-02-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1825155/000162828025005299/tixt-20241231.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1825155-1d3bfb7bce73",
+          "text": "Industry pricing models are evolving, and companies are increasingly requesting transaction- or outcome-based pricing or other alternative pricing models, which require us to accurately forecast the cost of performance of the contract against the compensation we expect to receive.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2024-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798924000011/exls-20240930.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2024-08-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798924000007/exls-20240630.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1356570",
+      "filer": "WNS",
+      "segment": "services",
+      "sic": "7389",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2024-05-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1356570/000119312524135966/d187090d20f.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1356570-1dcf72b86f55",
+          "text": "We intend to continue focusing on increasing our service offerings that are based on non-linear pricing models (such as fixed-price and outcome-based pricing models) that allow us to price our services based on the value we deliver to our clients rather than the headcount deployed to deliver the services to them.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-2eacf88f5611",
+          "text": "By delivering a wider portfolio of higher-value services to our clients, and migrating them towards subscription, transaction, and outcome-based pricing models, we aim to expand across the value chain with our clients and thereby enhance the scale, strength and profitability of these relationships.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-6501d023d680",
+          "text": "We expect that going forward, clients will continue to strengthen their focus on reducing costs, accelerating business transformation and digital adoption, leveraging data and analytics, and adopting outcome-based pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1356570-a3a344e36336",
+          "text": "In addition to traditional FTE-based pricing, we provide alternative pricing models such as transaction-based pricing, outcome-based pricing and subscription pricing.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-d41581afbe34",
+          "text": "Depending on the particular contract, these include input-based pricing (such as full-time equivalent-based pricing arrangements), fixed-price arrangements, output-based pricing (such as transaction-based pricing), outcome-based pricing, and contracts with features of all these pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-d768a1e886fe",
+          "text": "In addition to traditional pricing models based on headcount (often referred to as full-time equivalents (FTE)), we offer transaction-based, subscription-based and outcome-based pricing models to provide clients with cost flexibility and measurable business benefits.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1094324",
+      "filer": "SIFY TECHNOLOGIES LTD",
+      "segment": "services",
+      "sic": "7370",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2024-05-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094324/000157587224000494/sify-20240331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1094324-8be9fee93266",
+          "text": "We have introduced and propose to introduce several solutions involving complex delivery models combined with innovative outcome-based pricing models.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2024-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798924000005/exls-20240331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2024-02-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798924000003/exls-20231231.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-66b48a1ef35b",
+          "text": "Type of Contracts and Basis of Recognition i. a) Revenues under time-and-material, transaction and outcome-based contracts are recognized as the services are performed.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1297989-ca350daaa564",
+          "text": "In many of our digital operations and solutions contracts we commit to long-term and other pricing structures (such as full-time equivalent-based pricing, fixed-price arrangements, transaction-based and outcome-based pricing) with our clients and therefore bear the risk of cost overruns, completion delays, resource requirements, wage inflation and adverse movements in exchange rates in connection with these contracts.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-de14b19205ca",
+          "text": "Revenues under time-and-material, transaction and outcome-based contracts are recognized as the services are performed.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "104889",
+      "filer": "Graham Holdings Co",
+      "segment": "other",
+      "sic": "8200",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2024-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/104889/000010488924000010/ghc-20231231.htm",
+      "label": "noise",
+      "passages": [
+        {
+          "id": "104889-e05a5e80fd12",
+          "text": "KHE includes the results as a service provider to higher education institutions.",
+          "label": "noise"
+        }
+      ]
+    },
+    {
+      "cik": "1825155",
+      "filer": "TELUS International",
+      "segment": "services",
+      "sic": "7374",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2024-02-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1825155/000162828024003978/tixt-20231231.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1825155-1d3bfb7bce73",
+          "text": "Industry pricing models are evolving, and companies are increasingly requesting transaction- or outcome-based pricing or other alternative pricing models, which require us to accurately forecast the cost of performance of the contract against the compensation we expect to receive.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1118417",
+      "filer": "MODEL N, INC.",
+      "segment": "software",
+      "sic": "7370",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2023-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1118417/000111841723000209/modn-20230930.htm",
+      "label": "noise",
+      "passages": [
+        {
+          "id": "1118417-dbf900eb55f4",
+          "text": "Emerging business models like outcome based pricing and service bundles further complicate the revenue management processes, which increases the need for practical solutions.",
+          "label": "noise"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2023-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798923000009/exls-20230930.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2023-07-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798923000007/exls-20230630.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1094324",
+      "filer": "SIFY TECHNOLOGIES LTD",
+      "segment": "services",
+      "sic": "7370",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2023-06-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094324/000157587223001057/sify-20230531.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1094324-8be9fee93266",
+          "text": "We have introduced and propose to introduce several solutions involving complex delivery models combined with innovative outcome-based pricing models.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1356570",
+      "filer": "WNS",
+      "segment": "services",
+      "sic": "7389",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2023-05-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1356570/000119312523146121/d443901d20f.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1356570-1dcf72b86f55",
+          "text": "We intend to continue focusing on increasing our service offerings that are based on non-linear pricing models (such as fixed-price and outcome-based pricing models) that allow us to price our services based on the value we deliver to our clients rather than the headcount deployed to deliver the services to them.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-2dc66c2e6116",
+          "text": "By delivering a wider portfolio of higher-value services to our clients, and migrating them towards subscription, transaction, and outcome-based pricing models, we aim to move up the value chain with our clients and thereby enhance the size, strength and profitability of these relationships.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-6501d023d680",
+          "text": "We expect that going forward, clients will continue to strengthen their focus on reducing costs, accelerating business transformation and digital adoption, leveraging data and analytics, and adopting outcome-based pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1356570-a3a344e36336",
+          "text": "In addition to traditional FTE-based pricing, we provide alternative pricing models such as transaction-based pricing, outcome-based pricing and subscription pricing.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-d41581afbe34",
+          "text": "Depending on the particular contract, these include input-based pricing (such as full-time equivalent-based pricing arrangements), fixed-price arrangements, output-based pricing (such as transaction-based pricing), outcome-based pricing, and contracts with features of all these pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-d768a1e886fe",
+          "text": "In addition to traditional pricing models based on headcount (often referred to as full-time equivalents (FTE)), we offer transaction-based, subscription-based and outcome-based pricing models to provide clients with cost flexibility and measurable business benefits.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2023-04-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798923000004/exls-20230331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "104889",
+      "filer": "Graham Holdings Co",
+      "segment": "other",
+      "sic": "8200",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2023-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/104889/000010488923000021/ghc-20221231.htm",
+      "label": "noise",
+      "passages": [
+        {
+          "id": "104889-e05a5e80fd12",
+          "text": "KHE includes the results as a service provider to higher education institutions.",
+          "label": "noise"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2023-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798923000001/exls-20221231.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-66b48a1ef35b",
+          "text": "Type of Contracts and Basis of Recognition i. a) Revenues under time-and-material, transaction and outcome-based contracts are recognized as the services are performed.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1297989-ca350daaa564",
+          "text": "In many of our digital operations and solutions contracts we commit to long-term and other pricing structures (such as full-time equivalent-based pricing, fixed-price arrangements, transaction-based and outcome-based pricing) with our clients and therefore bear the risk of cost overruns, completion delays, resource requirements, wage inflation and adverse movements in exchange rates in connection with these contracts.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-de14b19205ca",
+          "text": "Revenues under time-and-material, transaction and outcome-based contracts are recognized as the services are performed.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1825155",
+      "filer": "TELUS International",
+      "segment": "services",
+      "sic": "7374",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2023-02-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1825155/000162828023002855/tixt-20221231.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1825155-1d3bfb7bce73",
+          "text": "Industry pricing models are evolving, and companies are increasingly requesting transaction- or outcome-based pricing or other alternative pricing models, which require us to accurately forecast the cost of performance of the contract against the compensation we expect to receive.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1118417",
+      "filer": "MODEL N, INC.",
+      "segment": "software",
+      "sic": "7370",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2022-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1118417/000111841722000135/modn-20220930.htm",
+      "label": "noise",
+      "passages": [
+        {
+          "id": "1118417-dbf900eb55f4",
+          "text": "Emerging business models like outcome based pricing and service bundles further complicate the revenue management processes, which increases the need for practical solutions.",
+          "label": "noise"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2022-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798922000011/exls-20220930.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2022-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798922000008/exls-20220630.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "1094324",
+      "filer": "SIFY TECHNOLOGIES LTD",
+      "segment": "services",
+      "sic": "7370",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2022-06-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094324/000157587222000522/sify-20220331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1094324-8be9fee93266",
+          "text": "We have introduced and propose to introduce several solutions involving complex delivery models combined with innovative outcome-based pricing models.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1356570",
+      "filer": "WNS",
+      "segment": "services",
+      "sic": "7389",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2022-05-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1356570/000119312522153033/d22278d20f.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1356570-2dc66c2e6116",
+          "text": "By delivering a wider portfolio of higher-value services to our clients, and migrating them towards subscription, transaction, and outcome-based pricing models, we aim to move up the value chain with our clients and thereby enhance the size, strength and profitability of these relationships.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-5d1b5ceaa2e7",
+          "text": "In the next few years, clients will strengthen their focus on reducing costs, accelerating business transformation and digital adoption, leveraging data and analytics, and adopting outcome-based pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1356570-63265fcbec7c",
+          "text": "We intend to focus on increasing our service offerings that are based on non-linear pricing models (such as fixed-price and outcome-based pricing models) that allow us to price our services based on the value we deliver to our clients rather than the headcount deployed to deliver the services to them.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-a3a344e36336",
+          "text": "In addition to traditional FTE-based pricing, we provide alternative pricing models such as transaction-based pricing, outcome-based pricing and subscription pricing.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-d41581afbe34",
+          "text": "Depending on the particular contract, these include input-based pricing (such as full-time equivalent-based pricing arrangements), fixed-price arrangements, output-based pricing (such as transaction-based pricing), outcome-based pricing, and contracts with features of all these pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1356570-e53254421bd2",
+          "text": "In addition to traditional pricing models based on headcount (often referred to as full-time equivalents (FTE)), we offer transaction-, subscription- and outcome-based pricing models to provide clients with cost flexibility and measurable business benefits.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-Q",
+      "file_type": "10-Q",
+      "filed": "2022-04-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798922000006/exls-20220331.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        }
+      ]
+    },
+    {
+      "cik": "104889",
+      "filer": "Graham Holdings Co",
+      "segment": "other",
+      "sic": "8200",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2022-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/104889/000010488922000011/ghc-20211231.htm",
+      "label": "noise",
+      "passages": [
+        {
+          "id": "104889-e05a5e80fd12",
+          "text": "KHE includes the results as a service provider to higher education institutions.",
+          "label": "noise"
+        }
+      ]
+    },
+    {
+      "cik": "1297989",
+      "filer": "ExlService Holdings, Inc.",
+      "segment": "services",
+      "sic": "7389",
+      "form": "10-K",
+      "file_type": "10-K",
+      "filed": "2022-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1297989/000129798922000004/exls-20211231.htm",
+      "label": "adopted",
+      "passages": [
+        {
+          "id": "1297989-3525220aa05e",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models. Outcome-based pricing arrangements are examples of non-linear pricing models where clients link revenues from platforms and solutions and the services we provide to usage or savings rather than the efforts deployed to provide these services.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-7493ca7b1972",
+          "text": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based pricing, subscription-based pricing and other alternative pricing models.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-934b16754dcc",
+          "text": "Type of Contracts i. a) Revenues under time-and-material, transaction and outcome-based contracts are recognized as the services are performed.",
+          "label": "adopted"
+        },
+        {
+          "id": "1297989-951f2ed6fd33",
+          "text": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models.",
+          "label": "risk"
+        },
+        {
+          "id": "1297989-ca350daaa564",
+          "text": "In many of our digital operations and solutions contracts we commit to long-term and other pricing structures (such as full-time equivalent-based pricing, fixed-price arrangements, transaction-based and outcome-based pricing) with our clients and therefore bear the risk of cost overruns, completion delays, resource requirements, wage inflation and adverse movements in exchange rates in connection with these contracts.",
+          "label": "adopted"
+        }
+      ]
+    },
+    {
+      "cik": "1825155",
+      "filer": "TELUS International",
+      "segment": "services",
+      "sic": "7374",
+      "form": "20-F",
+      "file_type": "20-F",
+      "filed": "2022-02-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1825155/000162828022002202/tixt-20211231.htm",
+      "label": "risk",
+      "passages": [
+        {
+          "id": "1825155-1d3bfb7bce73",
+          "text": "Industry pricing models are evolving, and companies are increasingly requesting transaction- or outcome-based pricing or other alternative pricing models, which require us to accurately forecast the cost of performance of the contract against the compensation we expect to receive.",
+          "label": "risk"
+        }
+      ]
+    }
+  ]
+}

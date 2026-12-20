@@ -2,6 +2,11 @@
 
 This document describes the data sources, collection methods, and processing for each signal tracked by The Displacement Curve.
 
+Six signals feed the composite score. The others are collected for context, or were
+retired from the score, and are marked **not scored**. See
+[Composite Displacement Index](#composite-displacement-index) for weights and anchors, and
+[Known gaps](#known-gaps) for what the data can't yet support.
+
 ## General Principles
 
 - All data comes from publicly available sources
@@ -99,9 +104,9 @@ Open source activity is a leading indicator of commercial tooling. Developer act
 
 ---
 
-## Signal 4: AI Revenue Reporting
+## Signal 4: Revenue Per Employee and AI Revenue Reporting
 
-**Source:** SEC EDGAR, Earnings Transcripts
+**Source:** SEC EDGAR Company Facts (XBRL)
 **Update Cadence:** Quarterly (following earnings releases)
 
 ### Firms Tracked
@@ -131,6 +136,14 @@ A ratio comparing a firm's reported AI revenue growth rate to its total revenue 
 - **AI Revenue %:** AI revenue as a percentage of total revenue
 - **Revenue Per Employee ($K):** Quarterly revenue divided by headcount (efficiency proxy)
 - **Relabeling Index:** Ratio of AI rev growth to total rev growth
+
+### What Is Actually Available
+
+- **Revenue per employee is scored, and rests on one firm.** Only Booz Allen Hamilton
+  tags headcount in XBRL, so this is a single-firm reading, not a sector average.
+- **AI revenue and the Relabeling Index are not scored and currently have no data.**
+  None of the tracked firms tags AI revenue separately in XBRL, so both fields are empty
+  in every quarter. The definitions above describe the intended method.
 
 ### Interpretation
 
@@ -170,7 +183,10 @@ Rising AI revenue alongside flat or declining headcount is the core displacement
 
 SEC filings provide the most reliable headcount data. Declining headcount at IT services firms while revenue grows indicates productivity gains (potentially AI-driven). Staffing firms (KFRC, RHI, MAN) serve as a canary — declining placements suggest reduced demand for human labor.
 
-### Staffing Canary Status
+### Coverage Status
+
+This signal is **not scored**. As of December 2026, only Booz Allen Hamilton has annual
+headcount data in `data/sec/processed/workforce.json`; the other ten firms are empty.
 
 As of May 2026, the staffing-firm canary panels (KFRC, RHI, MAN) carry empty
 `annual` arrays in `data/sec/processed/workforce.json`. The 10-K collector has
@@ -255,8 +271,14 @@ displacement on its own.
 
 ## Signal 6: VC Funding in AI Services
 
-**Source:** SEC Form D Filings, Crunchbase, PitchBook
-**Update Cadence:** Quarterly
+**Source:** SEC Form D filings (EDGAR full-text search)
+**Update Cadence:** Monthly
+**Status:** Not scored. Retired from the composite in the July 2026 audit.
+
+EDGAR full-text search doesn't return offering amounts, so every quarter reported $0.0M
+and the signal contributed nothing while its weight capped the achievable score. The
+keyword classifier also matched the wrong kinds of companies. The data is still collected,
+but it has no dashboard card and shouldn't be cited as a funding total.
 
 ### What It Measures
 
@@ -288,25 +310,13 @@ Accelerating VC investment in AI-native professional services companies indicate
 
 ## Signal 7: Job Posting Trends
 
-**Source:** Indeed Hiring Lab, LinkedIn Economic Graph
-**Update Cadence:** Monthly
+**Source:** BLS Job Openings and Labor Turnover Survey (JOLTS)
+**Update Cadence:** Weekly check of a monthly series
 
 ### What It Measures
 
-Structural shifts in hiring patterns across professional services. Tracks the ratio of AI-related job postings to traditional role postings, revealing whether firms are replacing traditional hiring with AI-focused roles.
-
-### Firms Tracked
-
-| Ticker | Firm | Sector |
-|--------|------|--------|
-| ACN | Accenture | IT Consulting |
-| CTSH | Cognizant | IT Consulting |
-| INFY | Infosys | IT Consulting |
-| WIT | Wipro | IT Consulting |
-| EPAM | EPAM Systems | IT Consulting |
-| GLOB | Globant | IT Consulting |
-| IT | Gartner | Advisory |
-| BAH | Booz Allen Hamilton | Government Consulting |
+Demand for labor across Professional and Business Services, measured as total job openings.
+It's a sector total and has no firm-level breakdown.
 
 ### Metrics
 
@@ -363,6 +373,12 @@ sector.
 - **Guidance Count:** Non-enforcement guidance (frameworks, best practices, comment requests)
 - **Cumulative Documents:** Running total across all regulators
 
+### What the Score Uses
+
+The composite uses documents issued **per quarter**, not the running total. The collector
+reads live RSS feeds, which carry only recent items, so early quarters read zero because of
+feed depth, not because regulators were silent.
+
 ### Interpretation
 
 Accelerating regulatory output signals that AI displacement has become a policy concern. Early-stage regulatory activity (guidance, frameworks) suggests awareness. Enforcement actions indicate the regulatory posture is shifting from observation to intervention. A rapid increase in cumulative documents marks the transition from a permissive to a structured regulatory environment.
@@ -373,6 +389,8 @@ Accelerating regulatory output signals that AI displacement has become a policy 
 
 **Source:** Census ACS 1-year PUMS (American Community Survey public-use microdata)
 **Update Cadence:** Annual (ACS 1-year releases each September; ~1-year lag)
+**Status:** Not scored. Retired from the composite in the July 2026 audit until a newer
+ACS release makes it a live series. Still shown on the dashboard.
 
 ### What It Measures
 
@@ -396,11 +414,10 @@ while the workforce ages.
   7380, 7390).
 - Compute the PWGTP-weighted share under 25 and under 35, plus the weighted median age,
   for each year back to 2015.
-- The value fed to the composite is **crossover-progress**: how far the under-25 share
+- The derived value is **crossover-progress**: how far the under-25 share
   has fallen from its 2015–2019 baseline toward a 50%-of-baseline threshold (the point
-  at which the entry tier has structurally halved). It is deliberately **not** min-max
-  normalized — a near-flat series correctly contributes ~0 rather than being amplified
-  into a false reading.
+  at which the entry tier has structurally halved). A near-flat series correctly reads
+  close to 0.
 
 ### Interpretation
 
@@ -413,29 +430,119 @@ lagging *confirmation* signal, not an early warning.
 
 ---
 
+## Signal 10: Pricing Shift
+
+**Source:** SEC EDGAR full-text search (10-K, 10-Q, and 20-F filings)
+**Update Cadence:** Quarterly
+**Status:** Not scored.
+
+### What It Measures
+
+Professional services has long priced people: hours, rates, and headcount. This signal
+counts the companies that tell the SEC they price outcomes instead. A shift in what firms
+sell should show up before a shift in how many people they employ.
+
+### Method
+
+1. Search for a fixed list of phrases: "outcome-based pricing," "outcome-based fees,"
+   "outcome-based contracts," "outcome-based commercial models," "outcome-based billing,"
+   and "results-as-a-service." Changing the list means re-collecting the whole history.
+2. Drop filers in drug, device, and health-service industry codes. They use
+   "outcome-based contracts" for rebates tied to patient results.
+3. Extract the sentence around each match and look it up in a label ledger,
+   `data/pricing/labels.json`. The ledger records the label and the reason for it.
+4. Count distinct filers over the trailing 12 months, so companies that file once a year
+   count in every quarter. Each filer counts once, under its strongest label.
+
+A passage that isn't in the ledger is reported as `unreviewed` and never counted as
+adoption. If any SEC request fails or returns an incomplete set, the run stops and the
+previous data stays in place.
+
+### Labels
+
+| Label | Definition |
+|-------|------------|
+| `adopted` | The filer says it prices, or is paid, this way |
+| `exploring` | The filer says it's introducing or moving toward it |
+| `risk` | The filer names it as a risk or a market shift, without saying it prices this way itself |
+| `noise` | Unrelated to how the filer prices its own work |
+
+### Worked Example: Bairong
+
+Bairong AI (HKEX: 6608) shows why "outcome-based" needs a label. It isn't in the counts,
+because it files in Hong Kong rather than with the SEC. The company describes its pricing as
+"Result as a Service," but its [interim filing for the first half of
+2026](https://www.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083102419.pdf)
+describes several models under that name: a fee per call completed without a human, a monthly
+fee per deployed agent, and a share of completed transactions. Its AI contact-center business
+earned RMB 165.8 million, up 52%, while group revenue fell 43% to RMB 914.3 million. The first
+model is priced on outcomes. The second is close to a seat price. A company can be `adopted`
+here and still sell mostly on other terms.
+
+### Interpretation and Limits
+
+- **It counts disclosure, not revenue.** Filers rarely say how much of their revenue is
+  priced this way.
+- **Outcome pricing predates generative AI.** Outsourcing firms such as ExlService and WNS
+  already disclosed it in 2022. New adopters matter more than the level.
+- **The counts are small.** One filer joining or leaving is visible. WNS, for example, left
+  the trailing window in 2026 because it had no new filing in it.
+- **The phrase list misses synonyms,** and companies that don't file with the SEC,
+  including the Big Four and most consultancies, aren't covered.
+- **Labels are a first pass** made with AI assistance and haven't had a human accuracy check.
+
+### Conditions for Scoring
+
+This signal stays out of the composite until all three hold: four consecutive quarterly
+runs, a human check finding at least 90% of labels correct, and enough `adopted` filers
+that one company can't move the reading materially.
+
+---
+
 ## Composite Displacement Index
 
-The Composite Displacement Index synthesizes all nine signals into a single score (0-100) indicating where professional services stand on the displacement curve.
+The composite combines six signals into a single score (0-100) for where professional
+services stand on the displacement curve. The source of truth is
+[`normalizers/composite_index.py`](normalizers/composite_index.py); a test fails if the
+tables below stop matching it.
 
 ### Weights
 
-Adding the Apprenticeship Collapse signal (0.15) rescales the original seven by 0.85
-so the set still sums to 1.0 and the existing signals keep their relative importance.
+| Signal | Key | Weight | Rationale |
+|--------|-----|--------|-----------|
+| Professional Services Employment | `employment` | 0.2941 | The definitive lagging indicator of displacement |
+| Revenue Per Employee | `rev_per_employee` | 0.2353 | Efficiency gains preceding headcount reduction |
+| Professional-Services Hiring | `job_ratio` | 0.1765 | Labor demand, measured by job openings |
+| AI Search Interest | `trends` | 0.1176 | Cultural awareness and behavioral intent |
+| Open Source AI Activity | `github` | 0.1176 | Developer tooling leading commercial products |
+| Regulatory Guidance | `regulatory` | 0.0589 | Policy response to displacement concerns |
 
-| Signal | Weight | Rationale |
-|--------|--------|-----------|
-| Professional Services Employment | 0.2125 | The definitive lagging indicator of displacement |
-| Revenue Per Employee | 0.17 | Efficiency gains preceding headcount reduction |
-| VC Funding: AI Services | 0.1275 | Capital conviction in AI-native replacements |
-| AI vs Traditional Hiring | 0.1275 | Real-time labor market composition shift |
-| **Apprenticeship Collapse** | **0.15** | **Direct posting-level measure of the junior-tier thinning** |
-| AI Search Interest | 0.085 | Cultural awareness and behavioral intent |
-| Open Source AI Activity | 0.085 | Developer tooling leading commercial products |
-| Regulatory Guidance | 0.0425 | Policy response to displacement concerns |
+Not scored: SEC workforce disclosures, layoff attribution, VC funding, apprenticeship, and
+pricing shift. VC funding (0.1275) and apprenticeship (0.15) were removed in the July 2026
+audit, and the remaining weights were rescaled to sum to 1.0.
 
 ### Normalization
 
-Each signal is normalized to a 0-100 scale relative to its observed range over the tracking period. This ensures signals with different units (employment in thousands, funding in millions, ratios) are comparable.
+Each signal is scored against two **fixed anchors**: the value that means 0 and the value
+that means 100. Values outside the anchors are clamped. Where the 0 anchor is higher than
+the 100 anchor, a falling value raises the score.
+
+| Key | Measure | Scores 0 | Scores 100 |
+|-----|---------|----------|------------|
+| `employment` | % change from November 2022 | 2.0 | -10.0 |
+| `rev_per_employee` | Multiple of the November 2022 value | 1.0 | 1.5 |
+| `job_ratio` | Openings index (November 2022 = 1.0) | 1.0 | 0.5 |
+| `trends` | Google Trends 0-100 scale | 0.0 | 100.0 |
+| `github` | New repositories per month | 0.0 | 5000.0 |
+| `regulatory` | AI guidance documents per quarter | 0.0 | 20.0 |
+
+The anchors are editorial judgments, not measurements, and are the most arguable numbers in
+the project. Until July 2026 each signal was scaled to its own observed range, which
+rewrote past scores whenever a new high or low arrived. Fixed anchors don't do that,
+although a score can still change when a source revises its own history.
+
+Signals that publish less often than monthly carry their latest value forward. The score
+isn't published if a scored signal is missing, entirely zero, or too old.
 
 ### Phase Ranges
 
@@ -448,11 +555,21 @@ Each signal is normalized to a 0-100 scale relative to its observed range over t
 
 ### Caveats
 
-- The composite index is a simplification. It compresses eight distinct signals into a single number.
+- The composite index is a simplification. It compresses six distinct signals into a single number.
 - Weight assignments are based on editorial judgment, not statistical optimization.
 - Phase boundaries are fixed thresholds, not data-driven breakpoints.
 - The index is designed for directional insight, not precision. A score of 42 vs 44 is noise. A score of 25 vs 50 is signal.
 
+### Known Gaps
+
+- **Revenue per employee** carries 23.5% of the score and rests on one firm, Booz Allen
+  Hamilton.
+- **Regulatory guidance** undercounts early quarters because its feeds hold only recent items.
+- **Job openings** measure total demand. They can't separate AI-driven declines from a weak
+  economy.
+- **Apprenticeship** data ends in 2024, so the dashboard shows it as stale.
+- **Pricing shift** labels haven't had a human accuracy check.
+
 ---
 
-*Last updated: May 2026*
+*Last updated: December 2026*

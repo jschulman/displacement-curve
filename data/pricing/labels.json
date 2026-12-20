@@ -1,0 +1,395 @@
+{
+  "_about": "Label ledger for collectors/pricing_shift.py. Definitions are in METHODOLOGY.md, Signal 10. A passage missing from here is reported as unreviewed and never counted as adopted.",
+  "reviewed": "2026-12-20",
+  "review_status": "first pass, AI-assisted; awaiting a human accuracy check",
+  "filers": {
+    "104889": {
+      "name": "Graham Holdings Co",
+      "segment": "other"
+    },
+    "1013237": {
+      "name": "FACTSET RESEARCH SYSTEMS INC",
+      "segment": "software"
+    },
+    "1067491": {
+      "name": "Infosys Ltd",
+      "segment": "services"
+    },
+    "1094324": {
+      "name": "SIFY TECHNOLOGIES LTD",
+      "segment": "services"
+    },
+    "1108524": {
+      "name": "Salesforce, Inc.",
+      "segment": "software"
+    },
+    "1118417": {
+      "name": "MODEL N, INC.",
+      "segment": "software"
+    },
+    "1123799": {
+      "name": "WIPRO LTD",
+      "segment": "services"
+    },
+    "1297989": {
+      "name": "ExlService Holdings, Inc.",
+      "segment": "services"
+    },
+    "1356570": {
+      "name": "WNS",
+      "segment": "services"
+    },
+    "1404655": {
+      "name": "HUBSPOT INC",
+      "segment": "software"
+    },
+    "1473490": {
+      "name": "Global AI, Inc.",
+      "segment": "software"
+    },
+    "1579878": {
+      "name": "Figma, Inc.",
+      "segment": "software"
+    },
+    "1794515": {
+      "name": "ZoomInfo Technologies Inc.",
+      "segment": "software"
+    },
+    "1825155": {
+      "name": "TELUS International",
+      "segment": "services"
+    },
+    "1842731": {
+      "name": "SIMILARWEB LTD.",
+      "segment": "software"
+    },
+    "1853044": {
+      "name": "Aeries Technology, Inc.",
+      "segment": "services"
+    },
+    "1973062": {
+      "name": "VIDA Global Inc.",
+      "segment": "software"
+    }
+  },
+  "passages": {
+    "1013237-87a49ae67ce6": {
+      "filer": "FACTSET RESEARCH SYSTEMS INC",
+      "label": "exploring",
+      "why": "Describes efforts to introduce it",
+      "excerpt": "Our historical pricing has been based substantially on subscription and user-based models, and our efforts to introduce consumption-, usage- or outcome-based pr"
+    },
+    "104889-e05a5e80fd12": {
+      "filer": "Graham Holdings Co",
+      "label": "noise",
+      "why": "\"Includes the results as a service provider\" is not a pricing term",
+      "excerpt": "KHE includes the results as a service provider to higher education institutions."
+    },
+    "1067491-2477ed850056": {
+      "filer": "Infosys Ltd",
+      "label": "risk",
+      "why": "Names client demand for it as a pressure",
+      "excerpt": "Increased adoption of AI and automation technologies has and may continue to reduce demand for certain traditional technology services, alter client purchasing "
+    },
+    "1067491-76d8d9885fdc": {
+      "filer": "Infosys Ltd",
+      "label": "risk",
+      "why": "Names client demand for it as a pressure",
+      "excerpt": "Additionally, client demand for outcome-based pricing where our pricing is linked to achieving specific business objectives or outcomes, may challenge our tradi"
+    },
+    "1067491-bf88f46d2acd": {
+      "filer": "Infosys Ltd",
+      "label": "adopted",
+      "why": "States it offers this model in certain situations",
+      "excerpt": "In addition, pressure on the IT budgets of our clients and the AI disruptions have led us to deviate from our standard pricing policies and to offer varied pric"
+    },
+    "1094324-8be9fee93266": {
+      "filer": "SIFY TECHNOLOGIES LTD",
+      "label": "adopted",
+      "why": "States it has introduced this model",
+      "excerpt": "We have introduced and propose to introduce several solutions involving complex delivery models combined with innovative outcome-based pricing models."
+    },
+    "1108524-21b171a79f9f": {
+      "filer": "Salesforce, Inc.",
+      "label": "adopted",
+      "why": "Refers to its own outcome-based contracts",
+      "excerpt": "We have limited experience with determining optimal pricing for our consumption-based and outcome-based contracts and may have lower levels of customer consumpt"
+    },
+    "1108524-33e3247b49b5": {
+      "filer": "Salesforce, Inc.",
+      "label": "exploring",
+      "why": "Describes a transition in progress",
+      "excerpt": "Additionally, our transition toward more complex pricing structures, including AI-driven consumption models and outcome-based pricing, may make it more difficul"
+    },
+    "1118417-dbf900eb55f4": {
+      "filer": "MODEL N, INC.",
+      "label": "noise",
+      "why": "Describes its customers' pricing",
+      "excerpt": "Emerging business models like outcome based pricing and service bundles further complicate the revenue management processes, which increases the need for practi"
+    },
+    "1123799-1656fd38e649": {
+      "filer": "WIPRO LTD",
+      "label": "risk",
+      "why": "Industry outlook, not its own pricing",
+      "excerpt": "Industry strategies are likely to consolidate around core strengths while differentiating through platform-led offerings, services-to-solutions models, outcome-"
+    },
+    "1123799-18c62ff7e939": {
+      "filer": "WIPRO LTD",
+      "label": "risk",
+      "why": "Industry outlook, not its own pricing",
+      "excerpt": "Industry strategies are likely to consolidate around core strengths while differentiating through platform-led offerings, services-to-solutions models, AI-led d"
+    },
+    "1297989-1e4f1ab18805": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it charges this way",
+      "excerpt": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcom"
+    },
+    "1297989-3525220aa05e": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it charges this way",
+      "excerpt": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based p"
+    },
+    "1297989-4a1db75a7fbc": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it charges this way",
+      "excerpt": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcom"
+    },
+    "1297989-5778d4ae19d9": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it charges this way",
+      "excerpt": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcom"
+    },
+    "1297989-66b48a1ef35b": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "Recognizes revenue from these contracts",
+      "excerpt": "Type of Contracts and Basis of Recognition i. a) Revenues under time-and-material, transaction and outcome-based contracts are recognized as the services are pe"
+    },
+    "1297989-7493ca7b1972": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it charges this way",
+      "excerpt": "We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcome-based p"
+    },
+    "1297989-934b16754dcc": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "Recognizes revenue from these contracts",
+      "excerpt": "Type of Contracts i. a) Revenues under time-and-material, transaction and outcome-based contracts are recognized as the services are performed."
+    },
+    "1297989-951f2ed6fd33": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "risk",
+      "why": "Describes an industry shift, not its own pricing",
+      "excerpt": "We continue to observe a shift in the industry pricing models toward transaction-based pricing, outcome-based pricing and other alternative pricing models."
+    },
+    "1297989-c071801ca07a": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it signs contracts on this basis",
+      "excerpt": "In many of our digital operations and solutions contracts we commit to long-term and other pricing structures (such as full-time equivalent-based pricing, fixed"
+    },
+    "1297989-ca350daaa564": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it signs contracts on this basis",
+      "excerpt": "In many of our digital operations and solutions contracts we commit to long-term and other pricing structures (such as full-time equivalent-based pricing, fixed"
+    },
+    "1297989-de14b19205ca": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "Recognizes revenue from these contracts",
+      "excerpt": "Revenues under time-and-material, transaction and outcome-based contracts are recognized as the services are performed."
+    },
+    "1297989-e8579b5825df": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it charges this way",
+      "excerpt": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcom"
+    },
+    "1297989-f16d2b5f545c": {
+      "filer": "ExlService Holdings, Inc.",
+      "label": "adopted",
+      "why": "States it charges this way",
+      "excerpt": "Pricing: We charge for our services using various pricing models like time-and-material pricing, full-time-equivalent pricing, transaction-based pricing, outcom"
+    },
+    "1356570-1dcf72b86f55": {
+      "filer": "WNS",
+      "label": "adopted",
+      "why": "States it offers, or is expanding, this model",
+      "excerpt": "We intend to continue focusing on increasing our service offerings that are based on non-linear pricing models (such as fixed-price and outcome-based pricing mo"
+    },
+    "1356570-2dc66c2e6116": {
+      "filer": "WNS",
+      "label": "adopted",
+      "why": "States it offers, or is expanding, this model",
+      "excerpt": "By delivering a wider portfolio of higher-value services to our clients, and migrating them towards subscription, transaction, and outcome-based pricing models,"
+    },
+    "1356570-2eacf88f5611": {
+      "filer": "WNS",
+      "label": "adopted",
+      "why": "States it offers, or is expanding, this model",
+      "excerpt": "By delivering a wider portfolio of higher-value services to our clients, and migrating them towards subscription, transaction, and outcome-based pricing models,"
+    },
+    "1356570-5d1b5ceaa2e7": {
+      "filer": "WNS",
+      "label": "risk",
+      "why": "Describes what it expects clients to do",
+      "excerpt": "In the next few years, clients will strengthen their focus on reducing costs, accelerating business transformation and digital adoption, leveraging data and ana"
+    },
+    "1356570-63265fcbec7c": {
+      "filer": "WNS",
+      "label": "adopted",
+      "why": "States it offers, or is expanding, this model",
+      "excerpt": "We intend to focus on increasing our service offerings that are based on non-linear pricing models (such as fixed-price and outcome-based pricing models) that a"
+    },
+    "1356570-6501d023d680": {
+      "filer": "WNS",
+      "label": "risk",
+      "why": "Describes what it expects clients to do",
+      "excerpt": "We expect that going forward, clients will continue to strengthen their focus on reducing costs, accelerating business transformation and digital adoption, leve"
+    },
+    "1356570-a3a344e36336": {
+      "filer": "WNS",
+      "label": "adopted",
+      "why": "States it offers, or is expanding, this model",
+      "excerpt": "In addition to traditional FTE-based pricing, we provide alternative pricing models such as transaction-based pricing, outcome-based pricing and subscription pr"
+    },
+    "1356570-d41581afbe34": {
+      "filer": "WNS",
+      "label": "adopted",
+      "why": "States it offers, or is expanding, this model",
+      "excerpt": "Depending on the particular contract, these include input-based pricing (such as full-time equivalent-based pricing arrangements), fixed-price arrangements, out"
+    },
+    "1356570-d768a1e886fe": {
+      "filer": "WNS",
+      "label": "adopted",
+      "why": "States it offers, or is expanding, this model",
+      "excerpt": "In addition to traditional pricing models based on headcount (often referred to as full-time equivalents (FTE)), we offer transaction-based, subscription-based "
+    },
+    "1356570-e53254421bd2": {
+      "filer": "WNS",
+      "label": "adopted",
+      "why": "States it offers, or is expanding, this model",
+      "excerpt": "In addition to traditional pricing models based on headcount (often referred to as full-time equivalents (FTE)), we offer transaction-, subscription- and outcom"
+    },
+    "1404655-f91efd418a26": {
+      "filer": "HUBSPOT INC",
+      "label": "adopted",
+      "why": "Refers to its own outcome-based pricing",
+      "excerpt": "Our credits-based and outcome-based pricing strategies are novel and evolving."
+    },
+    "1473490-1fb9db37a666": {
+      "filer": "Global AI, Inc.",
+      "label": "risk",
+      "why": "Describes a market shift",
+      "excerpt": "This shift has implications for software pricing models (from per-seat subscription toward consumption or outcome-based pricing), for the labor and services mar"
+    },
+    "1579878-27776d8ecb57": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "code” or “prompt-to-product” experiences; 62 • organizations may reduce the number of designers, developers, or collaborators required to deliver products, whic"
+    },
+    "1579878-47e74b9e0c2c": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "It is also possible that products and services developed by others, including, but not limited to, new technologies integrating AI, or products and services dev"
+    },
+    "1579878-65265c96d7fe": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "If we are unable to accurately measure, attribute, and bill for usage under credit-based, usage-based, or outcome-based billing models, or to provide sufficient"
+    },
+    "1579878-6adbdd7e37ad": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "In addition, increased reliance on credit-based, usage-based, or outcome-based billing models could increase the complexity of applying revenue recognition guid"
+    },
+    "1579878-719484dfcd41": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "ntelligence (“AI”) agents and tools that operate on or through our platform may circumvent our pricing and packaging models, increase our costs, and adversely a"
+    },
+    "1579878-a40d2425754b": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "Credit-based, usage-based, or outcome-based billing models increase the complexity of accurately measuring and charging for product usage, and may increase the "
+    },
+    "1579878-ab3b7c37f2be": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "In addition, increased reliance on credit-based, usage-based, or outcome-based billing models has increased the complexity of applying revenue recognition guida"
+    },
+    "1579878-b2fa08bd6afc": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "to-code” or “prompt-to-product” experiences; • organizations may reduce the number of designers, developers, or collaborators required to deliver products, whic"
+    },
+    "1579878-fb1875765506": {
+      "filer": "Figma, Inc.",
+      "label": "risk",
+      "why": "Names it as a competitive, billing or accounting risk; \"or\" list does not say Figma uses outcome pricing",
+      "excerpt": "Credit-based, usage-based, or outcome-based billing models increase the complexity of accurately measuring and charging for product usage, and may increase the "
+    },
+    "1794515-e10da7ca7851": {
+      "filer": "ZoomInfo Technologies Inc.",
+      "label": "risk",
+      "why": "Names it as a billing or accounting risk; does not say it uses outcome pricing",
+      "excerpt": "In addition, increased reliance on credit-based, usage-based, or outcome-based billing models could increase the complexity of applying revenue recognition guid"
+    },
+    "1794515-eb7cac19f5c8": {
+      "filer": "ZoomInfo Technologies Inc.",
+      "label": "risk",
+      "why": "Names it as a billing or accounting risk; does not say it uses outcome pricing",
+      "excerpt": "Additionally, credit-based, usage-based, or outcome-based billing models increase the complexity of accurately measuring and charging for product usage, and may"
+    },
+    "1825155-1d3bfb7bce73": {
+      "filer": "TELUS International",
+      "label": "risk",
+      "why": "Says clients are requesting it; does not say it has agreed",
+      "excerpt": "Industry pricing models are evolving, and companies are increasingly requesting transaction- or outcome-based pricing or other alternative pricing models, which"
+    },
+    "1842731-0bd21ade1639": {
+      "filer": "SIMILARWEB LTD.",
+      "label": "risk",
+      "why": "Names customer shifts to it as a revenue risk",
+      "excerpt": "Customers may also seek to renegotiate renewal terms, reduce usage, delay expansions, or adopt alternative commercial models (including consumption-based or out"
+    },
+    "1842731-8e094ff538bc": {
+      "filer": "SIMILARWEB LTD.",
+      "label": "risk",
+      "why": "Names customer shifts to it as a revenue risk",
+      "excerpt": "Our ability to forecast revenue may be further complicated by changes in customer usage patterns, renewal timing, contract duration, pricing structures, or shif"
+    },
+    "1853044-096ef3742813": {
+      "filer": "Aeries Technology, Inc.",
+      "label": "adopted",
+      "why": "Listed as one of its own commercial models",
+      "excerpt": "isting GCCs ● Cross-functional enhancements across Finance, HR, Tech, and more ● Process improvement and operational excellence programs ● Setup of shared servi"
+    },
+    "1853044-977054560079": {
+      "filer": "Aeries Technology, Inc.",
+      "label": "adopted",
+      "why": "Listed as one of its own commercial models",
+      "excerpt": "nce, HR, Technology, and additional areas ● Process optimization and operational excellence initiatives ● Implementation of shared services or Global Business S"
+    },
+    "1973062-9ecc1e46f92e": {
+      "filer": "VIDA Global Inc.",
+      "label": "risk",
+      "why": "Names it as a revenue-recognition risk",
+      "excerpt": "Complex arrangements-such as outcome-based pricing, multi-party contracts, and bundled features-may also increase the risk of revenue recognition errors and rel"
+    }
+  }
+}
