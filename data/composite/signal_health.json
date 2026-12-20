@@ -2,11 +2,14 @@
   "schema_version": "1.0",
   "canary": "displacement",
   "as_of": "2026-12",
-  "last_checked": "2026-12-19T15:33:47Z",
+  "last_checked": "2026-12-20T12:05:51Z",
   "last_observed": "2026-12",
   "ok": true,
   "gate": "pass",
-  "gate_scope": "all_scored",
+  "gate_scope": [
+    "github",
+    "trends"
+  ],
   "scored_failures": [],
   "gating_failures": [],
   "quarterly_health": {
@@ -21,7 +24,7 @@
       "present": true,
       "n_firms": 11,
       "last_observed": "2026-10-15",
-      "age_days": 65,
+      "age_days": 66,
       "fresh": true,
       "mock": false
     }
@@ -42,7 +45,7 @@
       "n_nonzero": 59,
       "newest": "2026-11",
       "last_observed": "2026-11",
-      "last_checked": "2026-12-19T15:33:47Z",
+      "last_checked": "2026-12-20T12:05:51Z",
       "lag_months": 1,
       "consecutive_failures": 0,
       "reason": "healthy"
@@ -62,7 +65,7 @@
       "n_nonzero": 93,
       "newest": "2026-06",
       "last_observed": "2026-06",
-      "last_checked": "2026-12-19T15:33:47Z",
+      "last_checked": "2026-12-20T12:05:51Z",
       "lag_months": 6,
       "consecutive_failures": 0,
       "reason": "healthy"
@@ -82,7 +85,7 @@
       "n_nonzero": 58,
       "newest": "2026-10",
       "last_observed": "2026-10",
-      "last_checked": "2026-12-19T15:33:47Z",
+      "last_checked": "2026-12-20T12:05:51Z",
       "lag_months": 2,
       "consecutive_failures": 0,
       "reason": "healthy"
@@ -99,10 +102,10 @@
         "collector_ok": true
       },
       "n_records": 51,
-      "n_nonzero": 40,
+      "n_nonzero": 28,
       "newest": "2026-12",
       "last_observed": "2026-12",
-      "last_checked": "2026-12-19T15:33:47Z",
+      "last_checked": "2026-12-20T12:05:51Z",
       "lag_months": 0,
       "consecutive_failures": 0,
       "reason": "healthy"
@@ -122,7 +125,7 @@
       "n_nonzero": 50,
       "newest": "2026-12",
       "last_observed": "2026-12",
-      "last_checked": "2026-12-19T15:33:47Z",
+      "last_checked": "2026-12-20T12:05:51Z",
       "lag_months": 0,
       "consecutive_failures": 0,
       "reason": "healthy"
@@ -142,7 +145,7 @@
       "n_nonzero": 12,
       "newest": "2026-12",
       "last_observed": "2026-12",
-      "last_checked": "2026-12-19T15:33:47Z",
+      "last_checked": "2026-12-20T12:05:51Z",
       "lag_months": 0,
       "consecutive_failures": 0,
       "reason": "healthy"
@@ -162,7 +165,7 @@
       "n_nonzero": 6,
       "newest": "2024-01",
       "last_observed": "2024-01",
-      "last_checked": "2026-12-19T15:33:47Z",
+      "last_checked": "2026-12-20T12:05:51Z",
       "lag_months": 35,
       "consecutive_failures": 0,
       "reason": "healthy"
@@ -182,7 +185,7 @@
       "n_nonzero": 0,
       "newest": "2026-12",
       "last_observed": "2026-12",
-      "last_checked": "2026-12-19T15:33:47Z",
+      "last_checked": "2026-12-20T12:05:51Z",
       "lag_months": 0,
       "consecutive_failures": 0,
       "reason": "every value is zero \u2014 collector is producing nothing usable"
