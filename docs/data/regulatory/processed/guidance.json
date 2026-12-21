@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "Federal Regulators RSS",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-21",
     "mock": false
   },
   "regulators": {
@@ -534,7 +534,7 @@
         },
         {
           "quarter": "2026-Q4",
-          "document_count": 10,
+          "document_count": 12,
           "enforcement_count": 3,
           "guidance_count": 0
         }
@@ -730,7 +730,7 @@
         },
         {
           "quarter": "2026-Q1",
-          "document_count": 1,
+          "document_count": 0,
           "enforcement_count": 0,
           "guidance_count": 0
         },
@@ -748,7 +748,7 @@
         },
         {
           "quarter": "2026-Q4",
-          "document_count": 3,
+          "document_count": 4,
           "enforcement_count": 0,
           "guidance_count": 1
         }
@@ -823,23 +823,23 @@
     },
     {
       "quarter": "2026-Q1",
-      "total_documents": 1,
-      "cumulative_documents": 1
+      "total_documents": 0,
+      "cumulative_documents": 0
     },
     {
       "quarter": "2026-Q2",
       "total_documents": 4,
-      "cumulative_documents": 5
+      "cumulative_documents": 4
     },
     {
       "quarter": "2026-Q3",
       "total_documents": 3,
-      "cumulative_documents": 8
+      "cumulative_documents": 7
     },
     {
       "quarter": "2026-Q4",
-      "total_documents": 16,
-      "cumulative_documents": 24
+      "total_documents": 19,
+      "cumulative_documents": 26
     }
   ]
 }
