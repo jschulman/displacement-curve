@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "GitHub API",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "mock": false
   },
   "categories": {
@@ -356,7 +356,7 @@
           "new_repos": 2,
           "total_stars": 18,
           "contributors": 18,
-          "forks": 0
+          "forks": 1
         }
       ]
     },
@@ -625,92 +625,92 @@
         {
           "date": "2025-12",
           "new_repos": 1,
-          "total_stars": 10,
-          "contributors": 10,
-          "forks": 3
+          "total_stars": 13,
+          "contributors": 13,
+          "forks": 4
         },
         {
           "date": "2026-01",
           "new_repos": 0,
-          "total_stars": 10,
-          "contributors": 10,
+          "total_stars": 13,
+          "contributors": 13,
           "forks": 0
         },
         {
           "date": "2026-02",
           "new_repos": 0,
-          "total_stars": 10,
-          "contributors": 10,
+          "total_stars": 13,
+          "contributors": 13,
           "forks": 0
         },
         {
           "date": "2026-03",
           "new_repos": 4,
-          "total_stars": 25,
-          "contributors": 25,
+          "total_stars": 28,
+          "contributors": 28,
           "forks": 0
         },
         {
           "date": "2026-04",
           "new_repos": 1,
-          "total_stars": 25,
-          "contributors": 25,
+          "total_stars": 28,
+          "contributors": 28,
           "forks": 0
         },
         {
           "date": "2026-05",
           "new_repos": 0,
-          "total_stars": 25,
-          "contributors": 25,
+          "total_stars": 28,
+          "contributors": 28,
           "forks": 0
         },
         {
           "date": "2026-06",
           "new_repos": 3,
-          "total_stars": 81,
-          "contributors": 81,
+          "total_stars": 84,
+          "contributors": 84,
           "forks": 10
         },
         {
           "date": "2026-07",
           "new_repos": 0,
-          "total_stars": 81,
-          "contributors": 81,
+          "total_stars": 84,
+          "contributors": 84,
           "forks": 0
         },
         {
           "date": "2026-08",
           "new_repos": 1,
-          "total_stars": 81,
-          "contributors": 81,
+          "total_stars": 84,
+          "contributors": 84,
           "forks": 0
         },
         {
           "date": "2026-09",
           "new_repos": 0,
-          "total_stars": 81,
-          "contributors": 81,
+          "total_stars": 84,
+          "contributors": 84,
           "forks": 0
         },
         {
           "date": "2026-10",
           "new_repos": 0,
-          "total_stars": 81,
-          "contributors": 81,
+          "total_stars": 84,
+          "contributors": 84,
           "forks": 0
         },
         {
           "date": "2026-11",
           "new_repos": 1,
-          "total_stars": 81,
-          "contributors": 81,
+          "total_stars": 84,
+          "contributors": 84,
           "forks": 0
         },
         {
           "date": "2026-12",
           "new_repos": 0,
-          "total_stars": 81,
-          "contributors": 81,
+          "total_stars": 84,
+          "contributors": 84,
           "forks": 0
         }
       ]
@@ -821,7 +821,7 @@
           "new_repos": 1,
           "total_stars": 321,
           "contributors": 321,
-          "forks": 116
+          "forks": 121
         },
         {
           "date": "2024-02",
@@ -973,100 +973,100 @@
         {
           "date": "2025-11",
           "new_repos": 7,
-          "total_stars": 1091,
-          "contributors": 1091,
-          "forks": 41
+          "total_stars": 1094,
+          "contributors": 1094,
+          "forks": 49
         },
         {
           "date": "2025-12",
           "new_repos": 4,
-          "total_stars": 1095,
-          "contributors": 1095,
+          "total_stars": 1098,
+          "contributors": 1098,
           "forks": 0
         },
         {
           "date": "2026-01",
           "new_repos": 4,
-          "total_stars": 1691,
-          "contributors": 1691,
+          "total_stars": 1697,
+          "contributors": 1697,
           "forks": 32
         },
         {
           "date": "2026-02",
-          "new_repos": 13,
-          "total_stars": 1886,
-          "contributors": 1886,
-          "forks": 26
+          "new_repos": 12,
+          "total_stars": 1752,
+          "contributors": 1752,
+          "forks": 20
         },
         {
           "date": "2026-03",
           "new_repos": 20,
-          "total_stars": 2328,
-          "contributors": 2328,
+          "total_stars": 2195,
+          "contributors": 2195,
           "forks": 86
         },
         {
           "date": "2026-04",
           "new_repos": 53,
-          "total_stars": 2490,
-          "contributors": 2490,
+          "total_stars": 2357,
+          "contributors": 2357,
           "forks": 396
         },
         {
           "date": "2026-05",
-          "new_repos": 58,
-          "total_stars": 2759,
-          "contributors": 2759,
+          "new_repos": 59,
+          "total_stars": 2626,
+          "contributors": 2626,
           "forks": 67
         },
         {
           "date": "2026-06",
           "new_repos": 45,
-          "total_stars": 2809,
-          "contributors": 2809,
+          "total_stars": 2676,
+          "contributors": 2676,
           "forks": 38
         },
         {
           "date": "2026-07",
           "new_repos": 30,
-          "total_stars": 2841,
-          "contributors": 2841,
+          "total_stars": 2708,
+          "contributors": 2708,
           "forks": 16
         },
         {
           "date": "2026-08",
           "new_repos": 32,
-          "total_stars": 3121,
-          "contributors": 3121,
+          "total_stars": 2989,
+          "contributors": 2989,
           "forks": 19
         },
         {
           "date": "2026-09",
-          "new_repos": 19,
-          "total_stars": 3148,
-          "contributors": 3148,
+          "new_repos": 18,
+          "total_stars": 3007,
+          "contributors": 3007,
           "forks": 5
         },
         {
           "date": "2026-10",
           "new_repos": 29,
-          "total_stars": 3170,
-          "contributors": 3170,
+          "total_stars": 3029,
+          "contributors": 3029,
           "forks": 8
         },
         {
           "date": "2026-11",
           "new_repos": 35,
-          "total_stars": 3192,
-          "contributors": 3192,
+          "total_stars": 3051,
+          "contributors": 3051,
           "forks": 1
         },
         {
           "date": "2026-12",
           "new_repos": 22,
-          "total_stars": 3205,
-          "contributors": 3205,
-          "forks": 7
+          "total_stars": 3064,
+          "contributors": 3064,
+          "forks": 8
         }
       ]
     },
@@ -1076,352 +1076,352 @@
         {
           "date": "2022-11",
           "new_repos": 3,
-          "total_stars": 22331,
-          "contributors": 22331,
+          "total_stars": 22334,
+          "contributors": 22334,
           "forks": 1408
         },
         {
           "date": "2022-12",
           "new_repos": 7,
-          "total_stars": 48656,
-          "contributors": 48656,
-          "forks": 4731
+          "total_stars": 48673,
+          "contributors": 48673,
+          "forks": 4739
         },
         {
           "date": "2023-01",
           "new_repos": 5,
-          "total_stars": 48949,
-          "contributors": 48949,
+          "total_stars": 48964,
+          "contributors": 48964,
           "forks": 20
         },
         {
           "date": "2023-02",
           "new_repos": 4,
-          "total_stars": 49032,
-          "contributors": 49032,
-          "forks": 27
+          "total_stars": 49047,
+          "contributors": 49047,
+          "forks": 28
         },
         {
           "date": "2023-03",
           "new_repos": 8,
-          "total_stars": 76284,
-          "contributors": 76284,
-          "forks": 2684
+          "total_stars": 76337,
+          "contributors": 76337,
+          "forks": 2697
         },
         {
           "date": "2023-04",
           "new_repos": 10,
-          "total_stars": 89936,
-          "contributors": 89936,
-          "forks": 1585
+          "total_stars": 89997,
+          "contributors": 89997,
+          "forks": 1589
         },
         {
           "date": "2023-05",
           "new_repos": 17,
-          "total_stars": 98269,
-          "contributors": 98269,
-          "forks": 1171
+          "total_stars": 98333,
+          "contributors": 98333,
+          "forks": 1176
         },
         {
           "date": "2023-06",
           "new_repos": 6,
-          "total_stars": 138065,
-          "contributors": 138065,
-          "forks": 4964
+          "total_stars": 138147,
+          "contributors": 138147,
+          "forks": 4967
         },
         {
           "date": "2023-07",
-          "new_repos": 12,
-          "total_stars": 141041,
-          "contributors": 141041,
-          "forks": 359
+          "new_repos": 13,
+          "total_stars": 141129,
+          "contributors": 141129,
+          "forks": 360
         },
         {
           "date": "2023-08",
           "new_repos": 11,
-          "total_stars": 149773,
-          "contributors": 149773,
-          "forks": 3387
+          "total_stars": 149867,
+          "contributors": 149867,
+          "forks": 3400
         },
         {
           "date": "2023-09",
           "new_repos": 5,
-          "total_stars": 149777,
-          "contributors": 149777,
+          "total_stars": 149871,
+          "contributors": 149871,
           "forks": 0
         },
         {
           "date": "2023-10",
           "new_repos": 13,
-          "total_stars": 155945,
-          "contributors": 155945,
-          "forks": 593
+          "total_stars": 156047,
+          "contributors": 156047,
+          "forks": 594
         },
         {
           "date": "2023-11",
           "new_repos": 11,
-          "total_stars": 171264,
-          "contributors": 171264,
-          "forks": 2218
+          "total_stars": 171444,
+          "contributors": 171444,
+          "forks": 2234
         },
         {
           "date": "2023-12",
           "new_repos": 9,
-          "total_stars": 171608,
-          "contributors": 171608,
+          "total_stars": 171788,
+          "contributors": 171788,
           "forks": 66
         },
         {
           "date": "2024-01",
           "new_repos": 11,
-          "total_stars": 172020,
-          "contributors": 172020,
+          "total_stars": 172202,
+          "contributors": 172202,
           "forks": 36
         },
         {
           "date": "2024-02",
           "new_repos": 15,
-          "total_stars": 192570,
-          "contributors": 192570,
-          "forks": 1964
+          "total_stars": 192755,
+          "contributors": 192755,
+          "forks": 1965
         },
         {
           "date": "2024-03",
           "new_repos": 16,
-          "total_stars": 207550,
-          "contributors": 207550,
-          "forks": 1718
+          "total_stars": 207770,
+          "contributors": 207770,
+          "forks": 1721
         },
         {
           "date": "2024-04",
           "new_repos": 19,
-          "total_stars": 208003,
-          "contributors": 208003,
+          "total_stars": 208223,
+          "contributors": 208223,
           "forks": 81
         },
         {
           "date": "2024-05",
           "new_repos": 24,
-          "total_stars": 218080,
-          "contributors": 218080,
-          "forks": 1178
+          "total_stars": 218316,
+          "contributors": 218316,
+          "forks": 1183
         },
         {
           "date": "2024-06",
           "new_repos": 21,
-          "total_stars": 228673,
-          "contributors": 228673,
-          "forks": 904
+          "total_stars": 228909,
+          "contributors": 228909,
+          "forks": 905
         },
         {
           "date": "2024-07",
           "new_repos": 29,
-          "total_stars": 247169,
-          "contributors": 247169,
-          "forks": 2117
+          "total_stars": 247466,
+          "contributors": 247466,
+          "forks": 2121
         },
         {
           "date": "2024-08",
           "new_repos": 29,
-          "total_stars": 286039,
-          "contributors": 286039,
-          "forks": 5814
+          "total_stars": 286350,
+          "contributors": 286350,
+          "forks": 5819
         },
         {
           "date": "2024-09",
           "new_repos": 24,
-          "total_stars": 291345,
-          "contributors": 291345,
-          "forks": 772
+          "total_stars": 291666,
+          "contributors": 291666,
+          "forks": 773
         },
         {
           "date": "2024-10",
           "new_repos": 34,
-          "total_stars": 296888,
-          "contributors": 296888,
+          "total_stars": 297208,
+          "contributors": 297208,
           "forks": 556
         },
         {
           "date": "2024-11",
           "new_repos": 32,
-          "total_stars": 302311,
-          "contributors": 302311,
+          "total_stars": 302631,
+          "contributors": 302631,
           "forks": 342
         },
         {
           "date": "2024-12",
           "new_repos": 57,
-          "total_stars": 313687,
-          "contributors": 313687,
+          "total_stars": 314008,
+          "contributors": 314008,
           "forks": 1447
         },
         {
           "date": "2025-01",
           "new_repos": 76,
-          "total_stars": 372208,
-          "contributors": 372208,
-          "forks": 7323
+          "total_stars": 372648,
+          "contributors": 372648,
+          "forks": 7333
         },
         {
           "date": "2025-02",
           "new_repos": 144,
-          "total_stars": 418029,
-          "contributors": 418029,
-          "forks": 4968
+          "total_stars": 418530,
+          "contributors": 418530,
+          "forks": 4974
         },
         {
           "date": "2025-03",
           "new_repos": 146,
-          "total_stars": 454912,
-          "contributors": 454912,
-          "forks": 4821
+          "total_stars": 455445,
+          "contributors": 455445,
+          "forks": 4832
         },
         {
           "date": "2025-04",
-          "new_repos": 160,
-          "total_stars": 477704,
-          "contributors": 477704,
-          "forks": 4509
+          "new_repos": 159,
+          "total_stars": 478273,
+          "contributors": 478273,
+          "forks": 4520
         },
         {
           "date": "2025-05",
           "new_repos": 176,
-          "total_stars": 503175,
-          "contributors": 503175,
-          "forks": 3948
+          "total_stars": 503766,
+          "contributors": 503766,
+          "forks": 3955
         },
         {
           "date": "2025-06",
           "new_repos": 230,
-          "total_stars": 649100,
-          "contributors": 649100,
-          "forks": 21256
+          "total_stars": 649779,
+          "contributors": 649779,
+          "forks": 21274
         },
         {
           "date": "2025-07",
           "new_repos": 235,
-          "total_stars": 968522,
-          "contributors": 968522,
-          "forks": 68562
+          "total_stars": 969532,
+          "contributors": 969532,
+          "forks": 68653
         },
         {
           "date": "2025-08",
           "new_repos": 214,
-          "total_stars": 1016840,
-          "contributors": 1016840,
-          "forks": 5000
+          "total_stars": 1017868,
+          "contributors": 1017868,
+          "forks": 5002
         },
         {
           "date": "2025-09",
-          "new_repos": 231,
-          "total_stars": 1086458,
-          "contributors": 1086458,
-          "forks": 8416
+          "new_repos": 232,
+          "total_stars": 1087549,
+          "contributors": 1087549,
+          "forks": 8424
         },
         {
           "date": "2025-10",
-          "new_repos": 291,
-          "total_stars": 1095920,
-          "contributors": 1095920,
-          "forks": 1574
+          "new_repos": 292,
+          "total_stars": 1097159,
+          "contributors": 1097159,
+          "forks": 1593
         },
         {
           "date": "2025-11",
-          "new_repos": 388,
-          "total_stars": 1128400,
-          "contributors": 1128400,
-          "forks": 4410
+          "new_repos": 389,
+          "total_stars": 1129682,
+          "contributors": 1129682,
+          "forks": 4443
         },
         {
           "date": "2025-12",
-          "new_repos": 467,
-          "total_stars": 1293763,
-          "contributors": 1293763,
-          "forks": 16064
+          "new_repos": 470,
+          "total_stars": 1295416,
+          "contributors": 1295416,
+          "forks": 16095
         },
         {
           "date": "2026-01",
-          "new_repos": 896,
-          "total_stars": 1641222,
-          "contributors": 1641222,
-          "forks": 94454
+          "new_repos": 898,
+          "total_stars": 1643322,
+          "contributors": 1643322,
+          "forks": 94532
         },
         {
           "date": "2026-02",
-          "new_repos": 1999,
-          "total_stars": 1952004,
-          "contributors": 1952004,
-          "forks": 37447
+          "new_repos": 1997,
+          "total_stars": 1954470,
+          "contributors": 1954470,
+          "forks": 37491
         },
         {
           "date": "2026-03",
           "new_repos": 3763,
-          "total_stars": 2324869,
-          "contributors": 2324869,
-          "forks": 57979
+          "total_stars": 2328490,
+          "contributors": 2328490,
+          "forks": 58066
         },
         {
           "date": "2026-04",
-          "new_repos": 3726,
-          "total_stars": 2803583,
-          "contributors": 2803583,
-          "forks": 64594
+          "new_repos": 3731,
+          "total_stars": 2808655,
+          "contributors": 2808655,
+          "forks": 64723
         },
         {
           "date": "2026-05",
-          "new_repos": 4141,
-          "total_stars": 2939150,
-          "contributors": 2939150,
-          "forks": 16986
+          "new_repos": 4142,
+          "total_stars": 2944696,
+          "contributors": 2944696,
+          "forks": 17037
         },
         {
           "date": "2026-06",
-          "new_repos": 4440,
-          "total_stars": 3040106,
-          "contributors": 3040106,
-          "forks": 15193
+          "new_repos": 4439,
+          "total_stars": 3045903,
+          "contributors": 3045903,
+          "forks": 15242
         },
         {
           "date": "2026-07",
           "new_repos": 4695,
-          "total_stars": 3174888,
-          "contributors": 3174888,
-          "forks": 18185
+          "total_stars": 3181082,
+          "contributors": 3181082,
+          "forks": 18238
         },
         {
           "date": "2026-08",
-          "new_repos": 5726,
-          "total_stars": 3256131,
-          "contributors": 3256131,
-          "forks": 8320
+          "new_repos": 5724,
+          "total_stars": 3263500,
+          "contributors": 3263500,
+          "forks": 8447
         },
         {
           "date": "2026-09",
-          "new_repos": 6744,
-          "total_stars": 3313318,
-          "contributors": 3313318,
-          "forks": 7209
+          "new_repos": 6751,
+          "total_stars": 3320954,
+          "contributors": 3320954,
+          "forks": 7252
         },
         {
           "date": "2026-10",
           "new_repos": 6885,
-          "total_stars": 3467954,
-          "contributors": 3467954,
-          "forks": 17189
+          "total_stars": 3406298,
+          "contributors": 3406298,
+          "forks": 14646
         },
         {
           "date": "2026-11",
-          "new_repos": 8579,
-          "total_stars": 3515918,
-          "contributors": 3515918,
-          "forks": 4954
+          "new_repos": 8585,
+          "total_stars": 3458168,
+          "contributors": 3458168,
+          "forks": 5620
         },
         {
           "date": "2026-12",
-          "new_repos": 7563,
-          "total_stars": 3588046,
-          "contributors": 3588046,
-          "forks": 11407
+          "new_repos": 7952,
+          "total_stars": 3534602,
+          "contributors": 3534602,
+          "forks": 12082
         }
       ]
     },
@@ -1466,316 +1466,316 @@
         {
           "date": "2023-04",
           "new_repos": 1,
-          "total_stars": 5012,
-          "contributors": 5012,
-          "forks": 743
+          "total_stars": 5013,
+          "contributors": 5013,
+          "forks": 746
         },
         {
           "date": "2023-05",
           "new_repos": 0,
-          "total_stars": 5012,
-          "contributors": 5012,
+          "total_stars": 5013,
+          "contributors": 5013,
           "forks": 0
         },
         {
           "date": "2023-06",
           "new_repos": 0,
-          "total_stars": 5012,
-          "contributors": 5012,
+          "total_stars": 5013,
+          "contributors": 5013,
           "forks": 0
         },
         {
           "date": "2023-07",
           "new_repos": 0,
-          "total_stars": 5012,
-          "contributors": 5012,
+          "total_stars": 5013,
+          "contributors": 5013,
           "forks": 0
         },
         {
           "date": "2023-08",
           "new_repos": 1,
-          "total_stars": 5014,
-          "contributors": 5014,
+          "total_stars": 5015,
+          "contributors": 5015,
           "forks": 0
         },
         {
           "date": "2023-09",
           "new_repos": 0,
-          "total_stars": 5014,
-          "contributors": 5014,
+          "total_stars": 5015,
+          "contributors": 5015,
           "forks": 0
         },
         {
           "date": "2023-10",
           "new_repos": 1,
-          "total_stars": 5014,
-          "contributors": 5014,
+          "total_stars": 5015,
+          "contributors": 5015,
           "forks": 0
         },
         {
           "date": "2023-11",
           "new_repos": 0,
-          "total_stars": 5014,
-          "contributors": 5014,
+          "total_stars": 5015,
+          "contributors": 5015,
           "forks": 0
         },
         {
           "date": "2023-12",
           "new_repos": 2,
-          "total_stars": 5027,
-          "contributors": 5027,
+          "total_stars": 5028,
+          "contributors": 5028,
           "forks": 2
         },
         {
           "date": "2024-01",
           "new_repos": 0,
-          "total_stars": 5027,
-          "contributors": 5027,
+          "total_stars": 5028,
+          "contributors": 5028,
           "forks": 0
         },
         {
           "date": "2024-02",
           "new_repos": 1,
-          "total_stars": 5034,
-          "contributors": 5034,
+          "total_stars": 5035,
+          "contributors": 5035,
           "forks": 0
         },
         {
           "date": "2024-03",
           "new_repos": 0,
-          "total_stars": 5034,
-          "contributors": 5034,
+          "total_stars": 5035,
+          "contributors": 5035,
           "forks": 0
         },
         {
           "date": "2024-04",
           "new_repos": 1,
-          "total_stars": 5034,
-          "contributors": 5034,
+          "total_stars": 5035,
+          "contributors": 5035,
           "forks": 0
         },
         {
           "date": "2024-05",
           "new_repos": 1,
-          "total_stars": 5036,
-          "contributors": 5036,
+          "total_stars": 5037,
+          "contributors": 5037,
           "forks": 0
         },
         {
           "date": "2024-06",
           "new_repos": 2,
-          "total_stars": 5320,
-          "contributors": 5320,
+          "total_stars": 5321,
+          "contributors": 5321,
           "forks": 77
         },
         {
           "date": "2024-07",
           "new_repos": 4,
-          "total_stars": 5921,
-          "contributors": 5921,
+          "total_stars": 5922,
+          "contributors": 5922,
           "forks": 140
         },
         {
           "date": "2024-08",
           "new_repos": 7,
-          "total_stars": 39276,
-          "contributors": 39276,
-          "forks": 4902
+          "total_stars": 39289,
+          "contributors": 39289,
+          "forks": 4905
         },
         {
           "date": "2024-09",
           "new_repos": 3,
-          "total_stars": 40539,
-          "contributors": 40539,
+          "total_stars": 40551,
+          "contributors": 40551,
           "forks": 261
         },
         {
           "date": "2024-10",
           "new_repos": 2,
-          "total_stars": 40542,
-          "contributors": 40542,
+          "total_stars": 40554,
+          "contributors": 40554,
           "forks": 0
         },
         {
           "date": "2024-11",
           "new_repos": 2,
-          "total_stars": 40543,
-          "contributors": 40543,
+          "total_stars": 40555,
+          "contributors": 40555,
           "forks": 1
         },
         {
           "date": "2024-12",
           "new_repos": 8,
-          "total_stars": 40617,
-          "contributors": 40617,
+          "total_stars": 40629,
+          "contributors": 40629,
           "forks": 8
         },
         {
           "date": "2025-01",
           "new_repos": 5,
-          "total_stars": 41304,
-          "contributors": 41304,
+          "total_stars": 41317,
+          "contributors": 41317,
           "forks": 135
         },
         {
           "date": "2025-02",
           "new_repos": 6,
-          "total_stars": 41339,
-          "contributors": 41339,
+          "total_stars": 41352,
+          "contributors": 41352,
           "forks": 9
         },
         {
           "date": "2025-03",
           "new_repos": 12,
-          "total_stars": 41814,
-          "contributors": 41814,
+          "total_stars": 41827,
+          "contributors": 41827,
           "forks": 103
         },
         {
           "date": "2025-04",
           "new_repos": 13,
-          "total_stars": 41842,
-          "contributors": 41842,
+          "total_stars": 41855,
+          "contributors": 41855,
           "forks": 5
         },
         {
           "date": "2025-05",
           "new_repos": 16,
-          "total_stars": 73106,
-          "contributors": 73106,
-          "forks": 7236
+          "total_stars": 73127,
+          "contributors": 73127,
+          "forks": 7244
         },
         {
           "date": "2025-06",
           "new_repos": 23,
-          "total_stars": 74280,
-          "contributors": 74280,
+          "total_stars": 74301,
+          "contributors": 74301,
           "forks": 298
         },
         {
           "date": "2025-07",
           "new_repos": 34,
-          "total_stars": 76236,
-          "contributors": 76236,
-          "forks": 339
+          "total_stars": 76265,
+          "contributors": 76265,
+          "forks": 340
         },
         {
           "date": "2025-08",
           "new_repos": 25,
-          "total_stars": 76873,
-          "contributors": 76873,
+          "total_stars": 76902,
+          "contributors": 76902,
           "forks": 103
         },
         {
           "date": "2025-09",
           "new_repos": 34,
-          "total_stars": 77029,
-          "contributors": 77029,
+          "total_stars": 77058,
+          "contributors": 77058,
           "forks": 51
         },
         {
           "date": "2025-10",
           "new_repos": 37,
-          "total_stars": 78532,
-          "contributors": 78532,
+          "total_stars": 78563,
+          "contributors": 78563,
           "forks": 224
         },
         {
           "date": "2025-11",
           "new_repos": 44,
-          "total_stars": 78673,
-          "contributors": 78673,
+          "total_stars": 78704,
+          "contributors": 78704,
           "forks": 31
         },
         {
           "date": "2025-12",
           "new_repos": 47,
-          "total_stars": 79326,
-          "contributors": 79326,
+          "total_stars": 79359,
+          "contributors": 79359,
           "forks": 261
         },
         {
           "date": "2026-01",
           "new_repos": 86,
-          "total_stars": 82369,
-          "contributors": 82369,
-          "forks": 393
+          "total_stars": 82406,
+          "contributors": 82406,
+          "forks": 391
         },
         {
           "date": "2026-02",
-          "new_repos": 126,
-          "total_stars": 92674,
-          "contributors": 92674,
-          "forks": 1436
+          "new_repos": 127,
+          "total_stars": 92721,
+          "contributors": 92721,
+          "forks": 1442
         },
         {
           "date": "2026-03",
           "new_repos": 238,
-          "total_stars": 94372,
-          "contributors": 94372,
-          "forks": 251
+          "total_stars": 94422,
+          "contributors": 94422,
+          "forks": 254
         },
         {
           "date": "2026-04",
           "new_repos": 221,
-          "total_stars": 101897,
-          "contributors": 101897,
-          "forks": 588
+          "total_stars": 101959,
+          "contributors": 101959,
+          "forks": 589
         },
         {
           "date": "2026-05",
-          "new_repos": 245,
-          "total_stars": 102597,
-          "contributors": 102597,
-          "forks": 139
+          "new_repos": 246,
+          "total_stars": 102663,
+          "contributors": 102663,
+          "forks": 140
         },
         {
           "date": "2026-06",
           "new_repos": 229,
-          "total_stars": 102913,
-          "contributors": 102913,
+          "total_stars": 102983,
+          "contributors": 102983,
           "forks": 37
         },
         {
           "date": "2026-07",
           "new_repos": 261,
-          "total_stars": 103122,
-          "contributors": 103122,
-          "forks": 21
+          "total_stars": 103192,
+          "contributors": 103192,
+          "forks": 20
         },
         {
           "date": "2026-08",
           "new_repos": 314,
-          "total_stars": 103399,
-          "contributors": 103399,
+          "total_stars": 103470,
+          "contributors": 103470,
           "forks": 48
         },
         {
           "date": "2026-09",
           "new_repos": 380,
-          "total_stars": 104987,
-          "contributors": 104987,
+          "total_stars": 105059,
+          "contributors": 105059,
           "forks": 103
         },
         {
           "date": "2026-10",
-          "new_repos": 498,
-          "total_stars": 105163,
-          "contributors": 105163,
-          "forks": 50
+          "new_repos": 499,
+          "total_stars": 105243,
+          "contributors": 105243,
+          "forks": 51
         },
         {
           "date": "2026-11",
-          "new_repos": 473,
-          "total_stars": 105283,
-          "contributors": 105283,
+          "new_repos": 474,
+          "total_stars": 105382,
+          "contributors": 105382,
           "forks": 11
         },
         {
           "date": "2026-12",
-          "new_repos": 401,
-          "total_stars": 105602,
-          "contributors": 105602,
+          "new_repos": 436,
+          "total_stars": 105703,
+          "contributors": 105703,
           "forks": 20
         }
       ]
@@ -1785,302 +1785,302 @@
     {
       "date": "2022-11",
       "total_new_repos": 4,
-      "total_stars": 22332,
-      "total_contributors": 22332
+      "total_stars": 22335,
+      "total_contributors": 22335
     },
     {
       "date": "2022-12",
       "total_new_repos": 7,
-      "total_stars": 48657,
-      "total_contributors": 48657
+      "total_stars": 48674,
+      "total_contributors": 48674
     },
     {
       "date": "2023-01",
       "total_new_repos": 6,
-      "total_stars": 48950,
-      "total_contributors": 48950
+      "total_stars": 48965,
+      "total_contributors": 48965
     },
     {
       "date": "2023-02",
       "total_new_repos": 5,
-      "total_stars": 49033,
-      "total_contributors": 49033
+      "total_stars": 49048,
+      "total_contributors": 49048
     },
     {
       "date": "2023-03",
       "total_new_repos": 8,
-      "total_stars": 76285,
-      "total_contributors": 76285
+      "total_stars": 76338,
+      "total_contributors": 76338
     },
     {
       "date": "2023-04",
       "total_new_repos": 11,
-      "total_stars": 94948,
-      "total_contributors": 94948
+      "total_stars": 95010,
+      "total_contributors": 95010
     },
     {
       "date": "2023-05",
       "total_new_repos": 17,
-      "total_stars": 103281,
-      "total_contributors": 103281
+      "total_stars": 103346,
+      "total_contributors": 103346
     },
     {
       "date": "2023-06",
       "total_new_repos": 6,
-      "total_stars": 143077,
-      "total_contributors": 143077
+      "total_stars": 143160,
+      "total_contributors": 143160
     },
     {
       "date": "2023-07",
-      "total_new_repos": 13,
-      "total_stars": 146215,
-      "total_contributors": 146215
+      "total_new_repos": 14,
+      "total_stars": 146304,
+      "total_contributors": 146304
     },
     {
       "date": "2023-08",
       "total_new_repos": 12,
-      "total_stars": 154949,
-      "total_contributors": 154949
+      "total_stars": 155044,
+      "total_contributors": 155044
     },
     {
       "date": "2023-09",
       "total_new_repos": 5,
-      "total_stars": 154953,
-      "total_contributors": 154953
+      "total_stars": 155048,
+      "total_contributors": 155048
     },
     {
       "date": "2023-10",
       "total_new_repos": 14,
-      "total_stars": 161121,
-      "total_contributors": 161121
+      "total_stars": 161224,
+      "total_contributors": 161224
     },
     {
       "date": "2023-11",
       "total_new_repos": 11,
-      "total_stars": 176440,
-      "total_contributors": 176440
+      "total_stars": 176621,
+      "total_contributors": 176621
     },
     {
       "date": "2023-12",
       "total_new_repos": 11,
-      "total_stars": 176797,
-      "total_contributors": 176797
+      "total_stars": 176978,
+      "total_contributors": 176978
     },
     {
       "date": "2024-01",
       "total_new_repos": 12,
-      "total_stars": 177368,
-      "total_contributors": 177368
+      "total_stars": 177551,
+      "total_contributors": 177551
     },
     {
       "date": "2024-02",
       "total_new_repos": 16,
-      "total_stars": 197925,
-      "total_contributors": 197925
+      "total_stars": 198111,
+      "total_contributors": 198111
     },
     {
       "date": "2024-03",
       "total_new_repos": 16,
-      "total_stars": 212905,
-      "total_contributors": 212905
+      "total_stars": 213126,
+      "total_contributors": 213126
     },
     {
       "date": "2024-04",
       "total_new_repos": 20,
-      "total_stars": 213358,
-      "total_contributors": 213358
+      "total_stars": 213579,
+      "total_contributors": 213579
     },
     {
       "date": "2024-05",
       "total_new_repos": 25,
-      "total_stars": 223437,
-      "total_contributors": 223437
+      "total_stars": 223674,
+      "total_contributors": 223674
     },
     {
       "date": "2024-06",
       "total_new_repos": 23,
-      "total_stars": 234314,
-      "total_contributors": 234314
+      "total_stars": 234551,
+      "total_contributors": 234551
     },
     {
       "date": "2024-07",
       "total_new_repos": 33,
-      "total_stars": 253411,
-      "total_contributors": 253411
+      "total_stars": 253709,
+      "total_contributors": 253709
     },
     {
       "date": "2024-08",
       "total_new_repos": 37,
-      "total_stars": 326022,
-      "total_contributors": 326022
+      "total_stars": 326346,
+      "total_contributors": 326346
     },
     {
       "date": "2024-09",
       "total_new_repos": 27,
-      "total_stars": 332591,
-      "total_contributors": 332591
+      "total_stars": 332924,
+      "total_contributors": 332924
     },
     {
       "date": "2024-10",
       "total_new_repos": 36,
-      "total_stars": 338137,
-      "total_contributors": 338137
+      "total_stars": 338469,
+      "total_contributors": 338469
     },
     {
       "date": "2024-11",
       "total_new_repos": 34,
-      "total_stars": 343561,
-      "total_contributors": 343561
+      "total_stars": 343893,
+      "total_contributors": 343893
     },
     {
       "date": "2024-12",
       "total_new_repos": 66,
-      "total_stars": 355011,
-      "total_contributors": 355011
+      "total_stars": 355344,
+      "total_contributors": 355344
     },
     {
       "date": "2025-01",
       "total_new_repos": 81,
-      "total_stars": 414219,
-      "total_contributors": 414219
+      "total_stars": 414672,
+      "total_contributors": 414672
     },
     {
       "date": "2025-02",
       "total_new_repos": 151,
-      "total_stars": 460080,
-      "total_contributors": 460080
+      "total_stars": 460594,
+      "total_contributors": 460594
     },
     {
       "date": "2025-03",
       "total_new_repos": 162,
-      "total_stars": 497456,
-      "total_contributors": 497456
+      "total_stars": 498002,
+      "total_contributors": 498002
     },
     {
       "date": "2025-04",
-      "total_new_repos": 173,
-      "total_stars": 520276,
-      "total_contributors": 520276
+      "total_new_repos": 172,
+      "total_stars": 520858,
+      "total_contributors": 520858
     },
     {
       "date": "2025-05",
       "total_new_repos": 193,
-      "total_stars": 577011,
-      "total_contributors": 577011
+      "total_stars": 577623,
+      "total_contributors": 577623
     },
     {
       "date": "2025-06",
       "total_new_repos": 256,
-      "total_stars": 724111,
-      "total_contributors": 724111
+      "total_stars": 724811,
+      "total_contributors": 724811
     },
     {
       "date": "2025-07",
       "total_new_repos": 273,
-      "total_stars": 1045569,
-      "total_contributors": 1045569
+      "total_stars": 1046608,
+      "total_contributors": 1046608
     },
     {
       "date": "2025-08",
       "total_new_repos": 243,
-      "total_stars": 1094526,
-      "total_contributors": 1094526
+      "total_stars": 1095583,
+      "total_contributors": 1095583
     },
     {
       "date": "2025-09",
-      "total_new_repos": 266,
-      "total_stars": 1164307,
-      "total_contributors": 1164307
+      "total_new_repos": 267,
+      "total_stars": 1165427,
+      "total_contributors": 1165427
     },
     {
       "date": "2025-10",
-      "total_new_repos": 333,
-      "total_stars": 1175300,
-      "total_contributors": 1175300
+      "total_new_repos": 334,
+      "total_stars": 1176570,
+      "total_contributors": 1176570
     },
     {
       "date": "2025-11",
-      "total_new_repos": 439,
-      "total_stars": 1208164,
-      "total_contributors": 1208164
+      "total_new_repos": 440,
+      "total_stars": 1209480,
+      "total_contributors": 1209480
     },
     {
       "date": "2025-12",
-      "total_new_repos": 519,
-      "total_stars": 1374194,
-      "total_contributors": 1374194
+      "total_new_repos": 522,
+      "total_stars": 1375886,
+      "total_contributors": 1375886
     },
     {
       "date": "2026-01",
-      "total_new_repos": 986,
-      "total_stars": 1725292,
-      "total_contributors": 1725292
+      "total_new_repos": 988,
+      "total_stars": 1727438,
+      "total_contributors": 1727438
     },
     {
       "date": "2026-02",
-      "total_new_repos": 2138,
-      "total_stars": 2046574,
-      "total_contributors": 2046574
+      "total_new_repos": 2136,
+      "total_stars": 2048956,
+      "total_contributors": 2048956
     },
     {
       "date": "2026-03",
       "total_new_repos": 4025,
-      "total_stars": 2421594,
-      "total_contributors": 2421594
+      "total_stars": 2425135,
+      "total_contributors": 2425135
     },
     {
       "date": "2026-04",
-      "total_new_repos": 4003,
-      "total_stars": 2908007,
-      "total_contributors": 2908007
+      "total_new_repos": 4008,
+      "total_stars": 2913011,
+      "total_contributors": 2913011
     },
     {
       "date": "2026-05",
-      "total_new_repos": 4444,
-      "total_stars": 3044543,
-      "total_contributors": 3044543
+      "total_new_repos": 4447,
+      "total_stars": 3050025,
+      "total_contributors": 3050025
     },
     {
       "date": "2026-06",
-      "total_new_repos": 4717,
-      "total_stars": 3145921,
-      "total_contributors": 3145921
+      "total_new_repos": 4716,
+      "total_stars": 3151658,
+      "total_contributors": 3151658
     },
     {
       "date": "2026-07",
       "total_new_repos": 4987,
-      "total_stars": 3280945,
-      "total_contributors": 3280945
+      "total_stars": 3287079,
+      "total_contributors": 3287079
     },
     {
       "date": "2026-08",
-      "total_new_repos": 6074,
-      "total_stars": 3362746,
-      "total_contributors": 3362746
+      "total_new_repos": 6072,
+      "total_stars": 3370057,
+      "total_contributors": 3370057
     },
     {
       "date": "2026-09",
-      "total_new_repos": 7144,
-      "total_stars": 3421550,
-      "total_contributors": 3421550
+      "total_new_repos": 7150,
+      "total_stars": 3429120,
+      "total_contributors": 3429120
     },
     {
       "date": "2026-10",
-      "total_new_repos": 7412,
-      "total_stars": 3576384,
-      "total_contributors": 3576384
+      "total_new_repos": 7413,
+      "total_stars": 3514670,
+      "total_contributors": 3514670
     },
     {
       "date": "2026-11",
-      "total_new_repos": 9090,
-      "total_stars": 3624490,
-      "total_contributors": 3624490
+      "total_new_repos": 9097,
+      "total_stars": 3566701,
+      "total_contributors": 3566701
     },
     {
       "date": "2026-12",
-      "total_new_repos": 7988,
-      "total_stars": 3696952,
-      "total_contributors": 3696952
+      "total_new_repos": 8412,
+      "total_stars": 3643471,
+      "total_contributors": 3643471
     }
   ]
 }
