@@ -3,7 +3,7 @@ canonical_url: https://jayschulman.com/canaries/displacement
 data_url: https://jayschulman.com/canaries/v1/displacement.json
 schema_version: "1.0"
 last_observed: 2026-12-21
-last_checked: 2026-12-23T13:41:51Z
+last_checked: 2026-12-24T13:49:13Z
 author: Jay Schulman
 license: MIT
 ---
