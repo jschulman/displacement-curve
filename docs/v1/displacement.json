@@ -15,11 +15,11 @@
     "url": "https://jayschulman.com/proof",
     "affiliation": "Principal & National Leader of Blockchain and Digital Assets, RSM US LLP"
   },
-  "citation": "Schulman, Jay. 'The Displacement Curve (The Canaries).' Plan for Thursday, observed 2026-12-21, https://jayschulman.com/canaries/displacement.",
+  "citation": "Schulman, Jay. 'The Displacement Curve (The Canaries).' Plan for Thursday, observed 2026-12-28, https://jayschulman.com/canaries/displacement.",
   "provenance": {
-    "source_commit": "4ca97e2",
-    "last_checked": "2026-12-28T16:23:26Z",
-    "last_observed": "2026-12-21",
+    "source_commit": "1e59ffd",
+    "last_checked": "2026-12-28T21:48:58Z",
+    "last_observed": "2026-12-28",
     "source_dates": {
       "employment": "2026-11",
       "rev_per_employee": "2026-06",
@@ -38,10 +38,10 @@
   },
   "headline": {
     "stage": 3,
-    "value": "41.5",
+    "value": "41.8",
     "unit": "/ 100 index",
     "phase": "Productivity",
-    "read": "Professional-services displacement index stands at 41.5/100 (Productivity phase) for 2026-11; apprenticeship inflection crossover estimated at 4-6 years (2031 midpoint).",
+    "read": "Professional-services displacement index stands at 41.8/100 (Productivity phase) for 2026-11; apprenticeship inflection crossover estimated at 4-6 years (2031 midpoint).",
     "caveats": [
       "Unlike Q-Day, this inflection is a choice, not physics \u2014 firms can act to keep the entry-level pipeline open. This is a projection of current behavior, not a fixed date, and the lagging demographic has not yet begun to move."
     ]
@@ -49,7 +49,7 @@
   "data": {
     "latest": {
       "date": "2026-11",
-      "score": 41.5,
+      "score": 41.8,
       "phase": "Productivity",
       "phase_range": "26-50",
       "components": {
@@ -69,19 +69,19 @@
           "weighted": 11.26
         },
         "trends": {
-          "raw_value": 5.6,
-          "normalized": 5.6,
-          "weighted": 0.66
+          "raw_value": 5.2,
+          "normalized": 5.2,
+          "weighted": 0.61
         },
         "github": {
-          "raw_value": 9064,
+          "raw_value": 9172,
           "normalized": 100.0,
           "weighted": 11.76
         },
         "regulatory": {
-          "raw_value": 19,
-          "normalized": 95.0,
-          "weighted": 5.6
+          "raw_value": 20,
+          "normalized": 100.0,
+          "weighted": 5.89
         }
       },
       "trend": "flat"
@@ -118,14 +118,14 @@
             "weighted": 15.85
           },
           "trends": {
-            "raw_value": 17.6,
-            "normalized": 17.6,
-            "weighted": 2.07
+            "raw_value": 16.8,
+            "normalized": 16.8,
+            "weighted": 1.98
           },
           "github": {
-            "raw_value": 518,
-            "normalized": 10.4,
-            "weighted": 1.22
+            "raw_value": 529,
+            "normalized": 10.6,
+            "weighted": 1.25
           },
           "regulatory": {
             "raw_value": 0,
@@ -157,14 +157,14 @@
             "weighted": 15.36
           },
           "trends": {
-            "raw_value": 18.3,
-            "normalized": 18.3,
-            "weighted": 2.15
+            "raw_value": 17.7,
+            "normalized": 17.7,
+            "weighted": 2.08
           },
           "github": {
-            "raw_value": 985,
-            "normalized": 19.7,
-            "weighted": 2.32
+            "raw_value": 995,
+            "normalized": 19.9,
+            "weighted": 2.34
           },
           "regulatory": {
             "raw_value": 0,
@@ -196,14 +196,14 @@
             "weighted": 13.59
           },
           "trends": {
-            "raw_value": 21.6,
-            "normalized": 21.6,
-            "weighted": 2.54
+            "raw_value": 21.2,
+            "normalized": 21.2,
+            "weighted": 2.49
           },
           "github": {
-            "raw_value": 2137,
-            "normalized": 42.7,
-            "weighted": 5.02
+            "raw_value": 2144,
+            "normalized": 42.9,
+            "weighted": 5.05
           },
           "regulatory": {
             "raw_value": 0,
@@ -215,7 +215,7 @@
       },
       {
         "date": "2026-03",
-        "score": 42.8,
+        "score": 42.7,
         "phase": "Productivity",
         "phase_range": "26-50",
         "components": {
@@ -235,14 +235,14 @@
             "weighted": 17.65
           },
           "trends": {
-            "raw_value": 31.0,
-            "normalized": 31.0,
-            "weighted": 3.65
+            "raw_value": 29.6,
+            "normalized": 29.6,
+            "weighted": 3.48
           },
           "github": {
-            "raw_value": 4023,
-            "normalized": 80.5,
-            "weighted": 9.47
+            "raw_value": 4029,
+            "normalized": 80.6,
+            "weighted": 9.48
           },
           "regulatory": {
             "raw_value": 0,
@@ -254,7 +254,7 @@
       },
       {
         "date": "2026-04",
-        "score": 39.3,
+        "score": 38.9,
         "phase": "Productivity",
         "phase_range": "26-50",
         "components": {
@@ -274,14 +274,14 @@
             "weighted": 10.73
           },
           "trends": {
-            "raw_value": 36.7,
-            "normalized": 36.7,
-            "weighted": 4.32
+            "raw_value": 33.8,
+            "normalized": 33.8,
+            "weighted": 3.97
           },
           "github": {
-            "raw_value": 3999,
-            "normalized": 80.0,
-            "weighted": 9.41
+            "raw_value": 4003,
+            "normalized": 80.1,
+            "weighted": 9.42
           },
           "regulatory": {
             "raw_value": 4,
@@ -293,7 +293,7 @@
       },
       {
         "date": "2026-05",
-        "score": 42.1,
+        "score": 41.8,
         "phase": "Productivity",
         "phase_range": "26-50",
         "components": {
@@ -313,14 +313,14 @@
             "weighted": 12.35
           },
           "trends": {
-            "raw_value": 39.0,
-            "normalized": 39.0,
-            "weighted": 4.59
+            "raw_value": 36.2,
+            "normalized": 36.2,
+            "weighted": 4.26
           },
           "github": {
-            "raw_value": 4440,
-            "normalized": 88.8,
-            "weighted": 10.44
+            "raw_value": 4458,
+            "normalized": 89.2,
+            "weighted": 10.49
           },
           "regulatory": {
             "raw_value": 4,
@@ -332,7 +332,7 @@
       },
       {
         "date": "2026-06",
-        "score": 45.0,
+        "score": 44.8,
         "phase": "Productivity",
         "phase_range": "26-50",
         "components": {
@@ -352,14 +352,14 @@
             "weighted": 15.25
           },
           "trends": {
-            "raw_value": 36.5,
-            "normalized": 36.5,
-            "weighted": 4.29
+            "raw_value": 34.7,
+            "normalized": 34.7,
+            "weighted": 4.08
           },
           "github": {
-            "raw_value": 4706,
-            "normalized": 94.1,
-            "weighted": 11.07
+            "raw_value": 4734,
+            "normalized": 94.7,
+            "weighted": 11.14
           },
           "regulatory": {
             "raw_value": 4,
@@ -391,14 +391,14 @@
             "weighted": 13.56
           },
           "trends": {
-            "raw_value": 27.7,
-            "normalized": 27.7,
-            "weighted": 3.26
+            "raw_value": 27.6,
+            "normalized": 27.6,
+            "weighted": 3.25
           },
           "github": {
-            "raw_value": 4985,
-            "normalized": 99.7,
-            "weighted": 11.72
+            "raw_value": 4996,
+            "normalized": 99.9,
+            "weighted": 11.75
           },
           "regulatory": {
             "raw_value": 3,
@@ -430,12 +430,12 @@
             "weighted": 15.21
           },
           "trends": {
-            "raw_value": 16.6,
-            "normalized": 16.6,
-            "weighted": 1.95
+            "raw_value": 16.8,
+            "normalized": 16.8,
+            "weighted": 1.98
           },
           "github": {
-            "raw_value": 6074,
+            "raw_value": 6105,
             "normalized": 100.0,
             "weighted": 11.76
           },
@@ -449,7 +449,7 @@
       },
       {
         "date": "2026-09",
-        "score": 39.6,
+        "score": 39.5,
         "phase": "Productivity",
         "phase_range": "26-50",
         "components": {
@@ -469,12 +469,12 @@
             "weighted": 13.06
           },
           "trends": {
-            "raw_value": 7.0,
-            "normalized": 7.0,
-            "weighted": 0.82
+            "raw_value": 6.7,
+            "normalized": 6.7,
+            "weighted": 0.79
           },
           "github": {
-            "raw_value": 7143,
+            "raw_value": 7205,
             "normalized": 100.0,
             "weighted": 11.76
           },
@@ -488,7 +488,7 @@
       },
       {
         "date": "2026-10",
-        "score": 41.6,
+        "score": 41.9,
         "phase": "Productivity",
         "phase_range": "26-50",
         "components": {
@@ -508,26 +508,26 @@
             "weighted": 11.26
           },
           "trends": {
-            "raw_value": 5.0,
-            "normalized": 5.0,
-            "weighted": 0.59
+            "raw_value": 4.5,
+            "normalized": 4.5,
+            "weighted": 0.53
           },
           "github": {
-            "raw_value": 7391,
+            "raw_value": 7467,
             "normalized": 100.0,
             "weighted": 11.76
           },
           "regulatory": {
-            "raw_value": 19,
-            "normalized": 95.0,
-            "weighted": 5.6
+            "raw_value": 20,
+            "normalized": 100.0,
+            "weighted": 5.89
           }
         },
         "trend": "up"
       },
       {
         "date": "2026-11",
-        "score": 41.5,
+        "score": 41.8,
         "phase": "Productivity",
         "phase_range": "26-50",
         "components": {
@@ -547,19 +547,19 @@
             "weighted": 11.26
           },
           "trends": {
-            "raw_value": 5.6,
-            "normalized": 5.6,
-            "weighted": 0.66
+            "raw_value": 5.2,
+            "normalized": 5.2,
+            "weighted": 0.61
           },
           "github": {
-            "raw_value": 9064,
+            "raw_value": 9172,
             "normalized": 100.0,
             "weighted": 11.76
           },
           "regulatory": {
-            "raw_value": 19,
-            "normalized": 95.0,
-            "weighted": 5.6
+            "raw_value": 20,
+            "normalized": 100.0,
+            "weighted": 5.89
           }
         },
         "trend": "flat"
@@ -586,14 +586,11 @@
       "schema_version": "1.0",
       "canary": "displacement",
       "as_of": "2026-12",
-      "last_checked": "2026-12-28T16:23:26Z",
+      "last_checked": "2026-12-28T21:48:58Z",
       "last_observed": "2026-12",
       "ok": true,
       "gate": "pass",
-      "gate_scope": [
-        "github",
-        "trends"
-      ],
+      "gate_scope": "all_scored",
       "scored_failures": [],
       "gating_failures": [],
       "quarterly_health": {
@@ -629,7 +626,7 @@
           "n_nonzero": 59,
           "newest": "2026-11",
           "last_observed": "2026-11",
-          "last_checked": "2026-12-28T16:23:26Z",
+          "last_checked": "2026-12-28T21:48:58Z",
           "lag_months": 1,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -649,7 +646,7 @@
           "n_nonzero": 93,
           "newest": "2026-06",
           "last_observed": "2026-06",
-          "last_checked": "2026-12-28T16:23:26Z",
+          "last_checked": "2026-12-28T21:48:58Z",
           "lag_months": 6,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -669,7 +666,7 @@
           "n_nonzero": 58,
           "newest": "2026-10",
           "last_observed": "2026-10",
-          "last_checked": "2026-12-28T16:23:26Z",
+          "last_checked": "2026-12-28T21:48:58Z",
           "lag_months": 2,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -689,7 +686,7 @@
           "n_nonzero": 31,
           "newest": "2026-12",
           "last_observed": "2026-12",
-          "last_checked": "2026-12-28T16:23:26Z",
+          "last_checked": "2026-12-28T21:48:58Z",
           "lag_months": 0,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -709,7 +706,7 @@
           "n_nonzero": 50,
           "newest": "2026-12",
           "last_observed": "2026-12",
-          "last_checked": "2026-12-28T16:23:26Z",
+          "last_checked": "2026-12-28T21:48:58Z",
           "lag_months": 0,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -729,7 +726,7 @@
           "n_nonzero": 9,
           "newest": "2026-12",
           "last_observed": "2026-12",
-          "last_checked": "2026-12-28T16:23:26Z",
+          "last_checked": "2026-12-28T21:48:58Z",
           "lag_months": 0,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -749,7 +746,7 @@
           "n_nonzero": 6,
           "newest": "2024-01",
           "last_observed": "2024-01",
-          "last_checked": "2026-12-28T16:23:26Z",
+          "last_checked": "2026-12-28T21:48:58Z",
           "lag_months": 35,
           "consecutive_failures": 0,
           "reason": "healthy"
@@ -769,7 +766,7 @@
           "n_nonzero": 0,
           "newest": "2026-12",
           "last_observed": "2026-12",
-          "last_checked": "2026-12-28T16:23:26Z",
+          "last_checked": "2026-12-28T21:48:58Z",
           "lag_months": 0,
           "consecutive_failures": 0,
           "reason": "every value is zero \u2014 collector is producing nothing usable"

@@ -2,8 +2,8 @@
 canonical_url: https://jayschulman.com/canaries/displacement
 data_url: https://jayschulman.com/canaries/v1/displacement.json
 schema_version: "1.0"
-last_observed: 2026-12-21
-last_checked: 2026-12-28T16:23:26Z
+last_observed: 2026-12-28
+last_checked: 2026-12-28T21:48:58Z
 author: Jay Schulman
 license: MIT
 ---
@@ -18,15 +18,15 @@ license: MIT
 
 | Metric | Value |
 |---|---|
-| Composite Score | **41.5 / 100** |
+| Composite Score | **41.8 / 100** |
 | Phase | **Productivity** (26-50) |
-| Observation Month | 2026-11 (updated 2026-12-21) |
+| Observation Month | 2026-11 (updated 2026-12-28) |
 | Inflection Distance | 4-6 years (midpoint 4.8y; crossover ~2031) |
 | Signal Health | `healthy` |
 
 ## Summary
 
-Professional-services displacement index stands at 41.5/100 (Productivity phase) for 2026-11; apprenticeship inflection crossover estimated at 4-6 years (2031 midpoint).
+Professional-services displacement index stands at 41.8/100 (Productivity phase) for 2026-11; apprenticeship inflection crossover estimated at 4-6 years (2031 midpoint).
 
 ## Methodology & Caveats
 
@@ -36,4 +36,4 @@ Unlike Q-Day, this inflection is a choice, not physics — firms can act to keep
 
 ## Citation
 
-Schulman, Jay. 'The Displacement Curve (The Canaries).' Plan for Thursday, observed 2026-12-21, https://jayschulman.com/canaries/displacement.
+Schulman, Jay. 'The Displacement Curve (The Canaries).' Plan for Thursday, observed 2026-12-28, https://jayschulman.com/canaries/displacement.

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source": "Federal Regulators RSS",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-28",
     "mock": false
   },
   "regulators": {
@@ -106,7 +106,7 @@
         },
         {
           "quarter": "2026-Q4",
-          "document_count": 3,
+          "document_count": 4,
           "enforcement_count": 1,
           "guidance_count": 1
         }
@@ -838,8 +838,8 @@
     },
     {
       "quarter": "2026-Q4",
-      "total_documents": 19,
-      "cumulative_documents": 26
+      "total_documents": 20,
+      "cumulative_documents": 27
     }
   ]
 }
